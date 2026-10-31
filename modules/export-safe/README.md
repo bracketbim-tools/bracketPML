@@ -43,6 +43,7 @@ alpha log END
 | File | What it is |
 |---|---|
 | [`export-safe.pmlmac`](export-safe.pmlmac) | A complete export: every cable tray branch (CWBRAN) under the current element, one line each with its reference and name. Read-only. |
+| [`probe.pmlmac`](probe.pmlmac) | Try the pattern on **one** element first: the safe start, the count and the end line. Read-only; then check the file with `read_export.py`. |
 | [`read_export.py`](read_export.py) | A reader that refuses a broken file: no end line, wrong count, or an area that was not found. |
 | [`output-example.txt`](output-example.txt) | What a good file looks like. |
 

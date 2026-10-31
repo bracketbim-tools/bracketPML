@@ -43,6 +43,7 @@ alpha log END
 | Файл | Что это |
 |---|---|
 | [`export-safe.pmlmac`](../../../modules/export-safe/export-safe.pmlmac) | Полная выгрузка: каждая ветка кабельной трассы (CWBRAN) под текущим элементом, по строке на ветку — с адресом и именем. Только чтение. |
+| [`probe.pmlmac`](../../../modules/export-safe/probe.pmlmac) | Сначала попробуйте приём на **одном** элементе: надёжное начало, счёт и последняя строка. Только чтение; потом проверьте файл через `read_export.py`. |
 | [`read_export.py`](../../../modules/export-safe/read_export.py) | Читатель, который отказывается от сломанного файла: нет последней строки, не тот счёт или зона не найдена. |
 | [`output-example.txt`](../../../modules/export-safe/output-example.txt) | Как выглядит хороший файл. |
 

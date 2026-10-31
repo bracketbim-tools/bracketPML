@@ -90,7 +90,7 @@ Things we were sure about and got wrong — and **why** the mistake was possible
 
 ## The tools behind it
 
-The register is built from the reference of **[PML Console](https://bracketbim.com/app/)** — a browser tool that writes PML for cable trays, cable supports and equipment. Free to use in the browser; a version set up for your catalogues and rules is available on request: [info@bracketbim.com](mailto:info@bracketbim.com).
+The register is built from the reference of **[PML Console](https://bracketbim.com/app/)** — a browser tool that writes PML for cable trays, cable supports and equipment. A version set up for your catalogues and rules is available on request: [info@bracketbim.com](mailto:info@bracketbim.com).
 
 ## Licence
 
