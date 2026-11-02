@@ -99,4 +99,4 @@
 Код (`.pmlmac`, `.py`, `.js`) — [MIT](../LICENSE). Тексты — [CC BY 4.0](../LICENSE-DOC).
 bracketPML — независимый проект, не связан с AVEVA и не одобрен ею. AVEVA и E3D — товарные знаки их владельцев. Подробнее — [DISCLAIMER](../DISCLAIMER.md).
 
-[bracketbim.com](https://bracketbim.com) · [Telegram](https://t.me/bracketbim) · [YouTube](https://www.youtube.com/channel/UCHJ7CHzWSxiN43U371hUpzQ) · [LinkedIn](https://www.linkedin.com/in/iurii-shchegolev-a88b0bb8)
+[bracketbim.com](https://bracketbim.com) · [Telegram](https://t.me/bracketbim) · [YouTube](https://www.youtube.com/channel/UCHJ7CHzWSxiN43U371hUpzQ)

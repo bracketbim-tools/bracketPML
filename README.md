@@ -97,4 +97,4 @@ The register is built from the reference of **[PML Console](https://bracketbim.c
 Code (`.pmlmac`, `.py`, `.js`) — [MIT](LICENSE). Text — [CC BY 4.0](LICENSE-DOC).
 bracketPML is an independent project, not affiliated with or endorsed by AVEVA. AVEVA and E3D are trademarks of their owners. See [DISCLAIMER](DISCLAIMER.md).
 
-[bracketbim.com](https://bracketbim.com) · [Telegram](https://t.me/bracketbim) · [YouTube](https://www.youtube.com/channel/UCHJ7CHzWSxiN43U371hUpzQ) · [LinkedIn](https://www.linkedin.com/in/iurii-shchegolev-a88b0bb8)
+[bracketbim.com](https://bracketbim.com) · [Telegram](https://t.me/bracketbim) · [YouTube](https://www.youtube.com/channel/UCHJ7CHzWSxiN43U371hUpzQ)
