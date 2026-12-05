@@ -2,8 +2,8 @@
 
 <h1 align="center">bracketPML</h1>
 
-<p align="center"><b>PML for AVEVA E3D 2.1 — tested, not guessed.</b><br>
-177 of 215 commands ran in a real E3D 2.1 model — the rest are marked and waiting. Nothing is written from memory.</p>
+<p align="center"><b>PML reference for AVEVA E3D 3.1.12</b><br>
+177 of 215 commands were run in E3D 2.1. Test records identify the version used.</p>
 
 <p align="center">
 <a href="https://github.com/bracketbim-tools/bracketPML/actions/workflows/verify.yml"><img src="https://github.com/bracketbim-tools/bracketPML/actions/workflows/verify.yml/badge.svg" alt="verify"></a>
@@ -23,7 +23,7 @@
 
 ---
 
-There is almost no public material on PML — and next to none on cable trays and cable supports. What exists is mostly «this should work». bracketPML is the opposite: a register of PML commands for AVEVA E3D 2.1, each one **either run in a real E3D 2.1 model or explicitly marked as not yet tested**, with the exact answer E3D printed, and the traps found on the way.
+bracketPML covers command syntax, test results, PML examples and project administration.
 
 **215 commands** in the register: **151 verified**, 11 documented failures, 15 macro-only, 30 from documentation and 8 from real code still waiting to be tested in E3D 2.1. Updated 29 Oct 2026.
 
@@ -37,7 +37,7 @@ There is almost no public material on PML — and next to none on cable trays an
 | ![Documented](https://img.shields.io/badge/-Documented-6b7280) | In the AVEVA documentation or in the `$Q` grammar; not tested in E3D yet. |
 | ![Seen in code](https://img.shields.io/badge/-Seen%20in%20code-4f6fae) | Appears in real PML code; not tested in E3D yet. |
 
-A status changes **only after a test in E3D 2.1**. The order of trust: a test in E3D > `$Q` on the real machine > documentation > real code > reasoning.
+Record the E3D version, command and observed result when updating a test status.
 
 ## Modules
 
