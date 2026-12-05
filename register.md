@@ -4,7 +4,7 @@ Every PML command we know about, with its status. **Generated** from the source 
 
 | Status | Meaning | Rows |
 |---|---|---|
-| **Verified** | Tested in E3D 2.1, the result was checked. | 140 |
+| **Verified** | Tested in E3D 2.1, the result was checked. | 151 |
 | **Fails** | Tested in E3D 2.1 and gave an error — do not use; the row says what to use instead. | 11 |
 | **Macro only** | Works in a macro file or with Paste as Macro, not line by line. | 15 |
 | **Documented** | In the AVEVA documentation or the $Q grammar; not tested in E3D yet. | 30 |
@@ -113,6 +113,17 @@ Equipment and its geometry: EQUI, SUBE, primitives and negative primitives.
 | <a id="xoff-100"></a>`XOFF 100` | X offset (also XBOT, YBOT, XTOP, YTOP) | Verified | All written and read back. |
 | <a id="dtop-300"></a>`DTOP 300` | Top diameter (also DBOT, YOFF, RINS, ROUT, XTSH, YTSH, XBSH, YBSH) | Verified | All written and read back. |
 | <a id="new-gpset"></a>`NEW GPSET` | A set (collection) of elements | Documented | NEW GPSET $Q prints its grammar; the element itself was not created. |
+| <a id="new-snout-st"></a>`NEW SNOUT /…/ST` | A truncated cone — the round mast shaft: DTOP, DBOT, HEIG | Verified | Created in a SUBE; DTOP and DBOT were written and read back. |
+| <a id="new-pyramid-st"></a>`NEW PYRAMID /…/ST` | A truncated pyramid — a four-sided shaft: XBOT, YBOT, XTOP, YTOP, HEIG | Verified | Created in a SUBE; bottom and top sizes were written and read back. |
+| <a id="xbot-180"></a>`XBOT 180` | Pyramid: bottom size along X | Verified | XBOT 1000 on a PYRAMID, Q XBOT → Xbottom 1000mm. |
+| <a id="ybot-75"></a>`YBOT 75` | Pyramid: bottom size along Y | Verified | Written and read back on a PYRAMID. |
+| <a id="xtop-75"></a>`XTOP 75` | Pyramid: top size along X | Verified | Written and read back on a PYRAMID. |
+| <a id="ytop-31"></a>`YTOP 31` | Pyramid: top size along Y | Verified | Written and read back on a PYRAMID. |
+| <a id="new-ctorus-ld1-1"></a>`NEW CTORUS /…/LD1-1` | A round-section arc — mast ladder fall protection: RINS, ROUT, ANGLE | Verified | Created in a SUBE. |
+| <a id="rins-335"></a>`RINS 335` | Torus: inside radius | Verified | RINS 300 on a CTORUS, Q RINS → Rinside 300mm. |
+| <a id="rout-365"></a>`ROUT 365` | Torus: outside radius | Verified | ROUT 500 on a CTORUS, Q ROUT → Routside 500mm. |
+| <a id="new-extrusion-pl1-n"></a>`NEW EXTRUSION /…/PL1-N` | An extrusion along an outline: HEIG is the height, the body goes up from its POS | Verified | An EXTRUSION in a SUBE, HEIG 500, a LOOP and four VERTEX inside — Q WVOL matched. |
+| <a id="new-vertex-pl1-n-v1"></a>`NEW VERTEX /…/PL1-N-V1` | A point of the extrusion outline; its POS is relative to the outline | Verified | POS E … N … U 0 is counted from the LOOP. |
 | <a id="new-loop-new-vertex"></a>`NEW LOOP / NEW VERTEX` | Outline of an extrusion (EXTRUSION) or a revolution (REVOLUTION), and its points | Verified | A LOOP in an EXTR, four VERTEX with POS relative to the outline — a 1000×600×500 box by Q WVOL. For REVOLUTION the axis is the outline's X, N is the radius. |
 | <a id="new-pipe-new-bran"></a>`NEW PIPE / NEW BRAN` | A pipe and its branch | Verified | PIPE in a zone, BRAN in the PIPE — no errors. |
 | <a id="new-stru-frmw-sbfr-sctn-gensec-pane"></a>`NEW STRU / FRMW / SBFR / SCTN / GENSEC / PANE` | Steel: structure, framework, subframework, section, generic section, panel | Verified | STRU in a zone, FRMW in the STRU, SBFR, SCTN, GENSEC and PANE in the FRMW — no errors. GPSET cannot be created in a zone. |

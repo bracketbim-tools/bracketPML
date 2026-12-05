@@ -4,7 +4,7 @@
 
 | Статус | Что значит | Строк |
 |---|---|---|
-| **Проверено** | Проверено в E3D 2.1, результат сверен. | 140 |
+| **Проверено** | Проверено в E3D 2.1, результат сверен. | 151 |
 | **Ошибка** | Проверено в E3D 2.1 и дало ошибку — не использовать; в строке сказано, чем заменить. | 11 |
 | **Только макрос** | Работает в файле макроса или через Paste as Macro, не построчно. | 15 |
 | **По документации** | Есть в документации AVEVA или в грамматике $Q; в E3D ещё не проверено. | 30 |
@@ -113,6 +113,17 @@ Common Functionality User Guide 2.1, раздел Command Window. Окно от�
 | <a id="xoff-100"></a>`XOFF 100` | Смещение по X (и XBOT, YBOT, XTOP, YTOP) | Проверено | Все записаны и прочитаны. |
 | <a id="dtop-300"></a>`DTOP 300` | Диаметр верха (и DBOT, YOFF, RINS, ROUT, XTSH, YTSH, XBSH, YBSH) | Проверено | Все записаны и прочитаны. |
 | <a id="new-gpset"></a>`NEW GPSET` | Набор (коллекция) элементов | По документации | NEW GPSET $Q печатает грамматику; сам элемент не создавали. |
+| <a id="new-snout-st"></a>`NEW SNOUT /…/ST` | Усечённый конус — круглый ствол мачты: DTOP, DBOT, HEIG | Проверено | Создан в SUBE; DTOP и DBOT записаны и прочитаны. |
+| <a id="new-pyramid-st"></a>`NEW PYRAMID /…/ST` | Усечённая пирамида — четырёхгранный ствол: XBOT, YBOT, XTOP, YTOP, HEIG | Проверено | Создана в SUBE; размеры низа и верха записаны и прочитаны. |
+| <a id="xbot-180"></a>`XBOT 180` | Пирамида: размер низа по X | Проверено | XBOT 1000 на PYRAMID, Q XBOT → Xbottom 1000mm. |
+| <a id="ybot-75"></a>`YBOT 75` | Пирамида: размер низа по Y | Проверено | Записан и прочитан на PYRAMID. |
+| <a id="xtop-75"></a>`XTOP 75` | Пирамида: размер верха по X | Проверено | Записан и прочитан на PYRAMID. |
+| <a id="ytop-31"></a>`YTOP 31` | Пирамида: размер верха по Y | Проверено | Записан и прочитан на PYRAMID. |
+| <a id="new-ctorus-ld1-1"></a>`NEW CTORUS /…/LD1-1` | Дуга круглого сечения — защита лестницы мачты: RINS, ROUT, ANGLE | Проверено | Создан в SUBE. |
+| <a id="rins-335"></a>`RINS 335` | Тор: внутренний радиус | Проверено | RINS 300 на CTORUS, Q RINS → Rinside 300mm. |
+| <a id="rout-365"></a>`ROUT 365` | Тор: наружный радиус | Проверено | ROUT 500 на CTORUS, Q ROUT → Routside 500mm. |
+| <a id="new-extrusion-pl1-n"></a>`NEW EXTRUSION /…/PL1-N` | Выдавливание по контуру: HEIG — высота, тело идёт от своего POS вверх | Проверено | EXTRUSION в SUBE, HEIG 500, в нём LOOP и четыре VERTEX — Q WVOL сошёлся. |
+| <a id="new-vertex-pl1-n-v1"></a>`NEW VERTEX /…/PL1-N-V1` | Точка контура выдавливания; её POS — от контура | Проверено | POS E … N … U 0 — от LOOP. |
 | <a id="new-loop-new-vertex"></a>`NEW LOOP / NEW VERTEX` | Контур выдавливания (EXTRUSION) или тела вращения (REVOLUTION) и его точки | Проверено | LOOP в EXTR, четыре VERTEX с POS от контура — коробка 1000×600×500 по Q WVOL. У REVOLUTION ось — X контура, N — радиус. |
 | <a id="new-pipe-new-bran"></a>`NEW PIPE / NEW BRAN` | Труба и её ветка | Проверено | PIPE в зоне, BRAN в PIPE — без ошибок. |
 | <a id="new-stru-frmw-sbfr-sctn-gensec-pane"></a>`NEW STRU / FRMW / SBFR / SCTN / GENSEC / PANE` | Металл: структура, каркас, подкаркас, профиль, балка, панель | Проверено | STRU в зоне, FRMW в STRU, SBFR, SCTN, GENSEC и PANE в FRMW — без ошибок. GPSET в зоне не создаётся. |

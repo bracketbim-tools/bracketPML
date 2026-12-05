@@ -3,10 +3,10 @@
 <h1 align="center">bracketPML</h1>
 
 <p align="center"><b>PML for AVEVA E3D 2.1 — tested, not guessed.</b><br>
-166 of 204 commands ran in a real E3D 2.1 model — the rest are marked and waiting. Nothing is written from memory.</p>
+177 of 215 commands ran in a real E3D 2.1 model — the rest are marked and waiting. Nothing is written from memory.</p>
 
 <p align="center">
-<a href="https://github.com/bracketbim/bracketPML/actions/workflows/verify.yml"><img src="https://github.com/bracketbim/bracketPML/actions/workflows/verify.yml/badge.svg" alt="verify"></a>
+<a href="https://github.com/bracketbim-tools/bracketPML/actions/workflows/verify.yml"><img src="https://github.com/bracketbim-tools/bracketPML/actions/workflows/verify.yml/badge.svg" alt="verify"></a>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 There is almost no public material on PML — and next to none on cable trays and cable supports. What exists is mostly «this should work». bracketPML is the opposite: a register of PML commands for AVEVA E3D 2.1, each one **either run in a real E3D 2.1 model or explicitly marked as not yet tested**, with the exact answer E3D printed, and the traps found on the way.
 
-**204 commands** in the register: **140 verified**, 11 documented failures, 15 macro-only, 30 from documentation and 8 from real code still waiting to be tested in E3D 2.1. Updated 29 Oct 2026.
+**215 commands** in the register: **151 verified**, 11 documented failures, 15 macro-only, 30 from documentation and 8 from real code still waiting to be tested in E3D 2.1. Updated 29 Oct 2026.
 
 ## How to read a status
 
@@ -81,6 +81,14 @@ Things we were sure about and got wrong — and **why** the mistake was possible
 - [«PMLLIB is not set»](myths/07-pmllib-not-set.md) — Q EVAR |PMLLIB| inside E3D prints about ten paths. (They are not writable for a normal user — so the conclusion held, by accident.)
 - [«Tray geometry belongs in the route points»](myths/08-geometry-in-points.md) — The numbers matched — but the edit gizmo sits on the branch POS. With POS at zero, every gizmo landed on the first tray.
 - [«RENAME /OLD /NEW renames an element»](myths/09-rename-two-names.md) — There is no two-argument form — «(2,109) Undefined name». Stand on the element and RENAME /NEW (or NAME /NEW).
+
+## Administration
+
+- [Create a Plant project in AVEVA Administration](administration/create-plant-project.md) — Step 1 of 3. Register a project, fill in the wizard fields, and verify that it opens in Admin.
+- [Copy a model from APS with Copy Foreign](administration/plant-copy-model.md) — Step 2 of 3. Make an editable copy, assemble an MDB, and identify missing dependencies.
+- [Check references and open the new project in Model](administration/plant-verify-model.md) — Step 3 of 3. Include dependencies, check the MDB with DICE, save, and sign in to E3D.
+- [Set up a project in AVEVA Administration 2.1](administration/project-setup.md) — What Admin manages and how to build a new project with selected databases from existing projects.
+- [How the standard APS and AMS projects are organised](administration/sample-projects.md) — Compare the Plant and Marine samples, understand database types and choose what to reuse.
 
 ## Use it
 

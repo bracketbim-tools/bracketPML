@@ -47,7 +47,7 @@
    "id": 3,
    "title": "Create — equipment",
    "desc": "Equipment and its geometry: EQUI, SUBE, primitives and negative primitives.",
-   "n": 31
+   "n": 42
   },
   {
    "id": 4,
@@ -764,6 +764,105 @@
    "note": "NEW GPSET $Q prints its grammar; the element itself was not created.",
    "st": "doc",
    "key": "NEW GPSET"
+  },
+  {
+   "id": "new-snout-st",
+   "g": 3,
+   "cmd": "NEW SNOUT /…/ST",
+   "what": "A truncated cone — the round mast shaft: DTOP, DBOT, HEIG",
+   "note": "Created in a SUBE; DTOP and DBOT were written and read back.",
+   "st": "ok",
+   "key": "NEW SNOUT"
+  },
+  {
+   "id": "new-pyramid-st",
+   "g": 3,
+   "cmd": "NEW PYRAMID /…/ST",
+   "what": "A truncated pyramid — a four-sided shaft: XBOT, YBOT, XTOP, YTOP, HEIG",
+   "note": "Created in a SUBE; bottom and top sizes were written and read back.",
+   "st": "ok",
+   "key": "NEW PYRAMID"
+  },
+  {
+   "id": "xbot-180",
+   "g": 3,
+   "cmd": "XBOT 180",
+   "what": "Pyramid: bottom size along X",
+   "note": "XBOT 1000 on a PYRAMID, Q XBOT → Xbottom 1000mm.",
+   "st": "ok",
+   "key": "XBOT"
+  },
+  {
+   "id": "ybot-75",
+   "g": 3,
+   "cmd": "YBOT 75",
+   "what": "Pyramid: bottom size along Y",
+   "note": "Written and read back on a PYRAMID.",
+   "st": "ok",
+   "key": "YBOT"
+  },
+  {
+   "id": "xtop-75",
+   "g": 3,
+   "cmd": "XTOP 75",
+   "what": "Pyramid: top size along X",
+   "note": "Written and read back on a PYRAMID.",
+   "st": "ok",
+   "key": "XTOP"
+  },
+  {
+   "id": "ytop-31",
+   "g": 3,
+   "cmd": "YTOP 31",
+   "what": "Pyramid: top size along Y",
+   "note": "Written and read back on a PYRAMID.",
+   "st": "ok",
+   "key": "YTOP"
+  },
+  {
+   "id": "new-ctorus-ld1-1",
+   "g": 3,
+   "cmd": "NEW CTORUS /…/LD1-1",
+   "what": "A round-section arc — mast ladder fall protection: RINS, ROUT, ANGLE",
+   "note": "Created in a SUBE.",
+   "st": "ok",
+   "key": "NEW CTORUS"
+  },
+  {
+   "id": "rins-335",
+   "g": 3,
+   "cmd": "RINS 335",
+   "what": "Torus: inside radius",
+   "note": "RINS 300 on a CTORUS, Q RINS → Rinside 300mm.",
+   "st": "ok",
+   "key": "RINS"
+  },
+  {
+   "id": "rout-365",
+   "g": 3,
+   "cmd": "ROUT 365",
+   "what": "Torus: outside radius",
+   "note": "ROUT 500 on a CTORUS, Q ROUT → Routside 500mm.",
+   "st": "ok",
+   "key": "ROUT"
+  },
+  {
+   "id": "new-extrusion-pl1-n",
+   "g": 3,
+   "cmd": "NEW EXTRUSION /…/PL1-N",
+   "what": "An extrusion along an outline: HEIG is the height, the body goes up from its POS",
+   "note": "An EXTRUSION in a SUBE, HEIG 500, a LOOP and four VERTEX inside — Q WVOL matched.",
+   "st": "ok",
+   "key": "NEW EXTRUSION"
+  },
+  {
+   "id": "new-vertex-pl1-n-v1",
+   "g": 3,
+   "cmd": "NEW VERTEX /…/PL1-N-V1",
+   "what": "A point of the extrusion outline; its POS is relative to the outline",
+   "note": "POS E … N … U 0 is counted from the LOOP.",
+   "st": "ok",
+   "key": "NEW VERTEX"
   },
   {
    "id": "new-loop-new-vertex",
