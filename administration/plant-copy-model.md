@@ -4,6 +4,8 @@
 
 [1. Create the project](../administration/create-plant-project.md) · [2. Copy the model](../administration/plant-copy-model.md) · [3. Verify and open Model](../administration/plant-verify-model.md)
 
+Before copying, confirm that **APS (AVEVA Plant Sample)** and **ACP (shared catalogues)** appear under **Foreign Projects** and that you can sign in to each source. Use the database names in your installation when they differ from the worked example.
+
 ## 1. Choose a transfer method
 
 | If you need to | Admin operation | Result |

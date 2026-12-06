@@ -2,7 +2,7 @@
 
 > What Admin manages and how to build a new project with selected databases from existing projects.
 
-**Status:** the read-only inventory was verified in AVEVA Administration 2.1.0.0 in TTY mode. The COD Plant project was also verified from creation through opening the copied equipment model in E3D Design 3.1.12.
+**Versions used:** AVEVA Administration 2.1.0.0 for administration and E3D Design 3.1.12 to open the copied equipment. Linked Administration documentation covers version 2.1.
 
 [Follow the verified Plant project walkthrough](../administration/create-plant-project.md)
 

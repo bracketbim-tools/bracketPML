@@ -2,7 +2,7 @@
 
 > Шаг 1 из 3. Зарегистрируйте проект, заполните поля мастера и проверьте вход в Admin.
 
-Этот маршрут воспроизводит запуск проекта `COD` в **AVEVA Administration 2.1.0.0** и **E3D Design 3.1.12**. В примере переносится одна модель оборудования из учебного APS. Четыре снимка мастера сделаны в нашей установке при другом прогоне, поэтому на них виден код `BRB`. Значения для проверенного примера `COD` приведены в тексте.
+Создайте Plant-проект, чтобы практиковаться с командами из PML Console. Регистрация проекта проверена в **AVEVA Administration 2.1.0.0**, открытие модели — в **E3D Design 3.1.12**. Ссылки на справку Administration относятся к версии 2.1. Снимки показывают поля мастера. Для своего проекта укажите собственный код и папку. Для переноса учебной модели проверьте доступ к проекту APS и общим каталогам ACP.
 
 [1. Создать проект](../administration/create-plant-project.md) · [2. Скопировать модель](../administration/plant-copy-model.md) · [3. Проверить и открыть в Model](../administration/plant-verify-model.md)
 
@@ -10,7 +10,7 @@
 
 В **AVEVA Administration** откройте **New Project** («Новый проект»). На главном экране **User** и **Password** служат для входа. Первую учётную запись нового проекта настраивают в окне **Details**.
 
-![Наш снимок мастера Project Creation Wizard с выбранным типом Plant](../../assets/administration/brb-wizard.png)
+![мастера Project Creation Wizard с выбранным типом Plant](../../assets/administration/brb-wizard.png)
 
 | Поле | Что указать |
 | --- | --- |
@@ -19,24 +19,18 @@
 | **Address** — папка проекта | Для своего проекта укажите новый каталог без пробелов. |
 | **Project Type** — тип проекта | **Plant**. Параметр **AVEVA Marine 12.1 Format** относится к Marine. |
 
-Адрес в проверенном прогоне.
-
-```text
-C:\Users\Public\Documents\AVEVA\Projects\E3D3.1\COD
-```
-
 Нажмите **Existing Projects…**, выберите **Filter By → Code** и ищите свой код. Если он занят, выберите другой. Кнопка **Cancel** возвращает в мастер.
 
-![Наш снимок списка Existing Projects с фильтром и колонкой Code](../../assets/administration/brb-existing.png)
+![списка Existing Projects с фильтром и колонкой Code](../../assets/administration/brb-existing.png)
 
 ## 2. Заполните реквизиты
 
-![Наш снимок Project Details с пустыми полями пароля](../../assets/administration/brb-details.png)
+![Project Details с пустыми полями пароля](../../assets/administration/brb-details.png)
 
 | Поле в **Details…** | Что указать |
 | --- | --- |
 | **Number** — номер | Удобный номер проекта, для примера `COD`. |
-| **Name** — отображаемое имя | Например, `GPT Codex`. |
+| **Name** — отображаемое имя | Например, `Практика PML`. |
 | **Description** — описание | Коротко опишите назначение проекта. |
 | **Message** — сообщение | Оставьте пустым или добавьте текст для пользователей. |
 | **Free User Name** — первый администратор | Задайте имя учётной записи проекта. Оно понадобится после создания. |
@@ -44,7 +38,7 @@ C:\Users\Public\Documents\AVEVA\Projects\E3D3.1\COD
 
 Нажмите **OK**. В **Project Variables…** проверьте, что служебная папка `COD000` и каталоги `CODMAC`, `CODISO`, `CODPIC`, `CODDFLTS` находятся под выбранным корнем. Для обычного локального проекта оставьте **Extra Project Areas** равным `0`, а **Additional Script** пустым.
 
-![Наш снимок Project Variables с рабочими каталогами, Extra Project Areas и Additional Script](../../assets/administration/brb-variables.png)
+![Project Variables с рабочими каталогами, Extra Project Areas и Additional Script](../../assets/administration/brb-variables.png)
 
 ## 3. Создайте проект и проверьте вход
 
@@ -54,6 +48,6 @@ C:\Users\Public\Documents\AVEVA\Projects\E3D3.1\COD
 
 > **Контрольная точка.** В заголовке открытого модуля указан проект `COD`. Это означает, что можно настраивать команды, базы и MDB.
 
-Если мастер закрылся и часть файлов отсутствует, сохраните текст ошибки и проверьте **Existing Projects**. При повторе используйте свободный адрес. В одном автоматизированном прогоне появление `codsys` и `codcom` сопровождалось падением мастера до регистрации. Успешный прогон подтвердили по трём файлам и входу в Admin. [Справка AVEVA по мастеру](https://help.aveva.com/AVEVA_Administration/2.1/content/en/872453.html)
+Если мастер закрылся и часть файлов отсутствует, сохраните текст ошибки и проверьте **Existing Projects**. При повторе используйте свободный адрес. [Справка AVEVA по мастеру](https://help.aveva.com/AVEVA_Administration/2.1/content/en/872453.html)
 
 [Дальше — скопировать модель из APS](../administration/plant-copy-model.md)

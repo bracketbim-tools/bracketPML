@@ -31,7 +31,7 @@ Rerun `CHECK DBS COD/DESIGN-AREA01-A` with `CHECKOPTION EXTERNAL CHECK` enabled.
 2. In **E3D Design**, select project **COD** and MDB **ALL**. Sign in as a **COD** user and select **Model**.
 3. Verify the title `COD | ALL | Model - AVEVA E3D Design`. Find your equipment in the model tree and display an element in 3D. To check write access, confirm that the intended user can edit an element in the local database.
 
-> **Verified on 2 December 2026.** E3D Design 3.1.12 opened `COD / ALL / Model`. The user confirmed the project was working.
+> **Verified on 2 December 2026.** The copied model opened in E3D Design 3.1.12 with the destination project, MDB `ALL` and module Model.
 
 ## If you get stuck
 
