@@ -95,7 +95,7 @@ Common Functionality User Guide 2.1, раздел Command Window. Окно от�
 | <a id="diam-800"></a>`DIAM 800` | Диаметр | Проверено |  |
 | <a id="heig-1000"></a>`HEIG 1000` | Высота | Проверено |  |
 | <a id="ori-y-is-n-and-z-is-e"></a>`ORI Y IS N AND Z IS E` | Повернуть: ось цилиндра на восток | Проверено | Цилиндр лёг перпендикулярно грани E (Z IS W — на запад). ORI на EQUI поворачивает его вместе со всеми частями. |
-| <a id="new-ncylinder"></a>`NEW NCYLINDER` | Круглое отверстие (вырез) | Проверено | Отверстие видно в 3D. Вырез живёт ВНУТРИ примитива, а не в EQUI. |
+| <a id="new-ncylinder"></a>`NEW NCYLINDER` | Круглое отверстие (вырез) | Проверено | Отверстие видно в 3D. Вырез живёт ВНУТРИ примитива, а не в EQUI. В E3D 3.1.12 создан внутри BOX. Диаметр 250 мм и высота 200 мм прочитаны обратно. |
 | <a id="new-nbox"></a>`NEW NBOX` | Прямоугольный вырез | Проверено | Создан внутри BOX; XLEN / YLEN / ZLEN записались. |
 | <a id="delete-equi"></a>`DELETE EQUI` | Удалить текущее оборудование | Проверено | Удалило вместе с детьми; UNDODB вернул. Сначала Q NAME — убедитесь, где стоите. |
 | <a id="new-nozzle"></a>`NEW NOZZLE` | Штуцер оборудования | Проверено | Создаётся в EQUI даже без спецификации — Catref Nulref, Temperature −100000degC. Вид в 3D и присоединение не проверены. |
@@ -110,11 +110,11 @@ Common Functionality User Guide 2.1, раздел Command Window. Окно от�
 | <a id="new-ncone"></a>`NEW NCONE` | Отрицательный конус — вырез (и NSNOUT, NDISH, NPYRAMID, NCTORUS, NRTORUS, NSLCYLINDER) | Проверено | Все семь созданы внутри BOX. |
 | <a id="radi-500"></a>`RADI 500` | Радиус примитива | Проверено | У DISH Q RADI печатает Radius 500mm. |
 | <a id="angle-90"></a>`ANGLE 90` | Угол примитива | Проверено | У CTORUS Q ANGLE печатает Angle 90degree. |
-| <a id="xoff-100"></a>`XOFF 100` | Смещение по X (и XBOT, YBOT, XTOP, YTOP) | Проверено | Все записаны и прочитаны. |
+| <a id="xoff-100"></a>`XOFF 100` | Смещение по X (и XBOT, YBOT, XTOP, YTOP) | Проверено | Все записаны и прочитаны. В E3D 3.1.12 у PYRAMID прочитан XOFF 150 мм вместе с размерами низа и верха. |
 | <a id="dtop-300"></a>`DTOP 300` | Диаметр верха (и DBOT, YOFF, RINS, ROUT, XTSH, YTSH, XBSH, YBSH) | Проверено | Все записаны и прочитаны. |
 | <a id="new-gpset"></a>`NEW GPSET` | Набор (коллекция) элементов | По документации | NEW GPSET $Q печатает грамматику; сам элемент не создавали. |
-| <a id="new-snout-st"></a>`NEW SNOUT /…/ST` | Усечённый конус — круглый ствол мачты: DTOP, DBOT, HEIG | Проверено | Создан в SUBE; DTOP и DBOT записаны и прочитаны. |
-| <a id="new-pyramid-st"></a>`NEW PYRAMID /…/ST` | Усечённая пирамида — четырёхгранный ствол: XBOT, YBOT, XTOP, YTOP, HEIG | Проверено | Создана в SUBE; размеры низа и верха записаны и прочитаны. |
+| <a id="new-snout-st"></a>`NEW SNOUT /…/ST` | Усечённый конус — круглый ствол мачты: DTOP, DBOT, HEIG | Проверено | Создан в SUBE; DTOP и DBOT записаны и прочитаны. В E3D 3.1.12 создан в SUBE. Q HEIG показал 1000 мм, Q POS — U 500 мм. |
+| <a id="new-pyramid-st"></a>`NEW PYRAMID /…/ST` | Усечённая пирамида — четырёхгранный ствол: XBOT, YBOT, XTOP, YTOP, HEIG | Проверено | Создана в SUBE; размеры низа и верха записаны и прочитаны. В E3D 3.1.12 создана в SUBE. Подтверждены размеры, XOFF и обе пары осей ORI: Y E / Z U и Y U / Z E. |
 | <a id="xbot-180"></a>`XBOT 180` | Пирамида: размер низа по X | Проверено | XBOT 1000 на PYRAMID, Q XBOT → Xbottom 1000mm. |
 | <a id="ybot-75"></a>`YBOT 75` | Пирамида: размер низа по Y | Проверено | Записан и прочитан на PYRAMID. |
 | <a id="xtop-75"></a>`XTOP 75` | Пирамида: размер верха по X | Проверено | Записан и прочитан на PYRAMID. |

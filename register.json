@@ -608,7 +608,7 @@
    "g": 3,
    "cmd": "NEW NCYLINDER",
    "what": "Round hole (negative primitive)",
-   "note": "The hole is visible in 3D. A negative lives INSIDE the primitive, not in the EQUI.",
+   "note": "The hole is visible in 3D. A negative lives INSIDE the primitive, not in the EQUI. In E3D 3.1.12, an NCYLINDER was created inside a BOX. Diameter 250 mm and height 200 mm were read back.",
    "st": "ok",
    "key": "NEW NCYLINDER"
   },
@@ -743,7 +743,7 @@
    "g": 3,
    "cmd": "XOFF 100",
    "what": "X offset (also XBOT, YBOT, XTOP, YTOP)",
-   "note": "All written and read back.",
+   "note": "All written and read back. In E3D 3.1.12, PYRAMID XOFF read back as 150 mm, together with the bottom and top dimensions.",
    "st": "ok",
    "key": "XOFF"
   },
@@ -770,7 +770,7 @@
    "g": 3,
    "cmd": "NEW SNOUT /…/ST",
    "what": "A truncated cone — the round mast shaft: DTOP, DBOT, HEIG",
-   "note": "Created in a SUBE; DTOP and DBOT were written and read back.",
+   "note": "Created in a SUBE; DTOP and DBOT were written and read back. In E3D 3.1.12, a SNOUT was created in a SUBE. Q HEIG reported 1000 mm and Q POS reported U 500 mm.",
    "st": "ok",
    "key": "NEW SNOUT"
   },
@@ -779,7 +779,7 @@
    "g": 3,
    "cmd": "NEW PYRAMID /…/ST",
    "what": "A truncated pyramid — a four-sided shaft: XBOT, YBOT, XTOP, YTOP, HEIG",
-   "note": "Created in a SUBE; bottom and top sizes were written and read back.",
+   "note": "Created in a SUBE; bottom and top sizes were written and read back. In E3D 3.1.12, a PYRAMID was created in a SUBE. Its sizes, XOFF and both ORI axis pairs read back: Y E / Z U and Y U / Z E.",
    "st": "ok",
    "key": "NEW PYRAMID"
   },
