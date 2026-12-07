@@ -1,7 +1,7 @@
 {
  "about": "bracketPML register — generated, CC BY 4.0",
  "e3d": "2.1",
- "updated": "2026-10-29",
+ "updated": "2026-12-06",
  "status": {
   "ok": {
    "name": "Verified",
@@ -608,9 +608,16 @@
    "g": 3,
    "cmd": "NEW NCYLINDER",
    "what": "Round hole (negative primitive)",
-   "note": "The hole is visible in 3D. A negative lives INSIDE the primitive, not in the EQUI. In E3D 3.1.12, an NCYLINDER was created inside a BOX. Diameter 250 mm and height 200 mm were read back.",
+   "note": "The hole is visible in 3D. A negative lives INSIDE the primitive, not in the EQUI.",
    "st": "ok",
-   "key": "NEW NCYLINDER"
+   "key": "NEW NCYLINDER",
+   "evidence": [
+    {
+     "date": "2026-12-06",
+     "e3d": "3.1.12",
+     "result": "An NCYLINDER was created inside a BOX. Diameter 250 mm and height 200 mm were read back."
+    }
+   ]
   },
   {
    "id": "new-nbox",
@@ -743,9 +750,16 @@
    "g": 3,
    "cmd": "XOFF 100",
    "what": "X offset (also XBOT, YBOT, XTOP, YTOP)",
-   "note": "All written and read back. In E3D 3.1.12, PYRAMID XOFF read back as 150 mm, together with the bottom and top dimensions.",
+   "note": "All written and read back.",
    "st": "ok",
-   "key": "XOFF"
+   "key": "XOFF",
+   "evidence": [
+    {
+     "date": "2026-12-06",
+     "e3d": "3.1.12",
+     "result": "PYRAMID XOFF read back as 150 mm, together with the bottom and top dimensions."
+    }
+   ]
   },
   {
    "id": "dtop-300",
@@ -770,18 +784,32 @@
    "g": 3,
    "cmd": "NEW SNOUT /…/ST",
    "what": "A truncated cone — the round mast shaft: DTOP, DBOT, HEIG",
-   "note": "Created in a SUBE; DTOP and DBOT were written and read back. In E3D 3.1.12, a SNOUT was created in a SUBE. Q HEIG reported 1000 mm and Q POS reported U 500 mm.",
+   "note": "Created in a SUBE; DTOP and DBOT were written and read back.",
    "st": "ok",
-   "key": "NEW SNOUT"
+   "key": "NEW SNOUT",
+   "evidence": [
+    {
+     "date": "2026-12-06",
+     "e3d": "3.1.12",
+     "result": "A SNOUT was created in a SUBE. Q HEIG reported 1000 mm and Q POS reported U 500 mm."
+    }
+   ]
   },
   {
    "id": "new-pyramid-st",
    "g": 3,
    "cmd": "NEW PYRAMID /…/ST",
    "what": "A truncated pyramid — a four-sided shaft: XBOT, YBOT, XTOP, YTOP, HEIG",
-   "note": "Created in a SUBE; bottom and top sizes were written and read back. In E3D 3.1.12, a PYRAMID was created in a SUBE. Its sizes, XOFF and both ORI axis pairs read back: Y E / Z U and Y U / Z E.",
+   "note": "Created in a SUBE; bottom and top sizes were written and read back.",
    "st": "ok",
-   "key": "NEW PYRAMID"
+   "key": "NEW PYRAMID",
+   "evidence": [
+    {
+     "date": "2026-12-06",
+     "e3d": "3.1.12",
+     "result": "A PYRAMID was created in a SUBE. Its sizes, XOFF and both ORI axis pairs read back: Y E / Z U and Y U / Z E."
+    }
+   ]
   },
   {
    "id": "xbot-180",

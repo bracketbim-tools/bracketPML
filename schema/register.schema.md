@@ -14,9 +14,10 @@ The `register.json` / `attributes.json` files and the page data blob share one c
 | `note` | string | The fact: what E3D 2.1 printed, or where the documentation form comes from. Empty is allowed only for rows whose status explains itself. |
 | `st` | enum | `ok` Verified · `bad` Fails · `mac` Macro only · `doc` Documented · `ref` Seen in code. A status changes only after a test in E3D. |
 | `key` | string | Search key (may be non-Latin; empty on some rows). |
+| `evidence` | optional array | Public results with ISO date `date`, full E3D version `e3d`, and tested operation and outcome in `result`. |
 
 `dates` and `runs` exist inside the build pipeline (from the console's own registry) and are **stripped before anything
-goes out** — run numbers and dates are internal since 27.10.
+goes out**. Dates appear in `evidence` only for explicitly public results.
 
 ## Optional future field
 
@@ -26,12 +27,12 @@ goes out** — run numbers and dates are internal since 27.10.
 
 ## Top level (`register.json`)
 
-`about`, `e3d` (target version), `updated` (date of the latest run), `status` (id → name + meaning per language),
+`about`, `e3d` (historical base version, retained for consumers), `updated` (date of the latest run), `status` (id → name + meaning per language),
 `groups` (`id`, `title`, `desc`, computed `n`), `rows`.
 
 ## Invariants checked by CI
 
 - every row's `g` points to an existing group; `groups[].n` equals the actual row count;
 - row `id`s are unique; status counts match the README/stats line;
-- no run dates or numbers in the public text (27.10 rule);
+- no internal run dates or numbers in the public text;
 - no working-project traces (same check as everywhere else).
