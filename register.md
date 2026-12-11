@@ -10,7 +10,7 @@ Every PML command we know about, with its status. **Generated** from the source 
 | **Documented** | In the AVEVA documentation or the $Q grammar; not tested in E3D yet. | 30 |
 | **Seen in code** | Appears in real PML code; not tested in E3D yet. | 8 |
 
-Updated 6 Dec 2026 · searchable at [bracketbim.com/pml](https://bracketbim.com/pml/)
+Updated 7 Dec 2026 · searchable at [bracketbim.com/pml](https://bracketbim.com/pml/)
 
 ## The Commands window — how it runs what you paste
 
@@ -21,12 +21,12 @@ Common Functionality User Guide 2.1, Command Window. The window opens from Home 
 | <a id="right-click-paste"></a>`right-click → Paste` | Plain paste | Verified | Word for word: «executes each line of the copied text as a separate command as if they had been typed». Each line runs as a separate command, so if/do/handle fail (Invalid syntax). The first error stops the rest of the paste — put probes that expect an error in a macro. |
 | <a id="right-click-paste-as-macro"></a>`right-click → Paste as Macro` | Paste as a macro | Verified | Word for word: «first creates a temporary file containing the copied macro commands and executes this as a macro». The pasted text runs as a temporary macro: if, do and handle work. |
 | <a id="drag-a-mac-file-from-explorer"></a>`drag a .mac file from Explorer` | Run a macro file | Documented | «Macro files can also be dragged into the command window». |
-| <a id="m-c-temp-file-pmlmac"></a>`$M C:\Temp\file.pmlmac` | The same, as a command | Verified | Arguments $1…$9 work. |
-| <a id="alpha-log-c-temp-log-txt-overwrite"></a>`alpha log /C:\Temp\log.txt OVERWRITE` | Write everything the window prints to a file | Verified | Long Q MEM and Q ATT outputs land in full, without the window's truncation. The file is UTF-8 with BOM. Stop with alpha log END. |
-| <a id="alpha-log-end"></a>`alpha log END` | Stop writing to the file | Verified |  |
+| <a id="m-c-temp-file-pmlmac"></a>`$M C:\Temp\file.pmlmac` | The same, as a command | Verified | Arguments $1…$9 work. 7 Dec 2026 · E3D 3.1.12 · Six macro files ran by $M in E3D 3.1.12, each with its own log; a $M inside a macro ran another macro. |
+| <a id="alpha-log-c-temp-log-txt-overwrite"></a>`alpha log /C:\Temp\log.txt OVERWRITE` | Write everything the window prints to a file | Verified | Long Q MEM and Q ATT outputs land in full, without the window's truncation. The file is UTF-8 with BOM. Stop with alpha log END. 7 Dec 2026 · E3D 3.1.12 · Opened from inside a macro file six times in E3D 3.1.12; every log was written to its end. |
+| <a id="alpha-log-end"></a>`alpha log END` | Stop writing to the file | Verified | 7 Dec 2026 · E3D 3.1.12 · Closed the log six times in E3D 3.1.12. |
 | <a id="double-click-a-history-line"></a>`double-click a history line` | Bring a command back into the input field | Documented | Up and Down arrows walk the history. |
 | <a id="right-click-clear"></a>`right-click → Clear` | Clear the window | Documented | The window keeps roughly the last 1000 lines of output. |
-| <a id="q-evar-pmllib"></a>`Q EVAR \|PMLLIB\|` | See the PML library path from inside E3D | Verified | Printed about ten paths. This is an E3D variable, not a Windows one — echo %PMLLIB% in cmd does not see it. But those folders are not writable for a normal user: your own functions and forms through PMLLIB are out of reach. |
+| <a id="q-evar-pmllib"></a>`Q EVAR \|PMLLIB\|` | See the PML library path from inside E3D | Verified | Printed about ten paths. This is an E3D variable, not a Windows one — echo %PMLLIB% in cmd does not see it. But those folders are not writable for a normal user: your own functions and forms through PMLLIB are out of reach. 7 Dec 2026 · E3D 3.1.12 · Printed the PMLLIB path in E3D 3.1.12. Q EVAR without an argument is an incomplete command line. |
 | <a id="pml-rehash-all"></a>`PML REHASH ALL` | Re-read the library after editing a .pmlfnc | Verified | Ran inside a macro with no error. |
 | <a id="pml-index"></a>`PML INDEX` | Library index | Documented |  |
 | <a id="pml-trace-on"></a>`PML TRACE ON` | Trace PML execution | Verified | PML TRACE ON and OFF ran without an error. |
@@ -51,9 +51,9 @@ The order is exactly this: tray, branch, section, head and tail, route, point co
 
 | Command | What it does | Status | Note |
 |---|---|---|---|
-| <a id="new-cway-pmlc-cway-t1"></a>`NEW CWAY /PMLC-CWAY-T1` | Create a cable tray in a zone | Verified | Owner — ZONE. NEW makes the new element current. |
-| <a id="new-cwbran-pmlc-cwbran-t2-01"></a>`NEW CWBRAN /PMLC-CWBRAN-T2/01` | Create a branch in a tray | Verified | Owner — CWAY. |
-| <a id="pos-e-0-n-0-u-0"></a>`POS E 0 N 0 U 0` | Set the position | Verified | Without WRT — FROM THE OWNER. For a tray branch this is where the tray is: the edit gizmo sits on the branch's POS. For a primitive POS is its centre, inside a SUBE — from the SUBE. No minus sign needed: use W / S / D. |
+| <a id="new-cway-pmlc-cway-t1"></a>`NEW CWAY /PMLC-CWAY-T1` | Create a cable tray in a zone | Verified | Owner — ZONE. NEW makes the new element current. 7 Dec 2026 · E3D 3.1.12 · Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB. |
+| <a id="new-cwbran-pmlc-cwbran-t2-01"></a>`NEW CWBRAN /PMLC-CWBRAN-T2/01` | Create a branch in a tray | Verified | Owner — CWAY. 7 Dec 2026 · E3D 3.1.12 · Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB. |
+| <a id="pos-e-0-n-0-u-0"></a>`POS E 0 N 0 U 0` | Set the position | Verified | Without WRT — FROM THE OWNER. For a tray branch this is where the tray is: the edit gizmo sits on the branch's POS. For a primitive POS is its centre, inside a SUBE — from the SUBE. No minus sign needed: use W / S / D. 7 Dec 2026 · E3D 3.1.12 · On a new BOX in E3D 3.1.12: POS E 100 N 200 U 300 was set and read back as the same values. |
 | <a id="pos-e-0-n-0-u-0-wrt-world"></a>`POS E 0 N 0 U 0 WRT WORLD` | The same in world coordinates | Verified | The line ran and moved the tray. POS $Q does not list WRT — the $Q grammar is incomplete, and its silence is no argument against a command. |
 | <a id="pos-e-0-n-0-u-500-wrt-pmlc-cway-t1"></a>`POS E 0 N 0 U 500 WRT /PMLC-CWAY-T1` | Coordinates relative to another element | Verified |  |
 | <a id="pos-e-0-n-0-u-0-wrt-pmlcins"></a>`POS E 0 N 0 U 0 WRT $!!PMLCINS` | Relative to an element whose name is in a variable | Verified | VAR !!PMLCINS NAME on the picked element, then this line — the rack landed next to it. This is how «pick an object in E3D» works as an insertion point. |
@@ -61,10 +61,10 @@ The order is exactly this: tray, branch, section, head and tail, route, point co
 | <a id="vwidth-600"></a>`VWIDTH 600` | Tray width | Verified | On a CWBRAN it is VWidth, not WIDTH. |
 | <a id="vheight-100"></a>`VHEIGHT 100` | Tray height | Verified | On a CWBRAN it is VHeight, not HEIGHT. |
 | <a id="cwjusline-cent"></a>`CWJUSLINE CENT` | Branch justification line | Verified | Q ATT showed CWJusLine CENT. |
-| <a id="new-hatta"></a>`NEW HATTA` | Create the head attachment point | Verified | Has no coordinates of its own. NEW moves CE — go back to the branch. |
-| <a id="new-tatta"></a>`NEW TATTA` | Create the tail attachment point | Verified | The same. |
-| <a id="new-rpath"></a>`NEW RPATH` | Create a route | Verified | Creates NO points: Q MEM right after it is unset. |
-| <a id="new-pointr"></a>`NEW POINTR` | Add a route point | Verified | Needed twice for a straight branch. CE does NOT move to the new point — set coordinates in a second pass. |
+| <a id="new-hatta"></a>`NEW HATTA` | Create the head attachment point | Verified | Has no coordinates of its own. NEW moves CE — go back to the branch. 7 Dec 2026 · E3D 3.1.12 · Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB. |
+| <a id="new-tatta"></a>`NEW TATTA` | Create the tail attachment point | Verified | The same. 7 Dec 2026 · E3D 3.1.12 · Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB. |
+| <a id="new-rpath"></a>`NEW RPATH` | Create a route | Verified | Creates NO points: Q MEM right after it is unset. 7 Dec 2026 · E3D 3.1.12 · Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB. |
+| <a id="new-pointr"></a>`NEW POINTR` | Add a route point | Verified | Needed twice for a straight branch. CE does NOT move to the new point — set coordinates in a second pass. 7 Dec 2026 · E3D 3.1.12 · Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB. |
 | <a id="cablay-cen"></a>`CABLAY \|CEN\|` | Cable layout | Verified | The value is text — in vertical bars. Q ATT showed Cablayout CEN. |
 | <a id="cablay-cen-2"></a>`CABLAY CEN` | This does NOT work | Fails | CP: Syntax error with the caret on the value — the bars are needed. |
 | <a id="bradius-300"></a>`BRADIUS 300` | Branch bend radius | Verified | Q ATT of the branch showed BRadius 300mm. |
@@ -74,7 +74,7 @@ The order is exactly this: tray, branch, section, head and tail, route, point co
 | <a id="mattype-unset"></a>`MATTYPE unset` | Tray material type | Verified | Q ATT: MatType unset. Values: unset, Perforated, Unperforated. |
 | <a id="fradius-300"></a>`FRADIUS 300` | Fillet radius at a point (on POINTR) | Verified | The radius is measured on the tray AXIS, not on its edge. Q FRADIUS prints the number. |
 | <a id="q-hcref"></a>`Q HCREF` | What the branch head connects to (Q TCREF — the tail) | Verified | Unconnected trays print HCRef unset. Connected ones were not seen yet. |
-| <a id="new-conseq"></a>`NEW CONSEQ` | Branch connection sequence | Verified | Do NOT create it by hand: a tee connection creates it itself, and later branches go into the same one. |
+| <a id="new-conseq"></a>`NEW CONSEQ` | Branch connection sequence | Verified | Do NOT create it by hand: a tee connection creates it itself, and later branches go into the same one. 7 Dec 2026 · E3D 3.1.12 · Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB. |
 | <a id="usematerial"></a>`USEMATERIAL` | Use Material in the branch creation form | Documented | Cable Design User Guide 2.1; not run as a command. |
 | <a id="hpos"></a>`HPOS` | Branch head — this does NOT work (nor TPOS, HDIR, TDIR) | Fails | Current element does not have a head or a tail attribute: a branch's position is set by its RPATH points. |
 | <a id="width-600"></a>`WIDTH 600` | Width — this does NOT work (nor HEIGHT) | Fails | On a CWBRAN it is VWIDTH / VHEIGHT. |
@@ -85,48 +85,48 @@ Equipment and its geometry: EQUI, SUBE, primitives and negative primitives.
 
 | Command | What it does | Status | Note |
 |---|---|---|---|
-| <a id="new-equi-test-equi-001"></a>`NEW EQUI /TEST-EQUI-001` | Create equipment in a zone | Verified |  |
-| <a id="new-sube-test-equi-001-sube-1"></a>`NEW SUBE /TEST-EQUI-001/SUBE-1` | Sub-equipment inside equipment | Verified | Owner — EQUIPMENT only. A SUBE has DESC. |
-| <a id="new-box-test-equi-001-box-1"></a>`NEW BOX /TEST-EQUI-001/BOX-1` | Box | Verified | Owner — EQUI or SUBE. POS is the centre of the box. A BOX has no DESC. |
-| <a id="xlen-1000"></a>`XLEN 1000` | Length along X | Verified | Accepts 0 and negative values too — E3D does not check sizes; your generator must. |
+| <a id="new-equi-test-equi-001"></a>`NEW EQUI /TEST-EQUI-001` | Create equipment in a zone | Verified | 7 Dec 2026 · E3D 3.1.12 · Created in a temporary zone in E3D 3.1.12; the full name NEW EQUIPMENT creates the same type. |
+| <a id="new-sube-test-equi-001-sube-1"></a>`NEW SUBE /TEST-EQUI-001/SUBE-1` | Sub-equipment inside equipment | Verified | Owner — EQUIPMENT only. A SUBE has DESC. 7 Dec 2026 · E3D 3.1.12 · Created inside a new EQUI in E3D 3.1.12; the full name NEW SUBEQUIPMENT creates the same type. |
+| <a id="new-box-test-equi-001-box-1"></a>`NEW BOX /TEST-EQUI-001/BOX-1` | Box | Verified | Owner — EQUI or SUBE. POS is the centre of the box. A BOX has no DESC. 7 Dec 2026 · E3D 3.1.12 · Created inside a new SUBE in E3D 3.1.12 with XLEN, YLEN and ZLEN 1000; read back with Q ATT. |
+| <a id="xlen-1000"></a>`XLEN 1000` | Length along X | Verified | Accepts 0 and negative values too — E3D does not check sizes; your generator must. 7 Dec 2026 · E3D 3.1.12 · XLEN 1234 was set on a new BOX in E3D 3.1.12 and read back as 1234 mm. |
 | <a id="ylen-1000"></a>`YLEN 1000` | Length along Y | Verified |  |
 | <a id="zlen-1000"></a>`ZLEN 1000` | Height along Z | Verified |  |
-| <a id="new-cylinder-cyl-1"></a>`NEW CYLINDER /…/CYL-1` | Cylinder | Verified | DIAM and HEIG. POS is the centre of the cylinder. |
+| <a id="new-cylinder-cyl-1"></a>`NEW CYLINDER /…/CYL-1` | Cylinder | Verified | DIAM and HEIG. POS is the centre of the cylinder. 7 Dec 2026 · E3D 3.1.12 · Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT. |
 | <a id="diam-800"></a>`DIAM 800` | Diameter | Verified |  |
 | <a id="heig-1000"></a>`HEIG 1000` | Height | Verified |  |
 | <a id="ori-y-is-n-and-z-is-e"></a>`ORI Y IS N AND Z IS E` | Rotate: cylinder axis to the east | Verified | The cylinder lay perpendicular to face E (Z IS W — to the west). ORI on an EQUI rotates it with all its parts. |
-| <a id="new-ncylinder"></a>`NEW NCYLINDER` | Round hole (negative primitive) | Verified | The hole is visible in 3D. A negative lives INSIDE the primitive, not in the EQUI. 6 Dec 2026 · E3D 3.1.12 · An NCYLINDER was created inside a BOX. Diameter 250 mm and height 200 mm were read back. |
-| <a id="new-nbox"></a>`NEW NBOX` | Rectangular cut-out | Verified | Created inside a BOX; XLEN / YLEN / ZLEN were written. |
+| <a id="new-ncylinder"></a>`NEW NCYLINDER` | Round hole (negative primitive) | Verified | The hole is visible in 3D. A negative lives INSIDE the primitive, not in the EQUI. 7 Dec 2026 · E3D 3.1.12 · Created inside a new BOX in E3D 3.1.12 with its sizes and read back with Q ATT. 6 Dec 2026 · E3D 3.1.12 · An NCYLINDER was created inside a BOX. Diameter 250 mm and height 200 mm were read back. |
+| <a id="new-nbox"></a>`NEW NBOX` | Rectangular cut-out | Verified | Created inside a BOX; XLEN / YLEN / ZLEN were written. 7 Dec 2026 · E3D 3.1.12 · Created inside a new BOX in E3D 3.1.12 with its sizes and read back with Q ATT. |
 | <a id="delete-equi"></a>`DELETE EQUI` | Delete the current equipment | Verified | Deleted it with all children; UNDODB brought it back. Check Q NAME first — be sure where you stand. |
-| <a id="new-nozzle"></a>`NEW NOZZLE` | Equipment nozzle | Verified | Created in an EQUI even without a specification — Catref Nulref, Temperature −100000degC. Its look in 3D and connecting to it were not checked. |
-| <a id="new-elconn"></a>`NEW ELCONN` | Electrical connection point | Verified | Created directly in an EQUI, POS works; by default Y is N and Z is U, Catref empty. Like a nozzle on a pipe — a cable connects to it. On real catalogue boxes the link to the catalogue is CATREF, not SPREF. Look in 3D and cable connection not checked. |
+| <a id="new-nozzle"></a>`NEW NOZZLE` | Equipment nozzle | Verified | Created in an EQUI even without a specification — Catref Nulref, Temperature −100000degC. Its look in 3D and connecting to it were not checked. 7 Dec 2026 · E3D 3.1.12 · In E3D 3.1.12 (training project) NEW NOZZLE inside a ZONE was refused: Cannot create a NOZZ at this level. Inside an EQUI it was not tried. |
+| <a id="new-elconn"></a>`NEW ELCONN` | Electrical connection point | Verified | Created directly in an EQUI, POS works; by default Y is N and Z is U, Catref empty. Like a nozzle on a pipe — a cable connects to it. On real catalogue boxes the link to the catalogue is CATREF, not SPREF. Look in 3D and cable connection not checked. 7 Dec 2026 · E3D 3.1.12 · Created inside a new EQUI in E3D 3.1.12 and read back with Q ATT. |
 | <a id="purpose-pmlc"></a>`PURPOSE PMLC` | A purpose mark to find your own elements later (works on equipment too) | Verified | Written without bars, Q PURP prints Purpose PMLC, and a Ctrl+C / Ctrl+V copy of the EQUI inherits it (run 17, block 4). The KNK node code and «Difference from model» write it as their last block |
 | <a id="level-1-3"></a>`LEVEL 1 3` | Drawing levels (e.g. hide a service zone from review models) | Verified | Q LEVEL prints Level 1 3; works right at creation. |
 | <a id="obst-1"></a>`OBST 1` | Obstruction level | Verified | Q OBST prints Obstruction 1. |
 | <a id="ori-y-is-n-and-z-is-e-45-u"></a>`ORI Y IS N AND Z IS E 45 U` | Rotate by an angle (a tilted element) | Verified | Q ORI prints the same form back. |
 | <a id="q-spref"></a>`Q SPREF` | Catalogue reference of an item (on an ELCONN — Q CATREF) | Verified | Prints the SPCO of a catalogue box. Writing SPREF / CATREF was not run. |
 | <a id="q-desparam"></a>`Q DESPARAM` | Design parameters from the catalogue | Verified | Printed 2 2 1 1 0.3 on a catalogue box; meaning not established. |
-| <a id="new-cone"></a>`NEW CONE` | Cone (also NEW SNOUT, DISH, PYRAMID, CTORUS, RTORUS, SLCYLINDER, EXTRUSION, REVOLUTION, POLYHEDRON) | Verified | All ten were created in a SUBE with sizes; the Q ATT of each is in the bracketPML attribute reference. Before: DMRM 2.1, Primitive category; not run. |
-| <a id="new-ncone"></a>`NEW NCONE` | Negative cone — a cut-out (also NSNOUT, NDISH, NPYRAMID, NCTORUS, NRTORUS, NSLCYLINDER) | Verified | All seven were created inside a BOX. |
+| <a id="new-cone"></a>`NEW CONE` | Cone (also NEW SNOUT, DISH, PYRAMID, CTORUS, RTORUS, SLCYLINDER, EXTRUSION, REVOLUTION, POLYHEDRON) | Verified | All ten were created in a SUBE with sizes; the Q ATT of each is in the bracketPML attribute reference. Before: DMRM 2.1, Primitive category; not run. 7 Dec 2026 · E3D 3.1.12 · Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT. |
+| <a id="new-ncone"></a>`NEW NCONE` | Negative cone — a cut-out (also NSNOUT, NDISH, NPYRAMID, NCTORUS, NRTORUS, NSLCYLINDER) | Verified | All seven were created inside a BOX. 7 Dec 2026 · E3D 3.1.12 · Created inside a new BOX in E3D 3.1.12 with its sizes and read back with Q ATT. |
 | <a id="radi-500"></a>`RADI 500` | Primitive radius | Verified | On DISH, Q RADI prints Radius 500mm. |
 | <a id="angle-90"></a>`ANGLE 90` | Primitive angle | Verified | On CTORUS, Q ANGLE prints Angle 90degree. |
 | <a id="xoff-100"></a>`XOFF 100` | X offset (also XBOT, YBOT, XTOP, YTOP) | Verified | All written and read back. 6 Dec 2026 · E3D 3.1.12 · PYRAMID XOFF read back as 150 mm, together with the bottom and top dimensions. |
 | <a id="dtop-300"></a>`DTOP 300` | Top diameter (also DBOT, YOFF, RINS, ROUT, XTSH, YTSH, XBSH, YBSH) | Verified | All written and read back. |
-| <a id="new-gpset"></a>`NEW GPSET` | A set (collection) of elements | Documented | NEW GPSET $Q prints its grammar; the element itself was not created. |
-| <a id="new-snout-st"></a>`NEW SNOUT /…/ST` | A truncated cone — the round mast shaft: DTOP, DBOT, HEIG | Verified | Created in a SUBE; DTOP and DBOT were written and read back. 6 Dec 2026 · E3D 3.1.12 · A SNOUT was created in a SUBE. Q HEIG reported 1000 mm and Q POS reported U 500 mm. |
-| <a id="new-pyramid-st"></a>`NEW PYRAMID /…/ST` | A truncated pyramid — a four-sided shaft: XBOT, YBOT, XTOP, YTOP, HEIG | Verified | Created in a SUBE; bottom and top sizes were written and read back. 6 Dec 2026 · E3D 3.1.12 · A PYRAMID was created in a SUBE. Its sizes, XOFF and both ORI axis pairs read back: Y E / Z U and Y U / Z E. |
+| <a id="new-gpset"></a>`NEW GPSET` | A set (collection) of elements | Documented | NEW GPSET $Q prints its grammar; the element itself was not created. 7 Dec 2026 · E3D 3.1.12 · $Q shows the grammar in E3D 3.1.12: Name, REF, BEFORE, AFTER, DB. The command itself was not run. |
+| <a id="new-snout-st"></a>`NEW SNOUT /…/ST` | A truncated cone — the round mast shaft: DTOP, DBOT, HEIG | Verified | Created in a SUBE; DTOP and DBOT were written and read back. 7 Dec 2026 · E3D 3.1.12 · Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT. 6 Dec 2026 · E3D 3.1.12 · A SNOUT was created in a SUBE. Q HEIG reported 1000 mm and Q POS reported U 500 mm. |
+| <a id="new-pyramid-st"></a>`NEW PYRAMID /…/ST` | A truncated pyramid — a four-sided shaft: XBOT, YBOT, XTOP, YTOP, HEIG | Verified | Created in a SUBE; bottom and top sizes were written and read back. 7 Dec 2026 · E3D 3.1.12 · Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT. 6 Dec 2026 · E3D 3.1.12 · A PYRAMID was created in a SUBE. Its sizes, XOFF and both ORI axis pairs read back: Y E / Z U and Y U / Z E. |
 | <a id="xbot-180"></a>`XBOT 180` | Pyramid: bottom size along X | Verified | XBOT 1000 on a PYRAMID, Q XBOT → Xbottom 1000mm. |
 | <a id="ybot-75"></a>`YBOT 75` | Pyramid: bottom size along Y | Verified | Written and read back on a PYRAMID. |
 | <a id="xtop-75"></a>`XTOP 75` | Pyramid: top size along X | Verified | Written and read back on a PYRAMID. |
 | <a id="ytop-31"></a>`YTOP 31` | Pyramid: top size along Y | Verified | Written and read back on a PYRAMID. |
-| <a id="new-ctorus-ld1-1"></a>`NEW CTORUS /…/LD1-1` | A round-section arc — mast ladder fall protection: RINS, ROUT, ANGLE | Verified | Created in a SUBE. |
+| <a id="new-ctorus-ld1-1"></a>`NEW CTORUS /…/LD1-1` | A round-section arc — mast ladder fall protection: RINS, ROUT, ANGLE | Verified | Created in a SUBE. 7 Dec 2026 · E3D 3.1.12 · Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT. |
 | <a id="rins-335"></a>`RINS 335` | Torus: inside radius | Verified | RINS 300 on a CTORUS, Q RINS → Rinside 300mm. |
 | <a id="rout-365"></a>`ROUT 365` | Torus: outside radius | Verified | ROUT 500 on a CTORUS, Q ROUT → Routside 500mm. |
-| <a id="new-extrusion-pl1-n"></a>`NEW EXTRUSION /…/PL1-N` | An extrusion along an outline: HEIG is the height, the body goes up from its POS | Verified | An EXTRUSION in a SUBE, HEIG 500, a LOOP and four VERTEX inside — Q WVOL matched. |
+| <a id="new-extrusion-pl1-n"></a>`NEW EXTRUSION /…/PL1-N` | An extrusion along an outline: HEIG is the height, the body goes up from its POS | Verified | An EXTRUSION in a SUBE, HEIG 500, a LOOP and four VERTEX inside — Q WVOL matched. 7 Dec 2026 · E3D 3.1.12 · Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT. |
 | <a id="new-vertex-pl1-n-v1"></a>`NEW VERTEX /…/PL1-N-V1` | A point of the extrusion outline; its POS is relative to the outline | Verified | POS E … N … U 0 is counted from the LOOP. |
 | <a id="new-loop-new-vertex"></a>`NEW LOOP / NEW VERTEX` | Outline of an extrusion (EXTRUSION) or a revolution (REVOLUTION), and its points | Verified | A LOOP in an EXTR, four VERTEX with POS relative to the outline — a 1000×600×500 box by Q WVOL. For REVOLUTION the axis is the outline's X, N is the radius. |
-| <a id="new-pipe-new-bran"></a>`NEW PIPE / NEW BRAN` | A pipe and its branch | Verified | PIPE in a zone, BRAN in the PIPE — no errors. |
-| <a id="new-stru-frmw-sbfr-sctn-gensec-pane"></a>`NEW STRU / FRMW / SBFR / SCTN / GENSEC / PANE` | Steel: structure, framework, subframework, section, generic section, panel | Verified | STRU in a zone, FRMW in the STRU, SBFR, SCTN, GENSEC and PANE in the FRMW — no errors. GPSET cannot be created in a zone. |
+| <a id="new-pipe-new-bran"></a>`NEW PIPE / NEW BRAN` | A pipe and its branch | Verified | PIPE in a zone, BRAN in the PIPE — no errors. 7 Dec 2026 · E3D 3.1.12 · PIPE in a temporary zone and BRAN inside it were created in E3D 3.1.12 and read back with Q ATT. |
+| <a id="new-stru-frmw-sbfr-sctn-gensec-pane"></a>`NEW STRU / FRMW / SBFR / SCTN / GENSEC / PANE` | Steel: structure, framework, subframework, section, generic section, panel | Verified | STRU in a zone, FRMW in the STRU, SBFR, SCTN, GENSEC and PANE in the FRMW — no errors. GPSET cannot be created in a zone. 7 Dec 2026 · E3D 3.1.12 · STRU, FRMW, SBFR, SCTN, GENSEC and PANE were created one inside another in E3D 3.1.12 and read back with Q ATT. |
 
 ## Find and look
 
@@ -135,9 +135,9 @@ Read-only. These commands change nothing — use them freely.
 | Command | What it does | Status | Note |
 |---|---|---|---|
 | <a id="q-pos"></a>`Q POS` | Current element's coordinates | Verified | Position E 10000mm N 0mm U 0mm |
-| <a id="q-att"></a>`Q ATT` | All attributes of the current element | Verified | The fullest answer — and the way to check a result. |
-| <a id="q-name"></a>`Q NAME` | Name | Verified |  |
-| <a id="q-type"></a>`Q TYPE` | Element type | Verified |  |
+| <a id="q-att"></a>`Q ATT` | All attributes of the current element | Verified | The fullest answer — and the way to check a result. 7 Dec 2026 · E3D 3.1.12 · Read on new elements of 41 types in E3D 3.1.12. |
+| <a id="q-name"></a>`Q NAME` | Name | Verified | 7 Dec 2026 · E3D 3.1.12 · Read on new elements of 41 types in E3D 3.1.12. |
+| <a id="q-type"></a>`Q TYPE` | Element type | Verified | 7 Dec 2026 · E3D 3.1.12 · Read on new elements of 41 types in E3D 3.1.12. |
 | <a id="q-owner"></a>`Q OWNER` | Owner | Verified |  |
 | <a id="q-ref"></a>`Q REF` | Stable reference like =12345678/26685 | Verified | Does not depend on numbering — the best way to address an element. |
 | <a id="q-mem"></a>`Q MEM` | Members: what is inside | Verified | Prints =ref references of all members at once. |
@@ -152,10 +152,10 @@ Read-only. These commands change nothing — use them freely.
 | <a id="q-purp"></a>`Q PURP` | Purpose mark (PURPOSE) | Verified | Prints Purpose PMLC. |
 | <a id="q-ori"></a>`Q ORI` | Orientation | Verified | Prints Orientation Y is N and Z is U. |
 | <a id="next"></a>`NEXT` | To the next member of the same owner | Verified | From ELCONN 1 to ELCONN 2 and 3. |
-| <a id="new-equi-q"></a>`NEW EQUI $Q` | $Q after a command — its syntax in this build | Verified | The main scouting tool (but the grammar is incomplete: WRT is missing from POS $Q, yet it works). |
+| <a id="new-equi-q"></a>`NEW EQUI $Q` | $Q after a command — its syntax in this build | Verified | The main scouting tool (but the grammar is incomplete: WRT is missing from POS $Q, yet it works). 7 Dec 2026 · E3D 3.1.12 · $Q shows in E3D 3.1.12: Name, REF, BEFORE, AFTER, DB. |
 | <a id="id"></a>`ID @` | Pick an element with a click in 3D | Verified | ID @ + click — the element becomes current. Esc does not leave the mode. |
 | <a id="syn"></a>`SYN` | This does NOT work | Fails | There is no such command: CP: Syntax error. |
-| <a id="desclash"></a>`DESCLASH …` | Clash checking | Documented | $Q of your build: CHECK, CHECKADD, BOXCHECK, EXCLUDE, LIMITS, WITHIN, CLEARANCE, TOUCHING, REPORT, CLASHLIST. Not run. |
+| <a id="desclash"></a>`DESCLASH …` | Clash checking | Documented | $Q of your build: CHECK, CHECKADD, BOXCHECK, EXCLUDE, LIMITS, WITHIN, CLEARANCE, TOUCHING, REPORT, CLASHLIST. Not run. 7 Dec 2026 · E3D 3.1.12 · $Q shows the grammar in E3D 3.1.12: CHECK, CHECKADD, BOXCHECK, OBSTRUCTION, EXCLUDE, REPORT and more. The command itself was not run. |
 | <a id="clash"></a>`CLASH` | This does NOT work | Fails | CLASH $Q — CP: Syntax error. For clashes use DESCLASH. |
 
 ## Change
@@ -177,8 +177,8 @@ These write to the database. There is no UNDO command, but rollback exists and i
 | <a id="unclaim-all"></a>`UNCLAIM ALL` | Release claims | Seen in code |  |
 | <a id="lock-all"></a>`LOCK ALL` | Lock against changes | Verified | Q LOCK afterwards — Lock true. |
 | <a id="undo"></a>`UNDO` | There is no command with this name | Fails | CP: Syntax error. Rollback is called differently — see the next rows. |
-| <a id="markdb-before-bulk-edit"></a>`MARKDB \|before bulk edit\|` | Set a rollback mark BEFORE the operation | Verified | Both forms ran: MARKDB \|probe\| and MARKDB 'probe'. WITHOUT quotes — CP: Syntax error, as with DESC and CABLAY. PML Console puts a mark as the first line of every code it writes. |
-| <a id="undodb"></a>`UNDODB` | Roll the database back to the last mark | Verified | Restored a broken DESC, undid a rename and the creation of an element; UNDODB n goes back n MARKS (not n edits). After SAVEWORK there is no mark any more — No mark to UNDO to. |
+| <a id="markdb-before-bulk-edit"></a>`MARKDB \|before bulk edit\|` | Set a rollback mark BEFORE the operation | Verified | Both forms ran: MARKDB \|probe\| and MARKDB 'probe'. WITHOUT quotes — CP: Syntax error, as with DESC and CABLAY. PML Console puts a mark as the first line of every code it writes. 7 Dec 2026 · E3D 3.1.12 · Set four times in E3D 3.1.12 before creating temporary elements. |
+| <a id="undodb"></a>`UNDODB` | Roll the database back to the last mark | Verified | Restored a broken DESC, undid a rename and the creation of an element; UNDODB n goes back n MARKS (not n edits). After SAVEWORK there is no mark any more — No mark to UNDO to. 7 Dec 2026 · E3D 3.1.12 · Four marks in E3D 3.1.12: each UNDODB removed the temporary zone with all its elements and freed the zone name. |
 | <a id="incl-12345678-6393"></a>`INCL =12345678/6393` | Same as INCLUDE | Verified | Abbreviation. |
 | <a id="redodb"></a>`REDODB` | Redo what UNDODB undid | Verified | UNDODB removed a new tray, REDODB brought it back, UNDODB removed it again. |
 | <a id="clearmark"></a>`CLEARMARK` | Clear rollback marks | Documented | In the $Q grammar; not run. |
@@ -241,7 +241,7 @@ Found in real PML code, then verified in E3D 2.1. Works from a macro file (Paste
 | Command | What it does | Status | Note |
 |---|---|---|---|
 | <a id="syscom-cmd-c-mkdir-c-temp-out"></a>`SYSCOM 'cmd /c mkdir C:\Temp\OUT'` | Run a Windows command from PML | Verified | The command ran and the file was created. The value goes in single quotes or vertical bars: SYSCOM \|$!cmd\|. No admin rights needed. |
-| <a id="ce-attributes"></a>`!!CE.Attributes()` | Array of the names of all attributes of the current element | Verified | Includes project UDAs. |
+| <a id="ce-attributes"></a>`!!CE.Attributes()` | Array of the names of all attributes of the current element | Verified | Includes project UDAs. 7 Dec 2026 · E3D 3.1.12 · Returned the attribute list of new elements of 41 types and of the site in E3D 3.1.12; $!name $Q asked the grammar of each attribute. |
 | <a id="f-object-file-c-temp-out-csv"></a>`!f = object FILE('C:\Temp\out.csv')` | Open a file from PML | Verified | Works in a macro file; PMLLIB not needed. |
 | <a id="lines-f-readfile"></a>`!lines = !f.ReadFile()` | Read a file into an array of lines | Verified | Returned an <ARRAY> of lines. ENCODING: a file saved by Notepad in UTF-8 came in as mojibake — ReadFile reads a single-byte code page, so save files for reading in ANSI. On write non-Latin text comes out right — the two directions are not symmetric. |
 | <a id="f-writefile-overwrite-lines"></a>`!f.WriteFile('OVERWRITE', !lines)` | Write an array of lines to a file | Verified | Writes UTF-8 with BOM, read correctly by Notepad and Excel — no PMLLIB, no admin rights. A PML string is at most ~1000 characters, and one written line must stay under ~800 bytes. |
@@ -263,15 +263,15 @@ Works right in the Command Line. Anything beyond substitution lives in a macro f
 |---|---|---|---|
 | <a id="x-3"></a>`!!x = 3` | Global variable, lives for the whole session | Verified | Non-Latin text in the value works. |
 | <a id="x-3-2"></a>`!x = 3` | Local — only inside a macro | Verified | In the Command Line it does not survive to the next line — use !!x there. |
-| <a id="var-x-name"></a>`VAR !!x NAME` | Read an attribute of the current element into a variable | Verified | Works in the Command Line too. VAR reads an attribute of any type into a string; !x = NAME fails if the types do not match. |
-| <a id="p-x"></a>`$P $!!x` | Print the value | Verified |  |
+| <a id="var-x-name"></a>`VAR !!x NAME` | Read an attribute of the current element into a variable | Verified | Works in the Command Line too. VAR reads an attribute of any type into a string; !x = NAME fails if the types do not match. 7 Dec 2026 · E3D 3.1.12 · In E3D 3.1.12 VAR read NAME, TYPE, OWNER, REF, XLEN, POS and ORI of a new BOX. An attribute the element does not have gives an error text: Element BOX ... does not have attribute DTOP. |
+| <a id="p-x"></a>`$P $!!x` | Print the value | Verified | 7 Dec 2026 · E3D 3.1.12 · $P printed markers and values of variables in every macro block in E3D 3.1.12. |
 | <a id="cmd-q-name-then-cmd"></a>`!!cmd = 'Q NAME'   then   $!!cmd` | Run a command built as a string | Verified | The only way found to be dynamic without a macro. |
 | <a id="var-eq-collect-all-equi-with-type-eq-equi-for-ce"></a>`VAR !!eq COLLECT ALL EQUI WITH ( TYPE EQ 'EQUI' ) FOR CE` | Collect elements with a filter | Verified | Collects, but the result has no array methods: !!eq.Size() is an error. do !e values !!eq works. |
-| <a id="if-then-endif"></a>`if … then … endif` | Condition | Macro only | Plain paste — PML: Invalid syntax. Through right-click → Paste as Macro it works. |
-| <a id="do-enddo"></a>`do … enddo` | Loop | Macro only | The same. |
+| <a id="if-then-endif"></a>`if … then … endif` | Condition | Macro only | Plain paste — PML: Invalid syntax. Through right-click → Paste as Macro it works. 7 Dec 2026 · E3D 3.1.12 · if, do values and handle ran inside macro files in E3D 3.1.12. |
+| <a id="do-enddo"></a>`do … enddo` | Loop | Macro only | The same. 7 Dec 2026 · E3D 3.1.12 · if, do values and handle ran inside macro files in E3D 3.1.12. |
 | <a id="var-x-owner"></a>`VAR !!x OWNER` | An element's owner into a variable — then $!!x goes to it | Verified | Returns '/name'. |
 | <a id="var-x-collect-all-cwbran-with-unset-desc-for-pml"></a>`VAR !x COLLECT ALL CWBRAN WITH (UNSET(DESC)) FOR /PMLC` | Collect with a condition on an attribute | Verified | Gave 2 of 6 — exactly the number without a description. Logical functions apply to attributes inside WITH. |
-| <a id="var-s-collect-all-site-for-world"></a>`VAR !s COLLECT ALL SITE FOR WORLD` | Collect across the whole database | Verified |  |
+| <a id="var-s-collect-all-site-for-world"></a>`VAR !s COLLECT ALL SITE FOR WORLD` | Collect across the whole database | Verified | 7 Dec 2026 · E3D 3.1.12 · COLLECT ALL BOX FOR a temporary zone found 1 element and FOR WORLD found 12 in E3D 3.1.12. A type that does not exist gives a syntax error. |
 | <a id="nm-name"></a>`!nm = NAME` | An attribute of the current element into a variable (in a macro) | Verified | !x = REF — the reference. If !x already holds a string and the attribute is a number — incompatible types. |
 | <a id="a-object-array"></a>`!!a = object ARRAY()` | An array; .Append() adds | Verified |  |
 | <a id="h"></a>`$H` | Help | Fails | $H $Q gives (47,51) CP: Illegal ESC-H command. For syntax help put $Q after a command. |
@@ -287,16 +287,16 @@ E3D 2.1 runs PML2 with full backward compatibility with PML1: one interpreter, b
 | <a id="if-x-5-and-n-matchwild-pipe-then"></a>`if ( !x > 5 and !n.Matchwild('PIPE*') ) then` | Condition, PML2 form | Fails | The > sign in a condition gives Meaningless symbol(s) and stops the macro. Use the words GT, LT, EQ. |
 | <a id="do-i-from-1-to-10"></a>`do !i from 1 to 10` | Counting loop | Macro only | In a macro do !i from 1 to 3 printed 1, 2, 3. |
 | <a id="do-i-from-1-to-10-by-2"></a>`do !i from 1 to 10 by 2` | Loop with a step | Verified | In a macro: do !i from 1 to 5 by 2 printed 1, 3, 5. |
-| <a id="do-elem-values-array"></a>`do !elem values !array` | Loop over array values | Macro only | In a macro, over an array a, b it printed a, b. |
+| <a id="do-elem-values-array"></a>`do !elem values !array` | Loop over array values | Macro only | In a macro, over an array a, b it printed a, b. 7 Dec 2026 · E3D 3.1.12 · Went over the attribute list of 42 elements in E3D 3.1.12. |
 | <a id="do-i-indices-array"></a>`do !i indices !array` | Loop over indices | Macro only | In a macro, over an array of two it gave the indices 1, 2. |
 | <a id="do-while-flag"></a>`do while ( !flag )` | Loop on a condition — does NOT work | Fails | In a macro: CP: Syntax error, pointing at while; the macro stops (handle does not catch it). Instead — do !i from 1 to N with break if ( … ); break if is not checked yet — not tested yet. |
 | <a id="break"></a>`break` | Leave the loop | Macro only | A 1…5 loop with break at 3 printed 1, 2. |
 | <a id="skip"></a>`skip` | Go to the next iteration | Macro only | A 1…4 loop with skip at 2 printed 1, 3, 4. |
 | <a id="break-if-skip-if"></a>`break if ( … ) / skip if ( … )` | Leave or skip on a condition | Macro only | Both work in a macro; a plain do with break if replaces do while. |
-| <a id="handle-any-endhandle"></a>`handle any … endhandle` | Catch any error | Macro only | Put it right after the line it guards. The error is caught and the macro goes on. |
+| <a id="handle-any-endhandle"></a>`handle any … endhandle` | Catch any error | Macro only | Put it right after the line it guards. The error is caught and the macro goes on. 7 Dec 2026 · E3D 3.1.12 · Caught every expected error in E3D 3.1.12 — an unknown element type, a wrong value, a missing attribute — and the macro went on. |
 | <a id="handle-41-64"></a>`handle (41,64)` | Catch a specific error by number | Documented | Not met in the corpus. Another number is tested — handle (2,109). |
 | <a id="elsehandle-none-elsehandle-any"></a>`elsehandle NONE / elsehandle ANY` | Handler branches: no error / any | Macro only | Both branches work in a macro. |
-| <a id="error-text"></a>`$!!error.text` | Text of the caught error | Macro only | The text of the caught error. q var !!error shows PUBLIC_ERROR with TEXT, LINE, COMMAND, CALLSTACK; there is no code member. |
+| <a id="error-text"></a>`$!!error.text` | Text of the caught error | Macro only | The text of the caught error. q var !!error shows PUBLIC_ERROR with TEXT, LINE, COMMAND, CALLSTACK; there is no code member. 7 Dec 2026 · E3D 3.1.12 · Printed the text and code of each caught error in E3D 3.1.12, for example (2,201) Element BOX ... does not have attribute DTOP. |
 | <a id="return-error-1-could-not-run"></a>`return error 1 'Could not run'` | Raise your own error | Verified | The error text shows in the window, the macro stops. |
 | <a id="m-c-temp-t-mac-arg1-arg2"></a>`$M C:\Temp\t.mac arg1 arg2` | Run a macro from the Command Line | Verified | The only bridge between the command line and the language: the call itself works. |
 | <a id="define-function-name"></a>`define function !!name` | A function in name.pmlfnc | Verified | Works from your own PMLLIB folder placed first in the list: after pml rehash the function from .pmlfnc ran. |

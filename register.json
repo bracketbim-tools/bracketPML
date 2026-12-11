@@ -1,7 +1,7 @@
 {
  "about": "bracketPML register — generated, CC BY 4.0",
  "e3d": "2.1",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "status": {
   "ok": {
    "name": "Verified",
@@ -133,7 +133,14 @@
    "what": "The same, as a command",
    "note": "Arguments $1…$9 work.",
    "st": "ok",
-   "key": "$M"
+   "key": "$M",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Six macro files ran by $M in E3D 3.1.12, each with its own log; a $M inside a macro ran another macro."
+    }
+   ]
   },
   {
    "id": "alpha-log-c-temp-log-txt-overwrite",
@@ -142,7 +149,14 @@
    "what": "Write everything the window prints to a file",
    "note": "Long Q MEM and Q ATT outputs land in full, without the window's truncation. The file is UTF-8 with BOM. Stop with alpha log END.",
    "st": "ok",
-   "key": "ALPHA LOG"
+   "key": "ALPHA LOG",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Opened from inside a macro file six times in E3D 3.1.12; every log was written to its end."
+    }
+   ]
   },
   {
    "id": "alpha-log-end",
@@ -151,7 +165,14 @@
    "what": "Stop writing to the file",
    "note": "",
    "st": "ok",
-   "key": "ALPHA LOG"
+   "key": "ALPHA LOG",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Closed the log six times in E3D 3.1.12."
+    }
+   ]
   },
   {
    "id": "double-click-a-history-line",
@@ -178,7 +199,14 @@
    "what": "See the PML library path from inside E3D",
    "note": "Printed about ten paths. This is an E3D variable, not a Windows one — echo %PMLLIB% in cmd does not see it. But those folders are not writable for a normal user: your own functions and forms through PMLLIB are out of reach.",
    "st": "ok",
-   "key": "Q"
+   "key": "Q",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Printed the PMLLIB path in E3D 3.1.12. Q EVAR without an argument is an incomplete command line."
+    }
+   ]
   },
   {
    "id": "pml-rehash-all",
@@ -277,7 +305,14 @@
    "what": "Create a cable tray in a zone",
    "note": "Owner — ZONE. NEW makes the new element current.",
    "st": "ok",
-   "key": "NEW"
+   "key": "NEW",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB."
+    }
+   ]
   },
   {
    "id": "new-cwbran-pmlc-cwbran-t2-01",
@@ -286,7 +321,14 @@
    "what": "Create a branch in a tray",
    "note": "Owner — CWAY.",
    "st": "ok",
-   "key": "NEW"
+   "key": "NEW",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB."
+    }
+   ]
   },
   {
    "id": "pos-e-0-n-0-u-0",
@@ -295,7 +337,14 @@
    "what": "Set the position",
    "note": "Without WRT — FROM THE OWNER. For a tray branch this is where the tray is: the edit gizmo sits on the branch's POS. For a primitive POS is its centre, inside a SUBE — from the SUBE. No minus sign needed: use W / S / D.",
    "st": "ok",
-   "key": "POS"
+   "key": "POS",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "On a new BOX in E3D 3.1.12: POS E 100 N 200 U 300 was set and read back as the same values."
+    }
+   ]
   },
   {
    "id": "pos-e-0-n-0-u-0-wrt-world",
@@ -367,7 +416,14 @@
    "what": "Create the head attachment point",
    "note": "Has no coordinates of its own. NEW moves CE — go back to the branch.",
    "st": "ok",
-   "key": "NEW HATTA"
+   "key": "NEW HATTA",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB."
+    }
+   ]
   },
   {
    "id": "new-tatta",
@@ -376,7 +432,14 @@
    "what": "Create the tail attachment point",
    "note": "The same.",
    "st": "ok",
-   "key": "NEW TATTA"
+   "key": "NEW TATTA",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB."
+    }
+   ]
   },
   {
    "id": "new-rpath",
@@ -385,7 +448,14 @@
    "what": "Create a route",
    "note": "Creates NO points: Q MEM right after it is unset.",
    "st": "ok",
-   "key": "NEW"
+   "key": "NEW",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB."
+    }
+   ]
   },
   {
    "id": "new-pointr",
@@ -394,7 +464,14 @@
    "what": "Add a route point",
    "note": "Needed twice for a straight branch. CE does NOT move to the new point — set coordinates in a second pass.",
    "st": "ok",
-   "key": "NEW"
+   "key": "NEW",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB."
+    }
+   ]
   },
   {
    "id": "cablay-cen",
@@ -484,7 +561,14 @@
    "what": "Branch connection sequence",
    "note": "Do NOT create it by hand: a tee connection creates it itself, and later branches go into the same one.",
    "st": "ok",
-   "key": "NEW CONSEQ"
+   "key": "NEW CONSEQ",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created in a temporary zone in E3D 3.1.12 and read back with Q ATT; the zone was removed with UNDODB."
+    }
+   ]
   },
   {
    "id": "usematerial",
@@ -520,7 +604,14 @@
    "what": "Create equipment in a zone",
    "note": "",
    "st": "ok",
-   "key": "NEW EQUI"
+   "key": "NEW EQUI",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created in a temporary zone in E3D 3.1.12; the full name NEW EQUIPMENT creates the same type."
+    }
+   ]
   },
   {
    "id": "new-sube-test-equi-001-sube-1",
@@ -529,7 +620,14 @@
    "what": "Sub-equipment inside equipment",
    "note": "Owner — EQUIPMENT only. A SUBE has DESC.",
    "st": "ok",
-   "key": "NEW SUBE"
+   "key": "NEW SUBE",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created inside a new EQUI in E3D 3.1.12; the full name NEW SUBEQUIPMENT creates the same type."
+    }
+   ]
   },
   {
    "id": "new-box-test-equi-001-box-1",
@@ -538,7 +636,14 @@
    "what": "Box",
    "note": "Owner — EQUI or SUBE. POS is the centre of the box. A BOX has no DESC.",
    "st": "ok",
-   "key": "NEW BOX"
+   "key": "NEW BOX",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created inside a new SUBE in E3D 3.1.12 with XLEN, YLEN and ZLEN 1000; read back with Q ATT."
+    }
+   ]
   },
   {
    "id": "xlen-1000",
@@ -547,7 +652,14 @@
    "what": "Length along X",
    "note": "Accepts 0 and negative values too — E3D does not check sizes; your generator must.",
    "st": "ok",
-   "key": "XLEN"
+   "key": "XLEN",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "XLEN 1234 was set on a new BOX in E3D 3.1.12 and read back as 1234 mm."
+    }
+   ]
   },
   {
    "id": "ylen-1000",
@@ -574,7 +686,14 @@
    "what": "Cylinder",
    "note": "DIAM and HEIG. POS is the centre of the cylinder.",
    "st": "ok",
-   "key": "NEW CYLINDER"
+   "key": "NEW CYLINDER",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT."
+    }
+   ]
   },
   {
    "id": "diam-800",
@@ -613,6 +732,11 @@
    "key": "NEW NCYLINDER",
    "evidence": [
     {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created inside a new BOX in E3D 3.1.12 with its sizes and read back with Q ATT."
+    },
+    {
      "date": "2026-12-06",
      "e3d": "3.1.12",
      "result": "An NCYLINDER was created inside a BOX. Diameter 250 mm and height 200 mm were read back."
@@ -626,7 +750,14 @@
    "what": "Rectangular cut-out",
    "note": "Created inside a BOX; XLEN / YLEN / ZLEN were written.",
    "st": "ok",
-   "key": "NEW NBOX"
+   "key": "NEW NBOX",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created inside a new BOX in E3D 3.1.12 with its sizes and read back with Q ATT."
+    }
+   ]
   },
   {
    "id": "delete-equi",
@@ -644,7 +775,14 @@
    "what": "Equipment nozzle",
    "note": "Created in an EQUI even without a specification — Catref Nulref, Temperature −100000degC. Its look in 3D and connecting to it were not checked.",
    "st": "ok",
-   "key": "NEW"
+   "key": "NEW",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "In E3D 3.1.12 (training project) NEW NOZZLE inside a ZONE was refused: Cannot create a NOZZ at this level. Inside an EQUI it was not tried."
+    }
+   ]
   },
   {
    "id": "new-elconn",
@@ -653,7 +791,14 @@
    "what": "Electrical connection point",
    "note": "Created directly in an EQUI, POS works; by default Y is N and Z is U, Catref empty. Like a nozzle on a pipe — a cable connects to it. On real catalogue boxes the link to the catalogue is CATREF, not SPREF. Look in 3D and cable connection not checked.",
    "st": "ok",
-   "key": "NEW ELCONN"
+   "key": "NEW ELCONN",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created inside a new EQUI in E3D 3.1.12 and read back with Q ATT."
+    }
+   ]
   },
   {
    "id": "purpose-pmlc",
@@ -716,7 +861,14 @@
    "what": "Cone (also NEW SNOUT, DISH, PYRAMID, CTORUS, RTORUS, SLCYLINDER, EXTRUSION, REVOLUTION, POLYHEDRON)",
    "note": "All ten were created in a SUBE with sizes; the Q ATT of each is in the bracketPML attribute reference. Before: DMRM 2.1, Primitive category; not run.",
    "st": "ok",
-   "key": "NEW CONE"
+   "key": "NEW CONE",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT."
+    }
+   ]
   },
   {
    "id": "new-ncone",
@@ -725,7 +877,14 @@
    "what": "Negative cone — a cut-out (also NSNOUT, NDISH, NPYRAMID, NCTORUS, NRTORUS, NSLCYLINDER)",
    "note": "All seven were created inside a BOX.",
    "st": "ok",
-   "key": "NEW NCONE"
+   "key": "NEW NCONE",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created inside a new BOX in E3D 3.1.12 with its sizes and read back with Q ATT."
+    }
+   ]
   },
   {
    "id": "radi-500",
@@ -777,7 +936,14 @@
    "what": "A set (collection) of elements",
    "note": "NEW GPSET $Q prints its grammar; the element itself was not created.",
    "st": "doc",
-   "key": "NEW GPSET"
+   "key": "NEW GPSET",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "$Q shows the grammar in E3D 3.1.12: Name, REF, BEFORE, AFTER, DB. The command itself was not run."
+    }
+   ]
   },
   {
    "id": "new-snout-st",
@@ -788,6 +954,11 @@
    "st": "ok",
    "key": "NEW SNOUT",
    "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT."
+    },
     {
      "date": "2026-12-06",
      "e3d": "3.1.12",
@@ -804,6 +975,11 @@
    "st": "ok",
    "key": "NEW PYRAMID",
    "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT."
+    },
     {
      "date": "2026-12-06",
      "e3d": "3.1.12",
@@ -854,7 +1030,14 @@
    "what": "A round-section arc — mast ladder fall protection: RINS, ROUT, ANGLE",
    "note": "Created in a SUBE.",
    "st": "ok",
-   "key": "NEW CTORUS"
+   "key": "NEW CTORUS",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT."
+    }
+   ]
   },
   {
    "id": "rins-335",
@@ -881,7 +1064,14 @@
    "what": "An extrusion along an outline: HEIG is the height, the body goes up from its POS",
    "note": "An EXTRUSION in a SUBE, HEIG 500, a LOOP and four VERTEX inside — Q WVOL matched.",
    "st": "ok",
-   "key": "NEW EXTRUSION"
+   "key": "NEW EXTRUSION",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT."
+    }
+   ]
   },
   {
    "id": "new-vertex-pl1-n-v1",
@@ -908,7 +1098,14 @@
    "what": "A pipe and its branch",
    "note": "PIPE in a zone, BRAN in the PIPE — no errors.",
    "st": "ok",
-   "key": "NEW"
+   "key": "NEW",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "PIPE in a temporary zone and BRAN inside it were created in E3D 3.1.12 and read back with Q ATT."
+    }
+   ]
   },
   {
    "id": "new-stru-frmw-sbfr-sctn-gensec-pane",
@@ -917,7 +1114,14 @@
    "what": "Steel: structure, framework, subframework, section, generic section, panel",
    "note": "STRU in a zone, FRMW in the STRU, SBFR, SCTN, GENSEC and PANE in the FRMW — no errors. GPSET cannot be created in a zone.",
    "st": "ok",
-   "key": "NEW"
+   "key": "NEW",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "STRU, FRMW, SBFR, SCTN, GENSEC and PANE were created one inside another in E3D 3.1.12 and read back with Q ATT."
+    }
+   ]
   },
   {
    "id": "q-pos",
@@ -935,7 +1139,14 @@
    "what": "All attributes of the current element",
    "note": "The fullest answer — and the way to check a result.",
    "st": "ok",
-   "key": "Q"
+   "key": "Q",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Read on new elements of 41 types in E3D 3.1.12."
+    }
+   ]
   },
   {
    "id": "q-name",
@@ -944,7 +1155,14 @@
    "what": "Name",
    "note": "",
    "st": "ok",
-   "key": "Q"
+   "key": "Q",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Read on new elements of 41 types in E3D 3.1.12."
+    }
+   ]
   },
   {
    "id": "q-type",
@@ -953,7 +1171,14 @@
    "what": "Element type",
    "note": "",
    "st": "ok",
-   "key": "Q"
+   "key": "Q",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Read on new elements of 41 types in E3D 3.1.12."
+    }
+   ]
   },
   {
    "id": "q-owner",
@@ -1088,7 +1313,14 @@
    "what": "$Q after a command — its syntax in this build",
    "note": "The main scouting tool (but the grammar is incomplete: WRT is missing from POS $Q, yet it works).",
    "st": "ok",
-   "key": "NEW EQUI"
+   "key": "NEW EQUI",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "$Q shows in E3D 3.1.12: Name, REF, BEFORE, AFTER, DB."
+    }
+   ]
   },
   {
    "id": "id",
@@ -1115,7 +1347,14 @@
    "what": "Clash checking",
    "note": "$Q of your build: CHECK, CHECKADD, BOXCHECK, EXCLUDE, LIMITS, WITHIN, CLEARANCE, TOUCHING, REPORT, CLASHLIST. Not run.",
    "st": "doc",
-   "key": "DESCLASH"
+   "key": "DESCLASH",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "$Q shows the grammar in E3D 3.1.12: CHECK, CHECKADD, BOXCHECK, OBSTRUCTION, EXCLUDE, REPORT and more. The command itself was not run."
+    }
+   ]
   },
   {
    "id": "clash",
@@ -1250,7 +1489,14 @@
    "what": "Set a rollback mark BEFORE the operation",
    "note": "Both forms ran: MARKDB |probe| and MARKDB 'probe'. WITHOUT quotes — CP: Syntax error, as with DESC and CABLAY. PML Console puts a mark as the first line of every code it writes.",
    "st": "ok",
-   "key": "MARKDB"
+   "key": "MARKDB",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Set four times in E3D 3.1.12 before creating temporary elements."
+    }
+   ]
   },
   {
    "id": "undodb",
@@ -1259,7 +1505,14 @@
    "what": "Roll the database back to the last mark",
    "note": "Restored a broken DESC, undid a rename and the creation of an element; UNDODB n goes back n MARKS (not n edits). After SAVEWORK there is no mark any more — No mark to UNDO to.",
    "st": "ok",
-   "key": "UNDODB"
+   "key": "UNDODB",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Four marks in E3D 3.1.12: each UNDODB removed the temporary zone with all its elements and freed the zone name."
+    }
+   ]
   },
   {
    "id": "incl-12345678-6393",
@@ -1637,7 +1890,14 @@
    "what": "Array of the names of all attributes of the current element",
    "note": "Includes project UDAs.",
    "st": "ok",
-   "key": "!"
+   "key": "!",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Returned the attribute list of new elements of 41 types and of the site in E3D 3.1.12; $!name $Q asked the grammar of each attribute."
+    }
+   ]
   },
   {
    "id": "f-object-file-c-temp-out-csv",
@@ -1727,7 +1987,14 @@
    "what": "Read an attribute of the current element into a variable",
    "note": "Works in the Command Line too. VAR reads an attribute of any type into a string; !x = NAME fails if the types do not match.",
    "st": "ok",
-   "key": "VAR"
+   "key": "VAR",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "In E3D 3.1.12 VAR read NAME, TYPE, OWNER, REF, XLEN, POS and ORI of a new BOX. An attribute the element does not have gives an error text: Element BOX ... does not have attribute DTOP."
+    }
+   ]
   },
   {
    "id": "p-x",
@@ -1736,7 +2003,14 @@
    "what": "Print the value",
    "note": "",
    "st": "ok",
-   "key": "$P"
+   "key": "$P",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "$P printed markers and values of variables in every macro block in E3D 3.1.12."
+    }
+   ]
   },
   {
    "id": "cmd-q-name-then-cmd",
@@ -1763,7 +2037,14 @@
    "what": "Condition",
    "note": "Plain paste — PML: Invalid syntax. Through right-click → Paste as Macro it works.",
    "st": "mac",
-   "key": "IF"
+   "key": "IF",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "if, do values and handle ran inside macro files in E3D 3.1.12."
+    }
+   ]
   },
   {
    "id": "do-enddo",
@@ -1772,7 +2053,14 @@
    "what": "Loop",
    "note": "The same.",
    "st": "mac",
-   "key": "DO"
+   "key": "DO",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "if, do values and handle ran inside macro files in E3D 3.1.12."
+    }
+   ]
   },
   {
    "id": "var-x-owner",
@@ -1799,7 +2087,14 @@
    "what": "Collect across the whole database",
    "note": "",
    "st": "ok",
-   "key": "VAR"
+   "key": "VAR",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "COLLECT ALL BOX FOR a temporary zone found 1 element and FOR WORLD found 12 in E3D 3.1.12. A type that does not exist gives a syntax error."
+    }
+   ]
   },
   {
    "id": "nm-name",
@@ -1880,7 +2175,14 @@
    "what": "Loop over array values",
    "note": "In a macro, over an array a, b it printed a, b.",
    "st": "mac",
-   "key": "DO"
+   "key": "DO",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Went over the attribute list of 42 elements in E3D 3.1.12."
+    }
+   ]
   },
   {
    "id": "do-i-indices-array",
@@ -1934,7 +2236,14 @@
    "what": "Catch any error",
    "note": "Put it right after the line it guards. The error is caught and the macro goes on.",
    "st": "mac",
-   "key": "HANDLE"
+   "key": "HANDLE",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Caught every expected error in E3D 3.1.12 — an unknown element type, a wrong value, a missing attribute — and the macro went on."
+    }
+   ]
   },
   {
    "id": "handle-41-64",
@@ -1961,7 +2270,14 @@
    "what": "Text of the caught error",
    "note": "The text of the caught error. q var !!error shows PUBLIC_ERROR with TEXT, LINE, COMMAND, CALLSTACK; there is no code member.",
    "st": "mac",
-   "key": "$!"
+   "key": "$!",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "e3d": "3.1.12",
+     "result": "Printed the text and code of each caught error in E3D 3.1.12, for example (2,201) Element BOX ... does not have attribute DTOP."
+    }
+   ]
   },
   {
    "id": "return-error-1-could-not-run",

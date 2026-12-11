@@ -1,12 +1,13 @@
 # Attributes
 
-The standard attributes of AVEVA E3D 2.1 elements that we know: the list, owners and members follow the Data Model Reference Manual 2.1 (page reference for each type); the descriptions, statuses and notes are ours. «Accepts» is what `<ATTRIBUTE> $Q` printed in E3D 2.1; empty — not asked yet. User-defined attributes of a project (`:NAME`) are not here.
+The standard attributes of AVEVA E3D elements that we know: the list, owners and members follow the Data Model Reference Manual 2.1 (page reference for each type); the descriptions, statuses and notes are ours. «Accepts» is what `<ATTRIBUTE> $Q` printed in E3D 2.1 and E3D 3.1.12; where the builds differ or only one was asked, the build is named; «not on the elements we created» — the attribute is in the manual, but the elements we created in that build do not have it; empty — not asked yet. Attributes that Q ATT printed in another build and the manual does not list go out by name, with the status and what they take. User-defined attributes of a project (`:NAME`) are not here.
 
 | Status | Meaning |
 |---|---|
 | **Command verified** | The command that writes or reads it ran in E3D — on at least one element type; the register row says which. |
 | **In a real model** | Printed by Q ATT on a real model; not written by us yet. |
 | **Manual only** | In the Data Model Reference Manual 2.1; not in our model dumps. |
+| **Printed by Q ATT** | Q ATT printed it on an element we created in the build named on the row; the manual 2.1 does not list it — not described yet. |
 
 ## Cable trays
 
@@ -27,7 +28,7 @@ Owners: CONVEYOR, ZONE · Members: CWBRAN · DMRM 5.09.129
 | `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified | A code word, up to 4 characters by DMRM. |
 | `Function` | Free text: what the element is for | text in \|bars\| or 'quotes' | In a real model |  |
 | `Underground` | Flag: the route runs below ground | TRUE / FALSE (YES / NO, ON / OFF) | In a real model |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |
 
 In a real dump but not in the manual: `Type`, `Lock`, `Owner`
 
@@ -70,7 +71,7 @@ Owners: CWAY · Members: RBRAN, CTMTRL, HATTA, RPATH, RTFEAT, SEGSEQ, TATTA · D
 | `TCRef` | What the end of the branch is connected to | a reference: /NAME, =ref or NULREF | In a real model |  |
 | `Underground` | Flag: the route runs below ground | TRUE / FALSE (YES / NO, ON / OFF) | In a real model |  |
 | `VShape` | Shape of the tray section | a number | In a real model |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |
 
 In a real dump but not in the manual: `Type`, `Lock`, `Owner`, `AHeight`, `UseMaterial`, `Fixedb`
 
@@ -101,7 +102,8 @@ Owners: RPATH · Members: — · DMRM 5.09.138
 | `Position` | Where the element sits, measured from its owner | a position: E … N … U … (WRT …) | Command verified |  |
 | `Function` | Free text: what the element is for | text in \|bars\| or 'quotes' | In a real model |  |
 | `SIGREF` | Link to a significant point | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `PointType` | Kind of route point |  | Manual only |  |
+| `PointType` | Kind of route point | not on the elements we created | Manual only |  |
+| `PoiType` | — | text in \|bars\| or 'quotes' (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
 
 ### HATTA — Head attachment point
 
@@ -196,10 +198,15 @@ Owners: CONVEYOR, ZONE · Members: AIDGROUP, BOX, BPANEL, CONE, CTORUS, CYLINDER
 | `Usrweight` | Weight typed in by hand | a value or an expression | In a real model |  |
 | `Usrwweight` | Weight with contents (wet), typed in by hand | a value or an expression | In a real model |  |
 | `Uwmtxt` | Text kept for the weight manager | text in \|bars\| or 'quotes' | In a real model |  |
-| `Invfarray` | List of inventory items |  | Manual only |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
-| `Stmf` | Pointer that picks the template |  | Manual only |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Invfarray` | List of inventory items | not on the elements we created | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
+| `Stmf` | Pointer that picks the template | not on the elements we created | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |
+| `Impdchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Imprchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Imprpchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Impstchange` | — | a number (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Impvcount` | — | a number (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
 
 In a real dump but not in the manual: `Type`, `Lock`, `Owner`
 
@@ -235,10 +242,15 @@ Owners: EQUIPMENT · Members: BPANEL, BOX, CONE, CTORUS, CYLINDER, DDSE, DISH, D
 | `Usrweight` | Weight typed in by hand | a value or an expression | In a real model |  |
 | `Usrwweight` | Weight with contents (wet), typed in by hand | a value or an expression | In a real model |  |
 | `Uwmtxt` | Text kept for the weight manager | text in \|bars\| or 'quotes' | In a real model |  |
-| `Invfarray` | List of inventory items |  | Manual only |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
-| `Stmf` | Pointer that picks the template |  | Manual only |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Invfarray` | List of inventory items | not on the elements we created | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
+| `Stmf` | Pointer that picks the template | not on the elements we created | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |
+| `Impdchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Imprchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Imprpchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Impstchange` | — | a number (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Impvcount` | — | a number (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
 
 ### NOZZLE — Nozzle
 
@@ -248,30 +260,30 @@ Owners: EQUIPMENT, SUBEQUIPMENT, TMPLATE · Members: DDSE, DPSET, TMPLATE · DMR
 
 | Attribute | What it is | Accepts | Status | Note |
 |---|---|---|---|---|
-| `Angle` | How far the shape sweeps or turns, in degrees | an angle, or as a direction | Command verified |  |
-| `Description` | Free text about the element; text with spaces goes in \|bars\| | text in \|bars\| or 'quotes' | Command verified |  |
-| `Desparam` | A list of numeric design values | a number | Command verified |  |
-| `Height` | Length along the local Z axis | a number | Command verified |  |
-| `Name` | The element’s name; it starts with a slash | a name: /NAME | Command verified |  |
-| `Orientation` | Which way the element’s axes point | a direction; ORI as Y IS N AND Z IS U | Command verified |  |
-| `Position` | Where the element sits, measured from its owner | a position: E … N … U … (WRT …) | Command verified |  |
-| `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified |  |
-| `Radius` | A radius of the shape (for a dish, the knuckle) | a number | Command verified |  |
-| `Bselector` | Text that picks which bolts the connection takes | text in \|bars\| or 'quotes' | In a real model |  |
-| `Catref` | Points to the catalogue component this element is drawn from | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Cref` | Points to whatever is connected here, such as a pipe branch | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Duty` | Free text: what the connection carries | text in \|bars\| or 'quotes' | In a real model |  |
-| `Function` | Free text: what the element is for | text in \|bars\| or 'quotes' | In a real model |  |
-| `Inprtref` | Paint on the inside (link) | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Ispec` | Link to the insulation specification | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Ouprtref` | Paint on the outside (link) | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Pressure` | Design pressure of the connection | a number | In a real model |  |
-| `Temperature` | Design temperature of the connection | a number | In a real model |  |
-| `TPressure` | Pressure used to test the connection | a number | In a real model |  |
-| `Invfarray` | List of inventory items |  | Manual only |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
-| `SloDirection` | A list of directions the slope follows |  | Manual only |  |
-| `Stmf` | Pointer that picks the template |  | Manual only |  |
+| `Angle` | How far the shape sweeps or turns, in degrees | an angle, or as a direction (E3D 2.1) | Command verified |  |
+| `Description` | Free text about the element; text with spaces goes in \|bars\| | text in \|bars\| or 'quotes' (E3D 2.1) | Command verified |  |
+| `Desparam` | A list of numeric design values | a number (E3D 2.1) | Command verified |  |
+| `Height` | Length along the local Z axis | a number (E3D 2.1) | Command verified |  |
+| `Name` | The element’s name; it starts with a slash | a name: /NAME (E3D 2.1) | Command verified |  |
+| `Orientation` | Which way the element’s axes point | a direction; ORI as Y IS N AND Z IS U (E3D 2.1) | Command verified |  |
+| `Position` | Where the element sits, measured from its owner | a position: E … N … U … (WRT …) (E3D 2.1) | Command verified |  |
+| `Purpose` | A short code word for marking and filtering elements | a word or text (E3D 2.1) | Command verified |  |
+| `Radius` | A radius of the shape (for a dish, the knuckle) | a number (E3D 2.1) | Command verified |  |
+| `Bselector` | Text that picks which bolts the connection takes | text in \|bars\| or 'quotes' (E3D 2.1) | In a real model |  |
+| `Catref` | Points to the catalogue component this element is drawn from | a reference: /NAME, =ref or NULREF (E3D 2.1) | In a real model |  |
+| `Cref` | Points to whatever is connected here, such as a pipe branch | a reference: /NAME, =ref or NULREF (E3D 2.1) | In a real model |  |
+| `Duty` | Free text: what the connection carries | text in \|bars\| or 'quotes' (E3D 2.1) | In a real model |  |
+| `Function` | Free text: what the element is for | text in \|bars\| or 'quotes' (E3D 2.1) | In a real model |  |
+| `Inprtref` | Paint on the inside (link) | a reference: /NAME, =ref or NULREF (E3D 2.1) | In a real model |  |
+| `Ispec` | Link to the insulation specification | a reference: /NAME, =ref or NULREF (E3D 2.1) | In a real model |  |
+| `Ouprtref` | Paint on the outside (link) | a reference: /NAME, =ref or NULREF (E3D 2.1) | In a real model |  |
+| `Pressure` | Design pressure of the connection | a number (E3D 2.1) | In a real model |  |
+| `Temperature` | Design temperature of the connection | a number (E3D 2.1) | In a real model |  |
+| `TPressure` | Pressure used to test the connection | a number (E3D 2.1) | In a real model |  |
+| `Invfarray` | List of inventory items | not on the elements we created (E3D 2.1) | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created (E3D 2.1) | Manual only |  |
+| `SloDirection` | A list of directions the slope follows | not on the elements we created (E3D 2.1) | Manual only |  |
+| `Stmf` | Pointer that picks the template | not on the elements we created (E3D 2.1) | Manual only |  |
 
 
 ## Primitives
@@ -290,12 +302,12 @@ Owners: EQUIPMENT, ENVLOP, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUB
 | `Orientation` | Which way the element’s axes point | a direction; ORI as Y IS N AND Z IS U | Command verified |  |
 | `Position` | Where the element sits, measured from its owner | a position: E … N … U … (WRT …) | Command verified |  |
 | `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified |  |
-| `Xlength` | Size along the local X axis | a number | Command verified |  |
-| `Ylength` | Size along the local Y axis | a number | Command verified |  |
+| `Xlength` | Size along the local X axis | a number (E3D 2.1) · a value or an expression (E3D 3.1.12) | Command verified |  |
+| `Ylength` | Size along the local Y axis | a number (E3D 2.1) · a value or an expression (E3D 3.1.12) | Command verified |  |
 | `Zlength` | Size along the local Z axis | a number | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### CYLINDER — Cylinder
 
@@ -305,7 +317,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 
 | Attribute | What it is | Accepts | Status | Note |
 |---|---|---|---|---|
-| `Diameter` | Full width of the round section | a number | Command verified |  |
+| `Diameter` | Full width of the round section | a number (E3D 2.1) · a value or an expression (E3D 3.1.12) | Command verified |  |
 | `Height` | Length along the local Z axis | a number | Command verified |  |
 | `Level` | The range of drawing levels at which the element is shown | a number | Command verified |  |
 | `Name` | The element’s name; it starts with a slash | a name: /NAME | Command verified |  |
@@ -315,7 +327,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 | `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### CONE — Cone
 
@@ -336,7 +348,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 | `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### SNOUT — Snout
 
@@ -359,7 +371,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 | `Yoffset` | How far the top is shifted from the base along local Y | a number | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### DISH — Dish
 
@@ -369,7 +381,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 
 | Attribute | What it is | Accepts | Status | Note |
 |---|---|---|---|---|
-| `Diameter` | Full width of the round section | a number | Command verified |  |
+| `Diameter` | Full width of the round section | a number (E3D 2.1) · a value or an expression (E3D 3.1.12) | Command verified |  |
 | `Height` | Length along the local Z axis | a number | Command verified |  |
 | `Level` | The range of drawing levels at which the element is shown | a number | Command verified |  |
 | `Name` | The element’s name; it starts with a slash | a name: /NAME | Command verified |  |
@@ -377,10 +389,10 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 | `Orientation` | Which way the element’s axes point | a direction; ORI as Y IS N AND Z IS U | Command verified |  |
 | `Position` | Where the element sits, measured from its owner | a position: E … N … U … (WRT …) | Command verified |  |
 | `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified |  |
-| `Radius` | A radius of the shape (for a dish, the knuckle) | a number | Command verified |  |
+| `Radius` | A radius of the shape (for a dish, the knuckle) | a number (E3D 2.1) · a value or an expression (E3D 3.1.12) | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### PYRAMID — Pyramid
 
@@ -405,7 +417,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 | `Ytop` | Size of the top face along local Y | a number | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### CTORUS — Circular torus
 
@@ -426,7 +438,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 | `Routside` | Distance from the torus centre to its outer edge | a number | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### RTORUS — Rectangular torus
 
@@ -448,7 +460,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 | `Routside` | Distance from the torus centre to its outer edge | a number | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### SLCYLINDER — Slope-bottomed cylinder
 
@@ -458,7 +470,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 
 | Attribute | What it is | Accepts | Status | Note |
 |---|---|---|---|---|
-| `Diameter` | Full width of the round section | a number | Command verified |  |
+| `Diameter` | Full width of the round section | a number (E3D 2.1) · a value or an expression (E3D 3.1.12) | Command verified |  |
 | `Height` | Length along the local Z axis | a number | Command verified |  |
 | `Level` | The range of drawing levels at which the element is shown | a number | Command verified |  |
 | `Name` | The element’s name; it starts with a slash | a name: /NAME | Command verified |  |
@@ -472,7 +484,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 | `Ytshear` | Tilt of the top face, measured about local Y | an angle, or as a direction | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### EXTRUSION — Extrusion
 
@@ -491,7 +503,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 | `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### REVOLUTION — Revolution
 
@@ -510,7 +522,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 | `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### POLYHEDRON — Polyhedron
 
@@ -530,7 +542,7 @@ Owners: EQUIPMENT, JNTBOX, PTRACK, PULLPIT, STRUCTURE, SUBEQUIPMENT, SUBSTRUCTUR
 | `Function` | Free text: what the element is for | text in \|bars\| or 'quotes' | In a real model |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 
 ## Holes (negative primitives)
@@ -549,12 +561,12 @@ Owners: BOX, BPANEL, CONE, CTORUS, CYLINDER, DISH, EXTRUSION, FLOOR, GWALL, PANE
 | `Orientation` | Which way the element’s axes point | a direction; ORI as Y IS N AND Z IS U | Command verified |  |
 | `Position` | Where the element sits, measured from its owner | a position: E … N … U … (WRT …) | Command verified |  |
 | `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified |  |
-| `Xlength` | Size along the local X axis | a number | Command verified |  |
-| `Ylength` | Size along the local Y axis | a number | Command verified |  |
+| `Xlength` | Size along the local X axis | a number (E3D 2.1) · a value or an expression (E3D 3.1.12) | Command verified |  |
+| `Ylength` | Size along the local Y axis | a number (E3D 2.1) · a value or an expression (E3D 3.1.12) | Command verified |  |
 | `Zlength` | Size along the local Z axis | a number | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### NCYLINDER — Negative cylinder
 
@@ -564,7 +576,7 @@ Owners: BOX, BPANEL, CONE, CTORUS, CYLINDER, DISH, EXTRUSION, FLOOR, GWALL, PANE
 
 | Attribute | What it is | Accepts | Status | Note |
 |---|---|---|---|---|
-| `Diameter` | Full width of the round section | a number | Command verified |  |
+| `Diameter` | Full width of the round section | a number (E3D 2.1) · a value or an expression (E3D 3.1.12) | Command verified |  |
 | `Height` | Length along the local Z axis | a number | Command verified |  |
 | `Level` | The range of drawing levels at which the element is shown | a number | Command verified |  |
 | `Name` | The element’s name; it starts with a slash | a name: /NAME | Command verified |  |
@@ -574,7 +586,7 @@ Owners: BOX, BPANEL, CONE, CTORUS, CYLINDER, DISH, EXTRUSION, FLOOR, GWALL, PANE
 | `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### NCONE — Negative cone
 
@@ -595,7 +607,7 @@ Owners: BOX, BPANEL, CONE, CTORUS, CYLINDER, DISH, EXTRUSION, FLOOR, GWALL, PANE
 | `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### NSNOUT — Negative snout
 
@@ -618,7 +630,7 @@ Owners: BOX, BPANEL, CONE, CTORUS, CYLINDER, DISH, EXTRUSION, FLOOR, GWALL, PANE
 | `Yoffset` | How far the top is shifted from the base along local Y | a number | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### NDISH — Negative dish
 
@@ -628,7 +640,7 @@ Owners: BOX, BPANEL, CONE, CTORUS, CYLINDER, DISH, EXTRUSION, FLOOR, GWALL, PANE
 
 | Attribute | What it is | Accepts | Status | Note |
 |---|---|---|---|---|
-| `Diameter` | Full width of the round section | a number | Command verified |  |
+| `Diameter` | Full width of the round section | a number (E3D 2.1) · a value or an expression (E3D 3.1.12) | Command verified |  |
 | `Height` | Length along the local Z axis | a number | Command verified |  |
 | `Level` | The range of drawing levels at which the element is shown | a number | Command verified |  |
 | `Name` | The element’s name; it starts with a slash | a name: /NAME | Command verified |  |
@@ -636,10 +648,10 @@ Owners: BOX, BPANEL, CONE, CTORUS, CYLINDER, DISH, EXTRUSION, FLOOR, GWALL, PANE
 | `Orientation` | Which way the element’s axes point | a direction; ORI as Y IS N AND Z IS U | Command verified |  |
 | `Position` | Where the element sits, measured from its owner | a position: E … N … U … (WRT …) | Command verified |  |
 | `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified |  |
-| `Radius` | A radius of the shape (for a dish, the knuckle) | a number | Command verified |  |
+| `Radius` | A radius of the shape (for a dish, the knuckle) | a number (E3D 2.1) · a value or an expression (E3D 3.1.12) | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### NPYRAMID — Negative pyramid
 
@@ -664,7 +676,7 @@ Owners: BOX, BPANEL, CONE, CTORUS, CYLINDER, DISH, EXTRUSION, FLOOR, GWALL, PANE
 | `Ytop` | Size of the top face along local Y | a number | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### NCTORUS — Negative circular torus
 
@@ -685,7 +697,7 @@ Owners: BOX, BPANEL, CONE, CTORUS, CYLINDER, DISH, EXTRUSION, FLOOR, GWALL, PANE
 | `Routside` | Distance from the torus centre to its outer edge | a number | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### NRTORUS — Negative rectangular torus
 
@@ -707,7 +719,7 @@ Owners: BOX, BPANEL, CONE, CTORUS, CYLINDER, DISH, EXTRUSION, FLOOR, GWALL, PANE
 | `Routside` | Distance from the torus centre to its outer edge | a number | Command verified |  |
 | `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
 
 ### NSLCYLINDER — Negative slope-bottomed cylinder
 
@@ -717,21 +729,21 @@ Owners: BOX, BPANEL, CONE, CTORUS, CYLINDER, DISH, EXTRUSION, FLOOR, GWALL, PANE
 
 | Attribute | What it is | Accepts | Status | Note |
 |---|---|---|---|---|
-| `Diameter` | Full width of the round section | a number | Command verified |  |
-| `Height` | Length along the local Z axis | a number | Command verified |  |
-| `Level` | The range of drawing levels at which the element is shown | a number | Command verified |  |
-| `Name` | The element’s name; it starts with a slash | a name: /NAME | Command verified |  |
-| `Obstruction` | How solid the element counts in clash checks | a number, or HARD / SOFT / NONE | Command verified |  |
-| `Orientation` | Which way the element’s axes point | a direction; ORI as Y IS N AND Z IS U | Command verified |  |
-| `Position` | Where the element sits, measured from its owner | a position: E … N … U … (WRT …) | Command verified |  |
-| `Purpose` | A short code word for marking and filtering elements | a word or text | Command verified |  |
-| `Xbshear` | Tilt of the base face, measured about local X | an angle, or as a direction | Command verified |  |
-| `Xtshear` | Tilt of the top face, measured about local X | an angle, or as a direction | Command verified |  |
-| `Ybshear` | Tilt of the base face, measured about local Y | an angle, or as a direction | Command verified |  |
-| `Ytshear` | Tilt of the top face, measured about local Y | an angle, or as a direction | Command verified |  |
-| `RepCount` | Counter used when a template rule repeats the element | a number | In a real model |  |
-| `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
+| `Diameter` | Full width of the round section | a number (E3D 2.1) | Command verified |  |
+| `Height` | Length along the local Z axis | a number (E3D 2.1) | Command verified |  |
+| `Level` | The range of drawing levels at which the element is shown | a number (E3D 2.1) | Command verified |  |
+| `Name` | The element’s name; it starts with a slash | a name: /NAME (E3D 2.1) | Command verified |  |
+| `Obstruction` | How solid the element counts in clash checks | a number, or HARD / SOFT / NONE (E3D 2.1) | Command verified |  |
+| `Orientation` | Which way the element’s axes point | a direction; ORI as Y IS N AND Z IS U (E3D 2.1) | Command verified |  |
+| `Position` | Where the element sits, measured from its owner | a position: E … N … U … (WRT …) (E3D 2.1) | Command verified |  |
+| `Purpose` | A short code word for marking and filtering elements | a word or text (E3D 2.1) | Command verified |  |
+| `Xbshear` | Tilt of the base face, measured about local X | an angle, or as a direction (E3D 2.1) | Command verified |  |
+| `Xtshear` | Tilt of the top face, measured about local X | an angle, or as a direction (E3D 2.1) | Command verified |  |
+| `Ybshear` | Tilt of the base face, measured about local Y | an angle, or as a direction (E3D 2.1) | Command verified |  |
+| `Ytshear` | Tilt of the top face, measured about local Y | an angle, or as a direction (E3D 2.1) | Command verified |  |
+| `RepCount` | Counter used when a template rule repeats the element | a number (E3D 2.1) | In a real model |  |
+| `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF (E3D 2.1) | In a real model |  |
+| `Orrf` | Origin link used by templates | not on the elements we created (E3D 2.1) | Manual only |  |
 
 
 ## Pipes and steel
@@ -799,8 +811,9 @@ Owners: CONVEYOR, ZONE · Members: BRANCH, PPLIST, PSLIST, RESTRAINT, TEXT · DM
 | `Tspec` | Link to the trace heating specification | a reference: /NAME, =ref or NULREF | In a real model |  |
 | `WLDC` | Code of the weld type | a number | In a real model |  |
 | `Wmaximum` | Highest weld number used so far on the spool drawing | a number | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |
+| `NoHuMark` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
 
 ### STRUCTURE — Structure
 
@@ -834,10 +847,16 @@ Owners: CONVEYOR, RESTRAINT, SUPPORT, ZONE · Members: AIDGROUP, BOX, BPANEL, CO
 | `Usrweight` | Weight typed in by hand | a value or an expression | In a real model |  |
 | `Usrwweight` | Weight with contents (wet), typed in by hand | a value or an expression | In a real model |  |
 | `Uwmtxt` | Text kept for the weight manager | text in \|bars\| or 'quotes' | In a real model |  |
-| `Invfarray` | List of inventory items |  | Manual only |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
-| `Stmf` | Pointer that picks the template |  | Manual only |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Invfarray` | List of inventory items | not on the elements we created | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
+| `Stmf` | Pointer that picks the template | not on the elements we created | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |
+| `Impdchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Imprchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Imprpchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Impstchange` | — | a number (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Impvcount` | — | a number (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `NoHuMark` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
 
 ### FRMWORK — Framework
 
@@ -869,9 +888,14 @@ Owners: STRUCTURE · Members: AIDGROUP, BPANEL, CFLOOR, CSCREED, CWALL, DDSE, DI
 | `Skey` | Key of the drawing symbol | text in \|bars\| or 'quotes' | In a real model |  |
 | `Stspec` | Points to the steel specification members are chosen from | a reference: /NAME, =ref or NULREF | In a real model |  |
 | `Supref` | Points to the support this steel belongs to | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
-| `Stmf` | Pointer that picks the template |  | Manual only |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
+| `Stmf` | Pointer that picks the template | not on the elements we created | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |
+| `Impdchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Imprchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Imprpchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Impstchange` | — | a number (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Impvcount` | — | a number (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
 
 ### SBFRAMEWORK — Subframework
 
@@ -901,9 +925,14 @@ Owners: FRMWORK · Members: BPANEL, DDSE, DPSET, FIXING, FLOOR, GENSEC, GWALL, H
 | `Skey` | Key of the drawing symbol | text in \|bars\| or 'quotes' | In a real model |  |
 | `Stspec` | Points to the steel specification members are chosen from | a reference: /NAME, =ref or NULREF | In a real model |  |
 | `Supref` | Points to the support this steel belongs to | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
-| `Stmf` | Pointer that picks the template |  | Manual only |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
+| `Stmf` | Pointer that picks the template | not on the elements we created | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |
+| `Impdchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Imprchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Imprpchange` | — | TRUE / FALSE (YES / NO, ON / OFF) (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Impstchange` | — | a number (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
+| `Impvcount` | — | a number (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
 
 ### SCTN — Section
 
@@ -952,9 +981,9 @@ Owners: CFLOOR, CWALL, FRMWORK, SBFRAMEWORK, TMPLATE · Members: CMFITTING, DDSE
 | `StruClassification` | Class of the member in the structure: beam, column, brace… | text in \|bars\| or 'quotes' | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
 | `WeldDp` | Depth of the weld | not set by its name | In a real model |  |
-| `Invfarray` | List of inventory items |  | Manual only |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Invfarray` | List of inventory items | not on the elements we created | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |
 
 ### GENSEC — Generic section
 
@@ -1003,8 +1032,8 @@ Owners: BOTEXT, CAGSEG, CFLOOR, CLNLATTICE, CTFEAT, CWALL, EXTFRM, FRMWORK, HOOP
 | `StruClassification` | Class of the member in the structure: beam, column, brace… | text in \|bars\| or 'quotes' | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
 | `WeldDp` | Depth of the weld | not set by its name | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |
 
 ### PANEL — Panel
 
@@ -1040,9 +1069,9 @@ Owners: BOTEXT, CEILIN, CFLOOR, CSCREED, CWALL, EQUIPMENT, EXTFRM, FRMWORK, HRPA
 | `Shop` | TRUE when the item is made in the shop, FALSE when it is made on site | TRUE / FALSE (YES / NO, ON / OFF) | In a real model |  |
 | `StruClassification` | Class of the member in the structure: beam, column, brace… | text in \|bars\| or 'quotes' | In a real model |  |
 | `Tmrref` | Points back to the template element that repeats this one | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Invfarray` | List of inventory items |  | Manual only |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Invfarray` | List of inventory items | not on the elements we created | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |
 
 
 ## Where everything lives
@@ -1070,11 +1099,12 @@ Owners: APPLDATA, SITE, ZONE · Members: AIDGROUP, BOUNDARY, CABLE, RBRAN, CWAY,
 | `Offsrf` | Datum point of the model offset | a reference: /NAME, =ref or NULREF | In a real model |  |
 | `Pspec` | Link to the piping specification | a reference: /NAME, =ref or NULREF | In a real model |  |
 | `Rlstored` | Rules saved by ROUTER | a reference: /NAME, =ref or NULREF | In a real model |  |
+| `SpcRef` | Link to a space element | not on the elements we created (E3D 2.1) · a reference: /NAME, =ref or NULREF (E3D 3.1.12) | Manual only (E3D 2.1) · In a real model (E3D 3.1.12) |  |
 | `Tspec` | Link to the trace heating specification | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
-| `SpcRef` | Link to a space element |  | Manual only |  |
-| `Stmf` | Pointer that picks the template |  | Manual only |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
+| `Stmf` | Pointer that picks the template | not on the elements we created | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |
+| `ModNme` | — | text in \|bars\| or 'quotes' (E3D 3.1.12) | Printed by Q ATT (E3D 3.1.12) |  |
 
 In a real dump but not in the manual: `Type`, `ActType`, `Lock`, `Owner`
 
@@ -1094,6 +1124,6 @@ Owners: WORLD · Members: AIDGROUP, BOUNDARY, DDSE, DIMGROUP, DPSET, DRAWING, GR
 | `Module` | The module the element belongs to | text in \|bars\| or 'quotes' | In a real model |  |
 | `Number` | A numeric label of the element | a number | In a real model |  |
 | `Rlstored` | Rules saved by ROUTER | a reference: /NAME, =ref or NULREF | In a real model |  |
-| `Orrf` | Origin link used by templates |  | Manual only |  |
-| `Stmf` | Pointer that picks the template |  | Manual only |  |
-| `Uuidia` | Globally unique ID of the element |  | Manual only |  |
+| `Orrf` | Origin link used by templates | not on the elements we created | Manual only |  |
+| `Stmf` | Pointer that picks the template | not on the elements we created | Manual only |  |
+| `Uuidia` | Globally unique ID of the element | not on the elements we created | Manual only |  |

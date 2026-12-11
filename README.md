@@ -25,7 +25,7 @@
 
 bracketPML covers command syntax, test results, PML examples and project administration.
 
-**215 commands** in the register: **151 verified**, 11 documented failures, 15 macro-only, 30 from documentation and 8 from real code still waiting to be tested in E3D 2.1. Updated 6 Dec 2026.
+**215 commands** in the register: **151 verified**, 11 documented failures, 15 macro-only, 30 from documentation and 8 from real code still waiting to be tested in E3D 2.1. Updated 7 Dec 2026.
 
 ## How to read a status
 

@@ -100,7 +100,12 @@
      "ru": "Раскладка кабелей (текст, в чертах)",
      "st": "ok",
      "key": "CABLAYOUT",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "A text attribute: CABLAY |CEN| — without bars it is a syntax error.",
      "note_ru": "Текстовый атрибут: CABLAY |CEN| — без черт синтаксическая ошибка."
     },
@@ -110,7 +115,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -120,7 +130,12 @@
      "ru": "Максимум кабелей",
      "st": "ok",
      "key": "MAXCAB",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -130,7 +145,12 @@
      "ru": "Максимум слоёв",
      "st": "ok",
      "key": "MAXLAY",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -140,7 +160,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -150,7 +175,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -160,7 +190,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "A code word, up to 4 characters by DMRM.",
      "note_ru": "Кодовое слово, по DMRM до 4 знаков."
     },
@@ -170,7 +205,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -180,7 +220,12 @@
      "ru": "Подземный",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -190,10 +235,18 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [
     "Type",
@@ -228,7 +281,12 @@
      "ru": "Угол бета",
      "st": "ok",
      "key": "BANGLE",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -238,7 +296,12 @@
      "ru": "Радиус гиба",
      "st": "ok",
      "key": "BRADIUS",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -248,7 +311,12 @@
      "ru": "Раскладка кабелей (текст, в чертах)",
      "st": "ok",
      "key": "CABLAYOUT",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "A text attribute: CABLAY |CEN| — without bars it is a syntax error.",
      "note_ru": "Текстовый атрибут: CABLAY |CEN| — без черт синтаксическая ошибка."
     },
@@ -258,7 +326,12 @@
      "ru": "Линия привязки ветки",
      "st": "ok",
      "key": "CWJUSLINE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -268,7 +341,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -278,7 +356,12 @@
      "ru": "Параметры проектирования",
      "st": "ok",
      "key": "DESPARAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -288,7 +371,12 @@
      "ru": "Ссылка на голову",
      "st": "ok",
      "key": "HCREF",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -298,7 +386,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -308,7 +401,12 @@
      "ru": "Тип материала лотка",
      "st": "ok",
      "key": "MATTYPE",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -318,7 +416,12 @@
      "ru": "Максимум кабелей",
      "st": "ok",
      "key": "MAXCAB",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -328,7 +431,12 @@
      "ru": "Максимум слоёв",
      "st": "ok",
      "key": "MAXLAY",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -338,7 +446,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -348,7 +461,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -358,7 +476,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -368,7 +491,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -378,7 +506,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -388,7 +521,12 @@
      "ru": "Высота лотка",
      "st": "ok",
      "key": "VHEIGHT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "Written like VWidth.",
      "note_ru": "Пишется как VWidth."
     },
@@ -398,7 +536,12 @@
      "ru": "Ширина лотка",
      "st": "ok",
      "key": "VWIDTH",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "Units are allowed: VWIDTH 700mm. A number in bars is a syntax error.",
      "note_ru": "Единицы допустимы: VWIDTH 700mm. Число в чертах — синтаксическая ошибка."
     },
@@ -408,7 +551,12 @@
      "ru": "Зона/участок",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -418,7 +566,12 @@
      "ru": "Запас в процентах на проходящие кабели",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -428,7 +581,12 @@
      "ru": "Закрытый лоток",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -438,7 +596,12 @@
      "ru": "Внешний объём",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -448,7 +611,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -458,7 +626,12 @@
      "ru": "Класс изоляции",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -468,7 +641,12 @@
      "ru": "Предельное заполнение",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -478,7 +656,12 @@
      "ru": "Номер",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -488,7 +671,12 @@
      "ru": "Резервируемый объём",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -498,7 +686,12 @@
      "ru": "Логические значения для правил",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -508,7 +701,12 @@
      "ru": "Ссылка на хвост",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -518,7 +716,12 @@
      "ru": "Подземный",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -528,7 +731,12 @@
      "ru": "Форма сечения",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -538,10 +746,18 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [
     "Type",
@@ -576,7 +792,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -586,7 +807,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -596,10 +822,18 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -627,7 +861,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -637,7 +876,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -647,10 +891,18 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -690,7 +942,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -700,7 +957,12 @@
      "ru": "Нормаль плоскости реза в конце сечения",
      "st": "seen",
      "key": "",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -710,7 +972,12 @@
      "ru": "Нормаль плоскости реза в начале сечения",
      "st": "seen",
      "key": "",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -720,10 +987,18 @@
      "ru": "Желаемое направление оси Y сечения",
      "st": "seen",
      "key": "",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -746,7 +1021,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -756,7 +1036,12 @@
      "ru": "Радиус скругления в точке",
      "st": "ok",
      "key": "FRADIUS",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "Measured on the tray AXIS, not on its edge; Q FRADIUS prints a number.",
      "note_ru": "Меряется по ОСИ лотка, а не по кромке; Q FRADIUS печатает число."
     },
@@ -766,7 +1051,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -776,7 +1066,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -786,7 +1081,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -796,7 +1096,12 @@
      "ru": "Ссылка на характерную точку",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -806,10 +1111,39 @@
      "ru": "Вид точки маршрута",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
+    },
+    {
+     "n": "PoiType",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "text",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -835,7 +1169,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -845,7 +1184,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -855,10 +1199,18 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -889,7 +1241,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -899,7 +1256,12 @@
      "ru": "Параметры проектирования",
      "st": "ok",
      "key": "DESPARAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -909,7 +1271,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -919,7 +1286,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -929,7 +1301,12 @@
      "ru": "Ссылка на спецификацию лотка",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -939,7 +1316,12 @@
      "ru": "Зазор: первый",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -949,7 +1331,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -959,7 +1346,12 @@
      "ru": "Зазор: промежуточные",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -969,7 +1361,12 @@
      "ru": "Зазор: последний",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -979,7 +1376,12 @@
      "ru": "Высота каждого яруса лотков над маршрутом",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -989,7 +1391,12 @@
      "ru": "Высота лотков",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -999,10 +1406,18 @@
      "ru": "Ширина лотков",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -1056,7 +1471,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "EQUI and SUBE have it, BOX does not; 250 characters — «Too many values».",
      "note_ru": "У EQUI и SUBE есть, у BOX нет; 250 знаков — «Too many values»."
     },
@@ -1066,7 +1486,12 @@
      "ru": "Параметры проектирования",
      "st": "ok",
      "key": "DESPARAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1076,7 +1501,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1086,7 +1516,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "ORI on an EQUI turns it together with its children; with an angle: ORI Y IS N AND Z IS E 45 U.",
      "note_ru": "ORI на EQUI поворачивает вместе с детьми; с углом — ORI Y IS N AND Z IS E 45 U."
     },
@@ -1096,7 +1531,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1106,7 +1546,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "Written and inherited by a copy made in E3D — tested in E3D 2.1.",
      "note_ru": "Записывается и наследуется копией, сделанной в E3D, — проверено в E3D 2.1."
     },
@@ -1116,7 +1561,12 @@
      "ru": "Ссылка на спецификацию компонента",
      "st": "ok",
      "key": "SPREF",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1126,7 +1576,12 @@
      "ru": "Зона/участок",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1136,7 +1591,12 @@
      "ru": "Признак «построено»",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1146,7 +1606,12 @@
      "ru": "Код проектирования",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1156,7 +1621,12 @@
      "ru": "В справочнике не расшифрован",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1166,7 +1636,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1176,7 +1651,12 @@
      "ru": "Окраска внутри (ссылка)",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1186,7 +1666,12 @@
      "ru": "График обследования",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1196,7 +1681,12 @@
      "ru": "Спецификация изоляции",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1206,7 +1696,12 @@
      "ru": "Ссылки на модели и элементы",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1216,7 +1711,12 @@
      "ru": "Номер",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1226,7 +1726,12 @@
      "ru": "Окраска снаружи (ссылка)",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1236,7 +1741,12 @@
      "ru": "Набор свойств",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1246,7 +1756,12 @@
      "ru": "Спецификация окраски",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1256,7 +1771,12 @@
      "ru": "Ключ символа",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1266,7 +1786,12 @@
      "ru": "Ссылка на металл",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1276,7 +1801,12 @@
      "ru": "Центр тяжести, вручную",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1286,7 +1816,12 @@
      "ru": "Центр тяжести с заполнением",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1296,7 +1831,12 @@
      "ru": "Вес, задан вручную",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1306,7 +1846,12 @@
      "ru": "Вес с заполнением, вручную",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1316,7 +1861,12 @@
      "ru": "Текст менеджера весов",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1326,7 +1876,12 @@
      "ru": "Массив позиций инвентаря",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1336,7 +1891,12 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1346,7 +1906,12 @@
      "ru": "Указатель выбора шаблона",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1356,10 +1921,123 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
+    },
+    {
+     "n": "Impdchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Imprchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Imprpchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Impstchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "number",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Impvcount",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "number",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [
     "Type",
@@ -1413,7 +2091,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1423,7 +2106,12 @@
      "ru": "Параметры проектирования",
      "st": "ok",
      "key": "DESPARAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1433,7 +2121,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1443,7 +2136,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1453,7 +2151,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1463,7 +2166,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1473,7 +2181,12 @@
      "ru": "Ссылка на спецификацию компонента",
      "st": "ok",
      "key": "SPREF",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1483,7 +2196,12 @@
      "ru": "Зона/участок",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1493,7 +2211,12 @@
      "ru": "Признак «построено»",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1503,7 +2226,12 @@
      "ru": "Код проектирования",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1513,7 +2241,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1523,7 +2256,12 @@
      "ru": "График обследования",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1533,7 +2271,12 @@
      "ru": "Спецификация изоляции",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1543,7 +2286,12 @@
      "ru": "Ссылки на модели и элементы",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1553,7 +2301,12 @@
      "ru": "Номер",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1563,7 +2316,12 @@
      "ru": "Набор свойств",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1573,7 +2331,12 @@
      "ru": "Спецификация окраски",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1583,7 +2346,12 @@
      "ru": "Ключ символа",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1593,7 +2361,12 @@
      "ru": "Ссылка на металл",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1603,7 +2376,12 @@
      "ru": "Центр тяжести, вручную",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1613,7 +2391,12 @@
      "ru": "Центр тяжести с заполнением",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1623,7 +2406,12 @@
      "ru": "Вес, задан вручную",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1633,7 +2421,12 @@
      "ru": "Вес с заполнением, вручную",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1643,7 +2436,12 @@
      "ru": "Текст менеджера весов",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1653,7 +2451,12 @@
      "ru": "Массив позиций инвентаря",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1663,7 +2466,12 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1673,7 +2481,12 @@
      "ru": "Указатель выбора шаблона",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1683,10 +2496,123 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
+    },
+    {
+     "n": "Impdchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Imprchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Imprpchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Impstchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "number",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Impvcount",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "number",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -1741,7 +2667,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1751,7 +2682,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1761,7 +2697,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1771,7 +2712,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1781,7 +2727,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1791,7 +2742,12 @@
      "ru": "Зона/участок",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1801,7 +2757,12 @@
      "ru": "Ссылка на трубогибочный станок",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1811,7 +2772,12 @@
      "ru": "Флаг объединения деталей элемента в DRAFT",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1821,7 +2787,12 @@
      "ru": "В справочнике не расшифрован",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1831,7 +2802,12 @@
      "ru": "В справочнике не расшифрован",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1841,7 +2817,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1851,7 +2832,12 @@
      "ru": "Спецификация изоляции",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1861,7 +2847,12 @@
      "ru": "Модуль, к которому относится элемент",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1871,7 +2862,12 @@
      "ru": "Номер",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1881,7 +2877,12 @@
      "ru": "Базовая точка смещения модели",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1891,7 +2892,12 @@
      "ru": "Ссылка на спецификацию трубопроводов",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1901,9 +2907,43 @@
      "ru": "Правила, сохранённые ROUTER",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
+    },
+    {
+     "n": "SpcRef",
+     "en": "Link to a space element",
+     "ru": "Ссылка на элемент пространства",
+     "st": "seen",
+     "key": "",
+     "accv": [
+      [
+       "absent",
+       "2.1"
+      ],
+      [
+       "ref",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "man",
+       "2.1"
+      ],
+      [
+       "seen",
+       "3.1.12"
+      ]
+     ]
     },
     {
      "n": "Tspec",
@@ -1911,7 +2951,12 @@
      "ru": "Ссылка на спецификацию обогрева",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1921,17 +2966,12 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
-     "note_en": "",
-     "note_ru": ""
-    },
-    {
-     "n": "SpcRef",
-     "en": "Link to a space element",
-     "ru": "Ссылка на элемент пространства",
-     "st": "man",
-     "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1941,7 +2981,12 @@
      "ru": "Указатель выбора шаблона",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -1951,10 +2996,39 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
+    },
+    {
+     "n": "ModNme",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "text",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [
     "Type",
@@ -1993,7 +3067,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2003,7 +3082,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2013,7 +3097,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2023,7 +3112,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2033,7 +3127,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2043,7 +3142,12 @@
      "ru": "Зона/участок",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2053,7 +3157,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2063,7 +3172,12 @@
      "ru": "Модуль, к которому относится элемент",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2073,7 +3187,12 @@
      "ru": "Номер",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2083,7 +3202,12 @@
      "ru": "Правила, сохранённые ROUTER",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2093,7 +3217,12 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2103,7 +3232,12 @@
      "ru": "Указатель выбора шаблона",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2113,10 +3247,18 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -2145,7 +3287,12 @@
      "ru": "На сколько градусов тянется или повёрнута фигура",
      "st": "ok",
      "key": "ANGLE",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2155,7 +3302,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2165,7 +3317,12 @@
      "ru": "Параметры проектирования",
      "st": "ok",
      "key": "DESPARAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2175,7 +3332,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2185,7 +3347,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2195,7 +3362,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2205,7 +3377,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2215,7 +3392,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2225,7 +3407,12 @@
      "ru": "Радиус фигуры (у днища — радиус отбортовки)",
      "st": "ok",
      "key": "RADI",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2235,7 +3422,12 @@
      "ru": "Текст, по которому выбираются болты соединения",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2245,7 +3437,12 @@
      "ru": "Ссылка на компонент каталога, по которому строится элемент",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2255,7 +3452,12 @@
      "ru": "Ссылка на то, что сюда подключено, например ветку трубы",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2265,7 +3467,12 @@
      "ru": "Свободный текст: что идёт через соединение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2275,7 +3482,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2285,7 +3497,12 @@
      "ru": "Окраска внутри (ссылка)",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2295,7 +3512,12 @@
      "ru": "Спецификация изоляции",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2305,7 +3527,12 @@
      "ru": "Окраска снаружи (ссылка)",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2315,7 +3542,12 @@
      "ru": "Расчётное давление соединения",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2325,7 +3557,12 @@
      "ru": "Расчётная температура соединения",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2335,7 +3572,12 @@
      "ru": "Давление испытания соединения",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2345,7 +3587,12 @@
      "ru": "Массив позиций инвентаря",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2355,7 +3602,12 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2365,7 +3617,12 @@
      "ru": "Список направлений уклона",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2375,11 +3632,17 @@
      "ru": "Указатель выбора шаблона",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
    ],
+   "builds": [],
    "extra": [],
    "real": false
   },
@@ -2425,7 +3688,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2435,7 +3703,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2445,7 +3718,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2455,7 +3733,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2465,7 +3748,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2475,7 +3763,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2485,7 +3778,16 @@
      "ru": "Размер вдоль местной оси X",
      "st": "ok",
      "key": "XLEN",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ],
+      [
+       "expr",
+       "3.1.12"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2495,7 +3797,16 @@
      "ru": "Размер вдоль местной оси Y",
      "st": "ok",
      "key": "YLEN",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ],
+      [
+       "expr",
+       "3.1.12"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2505,7 +3816,12 @@
      "ru": "Размер вдоль местной оси Z",
      "st": "ok",
      "key": "ZLEN",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2515,7 +3831,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2525,7 +3846,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2535,10 +3861,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -2584,7 +3918,12 @@
      "ru": "Диаметр у основания",
      "st": "ok",
      "key": "DBOT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2594,7 +3933,12 @@
      "ru": "Диаметр у верхнего торца",
      "st": "ok",
      "key": "DTOP",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2604,7 +3948,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2614,7 +3963,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2624,7 +3978,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2634,7 +3993,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2644,7 +4008,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2654,7 +4023,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2664,7 +4038,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2674,7 +4053,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2684,7 +4068,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2694,10 +4083,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -2743,7 +4140,12 @@
      "ru": "На сколько градусов тянется или повёрнута фигура",
      "st": "ok",
      "key": "ANGLE",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2753,7 +4155,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2763,7 +4170,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2773,7 +4185,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2783,7 +4200,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2793,7 +4215,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2803,7 +4230,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2813,7 +4245,12 @@
      "ru": "Расстояние от центра тора до внутренней кромки",
      "st": "ok",
      "key": "RINS",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2823,7 +4260,12 @@
      "ru": "Расстояние от центра тора до внешней кромки",
      "st": "ok",
      "key": "ROUT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2833,7 +4275,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2843,7 +4290,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2853,10 +4305,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -2902,7 +4362,16 @@
      "ru": "Полная ширина круглого сечения",
      "st": "ok",
      "key": "DIAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ],
+      [
+       "expr",
+       "3.1.12"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2912,7 +4381,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2922,7 +4396,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2932,7 +4411,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2942,7 +4426,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2952,7 +4441,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2962,7 +4456,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2972,7 +4471,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2982,7 +4486,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -2992,7 +4501,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3002,10 +4516,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -3051,7 +4573,16 @@
      "ru": "Полная ширина круглого сечения",
      "st": "ok",
      "key": "DIAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ],
+      [
+       "expr",
+       "3.1.12"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3061,7 +4592,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3071,7 +4607,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3081,7 +4622,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3091,7 +4637,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3101,7 +4652,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3111,7 +4667,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3121,7 +4682,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3131,7 +4697,16 @@
      "ru": "Радиус фигуры (у днища — радиус отбортовки)",
      "st": "ok",
      "key": "RADI",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ],
+      [
+       "expr",
+       "3.1.12"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3141,7 +4716,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3151,7 +4731,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3161,10 +4746,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -3211,7 +4804,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3221,7 +4819,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3231,7 +4834,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3241,7 +4849,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3251,7 +4864,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3261,7 +4879,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3271,7 +4894,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3281,7 +4909,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3291,7 +4924,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3301,10 +4939,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -3352,7 +4998,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3362,7 +5013,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3372,7 +5028,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3382,7 +5043,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3392,7 +5058,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3402,7 +5073,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3412,7 +5088,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3422,7 +5103,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3432,7 +5118,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3442,7 +5133,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3452,10 +5148,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -3501,7 +5205,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3511,7 +5220,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3521,7 +5235,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3531,7 +5250,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3541,7 +5265,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3551,7 +5280,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3561,7 +5295,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3571,7 +5310,12 @@
      "ru": "Размер основания по местной X",
      "st": "ok",
      "key": "XBOT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3581,7 +5325,12 @@
      "ru": "Сдвиг верха относительно основания по местной X",
      "st": "ok",
      "key": "XOFF",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3591,7 +5340,12 @@
      "ru": "Размер верхней грани по местной X",
      "st": "ok",
      "key": "XTOP",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3601,7 +5355,12 @@
      "ru": "Размер основания по местной Y",
      "st": "ok",
      "key": "YBOT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3611,7 +5370,12 @@
      "ru": "Сдвиг верха относительно основания по местной Y",
      "st": "ok",
      "key": "YOFF",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3621,7 +5385,12 @@
      "ru": "Размер верхней грани по местной Y",
      "st": "ok",
      "key": "YTOP",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3631,7 +5400,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3641,7 +5415,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3651,10 +5430,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -3701,7 +5488,12 @@
      "ru": "На сколько градусов тянется или повёрнута фигура",
      "st": "ok",
      "key": "ANGLE",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3711,7 +5503,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3721,7 +5518,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3731,7 +5533,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3741,7 +5548,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3751,7 +5563,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3761,7 +5578,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3771,7 +5593,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3781,7 +5608,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3791,10 +5623,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -3840,7 +5680,12 @@
      "ru": "На сколько градусов тянется или повёрнута фигура",
      "st": "ok",
      "key": "ANGLE",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3850,7 +5695,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3860,7 +5710,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3870,7 +5725,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3880,7 +5740,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3890,7 +5755,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3900,7 +5770,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3910,7 +5785,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3920,7 +5800,12 @@
      "ru": "Расстояние от центра тора до внутренней кромки",
      "st": "ok",
      "key": "RINS",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3930,7 +5815,12 @@
      "ru": "Расстояние от центра тора до внешней кромки",
      "st": "ok",
      "key": "ROUT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3940,7 +5830,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3950,7 +5845,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -3960,10 +5860,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -4009,7 +5917,16 @@
      "ru": "Полная ширина круглого сечения",
      "st": "ok",
      "key": "DIAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ],
+      [
+       "expr",
+       "3.1.12"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4019,7 +5936,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4029,7 +5951,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4039,7 +5966,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4049,7 +5981,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4059,7 +5996,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4069,7 +6011,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4079,7 +6026,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4089,7 +6041,12 @@
      "ru": "Наклон нижнего торца относительно местной X",
      "st": "ok",
      "key": "XBSH",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4099,7 +6056,12 @@
      "ru": "Наклон верхнего торца относительно местной X",
      "st": "ok",
      "key": "XTSH",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4109,7 +6071,12 @@
      "ru": "Наклон нижнего торца относительно местной Y",
      "st": "ok",
      "key": "YBSH",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4119,7 +6086,12 @@
      "ru": "Наклон верхнего торца относительно местной Y",
      "st": "ok",
      "key": "YTSH",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4129,7 +6101,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4139,7 +6116,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4149,10 +6131,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -4198,7 +6188,12 @@
      "ru": "Диаметр у основания",
      "st": "ok",
      "key": "DBOT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4208,7 +6203,12 @@
      "ru": "Диаметр у верхнего торца",
      "st": "ok",
      "key": "DTOP",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4218,7 +6218,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4228,7 +6233,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4238,7 +6248,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4248,7 +6263,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4258,7 +6278,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4268,7 +6293,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4278,7 +6308,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4288,7 +6323,12 @@
      "ru": "Сдвиг верха относительно основания по местной X",
      "st": "ok",
      "key": "XOFF",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4298,7 +6338,12 @@
      "ru": "Сдвиг верха относительно основания по местной Y",
      "st": "ok",
      "key": "YOFF",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4308,7 +6353,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4318,7 +6368,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4328,10 +6383,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -4372,7 +6435,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4382,7 +6450,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4392,7 +6465,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4402,7 +6480,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4412,7 +6495,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4422,7 +6510,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4432,7 +6525,16 @@
      "ru": "Размер вдоль местной оси X",
      "st": "ok",
      "key": "XLEN",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ],
+      [
+       "expr",
+       "3.1.12"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4442,7 +6544,16 @@
      "ru": "Размер вдоль местной оси Y",
      "st": "ok",
      "key": "YLEN",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ],
+      [
+       "expr",
+       "3.1.12"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4452,7 +6563,12 @@
      "ru": "Размер вдоль местной оси Z",
      "st": "ok",
      "key": "ZLEN",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4462,7 +6578,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4472,7 +6593,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4482,10 +6608,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -4526,7 +6660,12 @@
      "ru": "Диаметр у основания",
      "st": "ok",
      "key": "DBOT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4536,7 +6675,12 @@
      "ru": "Диаметр у верхнего торца",
      "st": "ok",
      "key": "DTOP",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4546,7 +6690,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4556,7 +6705,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4566,7 +6720,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4576,7 +6735,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4586,7 +6750,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4596,7 +6765,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4606,7 +6780,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4616,7 +6795,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4626,7 +6810,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4636,10 +6825,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -4680,7 +6877,12 @@
      "ru": "На сколько градусов тянется или повёрнута фигура",
      "st": "ok",
      "key": "ANGLE",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4690,7 +6892,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4700,7 +6907,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4710,7 +6922,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4720,7 +6937,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4730,7 +6952,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4740,7 +6967,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4750,7 +6982,12 @@
      "ru": "Расстояние от центра тора до внутренней кромки",
      "st": "ok",
      "key": "RINS",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4760,7 +6997,12 @@
      "ru": "Расстояние от центра тора до внешней кромки",
      "st": "ok",
      "key": "ROUT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4770,7 +7012,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4780,7 +7027,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4790,10 +7042,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -4834,7 +7094,16 @@
      "ru": "Полная ширина круглого сечения",
      "st": "ok",
      "key": "DIAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ],
+      [
+       "expr",
+       "3.1.12"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4844,7 +7113,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4854,7 +7128,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4864,7 +7143,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4874,7 +7158,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4884,7 +7173,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4894,7 +7188,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4904,7 +7203,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4914,7 +7218,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4924,7 +7233,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4934,10 +7248,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -4978,7 +7300,16 @@
      "ru": "Полная ширина круглого сечения",
      "st": "ok",
      "key": "DIAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ],
+      [
+       "expr",
+       "3.1.12"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4988,7 +7319,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -4998,7 +7334,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5008,7 +7349,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5018,7 +7364,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5028,7 +7379,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5038,7 +7394,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5048,7 +7409,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5058,7 +7424,16 @@
      "ru": "Радиус фигуры (у днища — радиус отбортовки)",
      "st": "ok",
      "key": "RADI",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ],
+      [
+       "expr",
+       "3.1.12"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5068,7 +7443,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5078,7 +7458,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5088,10 +7473,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -5132,7 +7525,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5142,7 +7540,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5152,7 +7555,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5162,7 +7570,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5172,7 +7585,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5182,7 +7600,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5192,7 +7615,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5202,7 +7630,12 @@
      "ru": "Размер основания по местной X",
      "st": "ok",
      "key": "XBOT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5212,7 +7645,12 @@
      "ru": "Сдвиг верха относительно основания по местной X",
      "st": "ok",
      "key": "XOFF",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5222,7 +7660,12 @@
      "ru": "Размер верхней грани по местной X",
      "st": "ok",
      "key": "XTOP",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5232,7 +7675,12 @@
      "ru": "Размер основания по местной Y",
      "st": "ok",
      "key": "YBOT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5242,7 +7690,12 @@
      "ru": "Сдвиг верха относительно основания по местной Y",
      "st": "ok",
      "key": "YOFF",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5252,7 +7705,12 @@
      "ru": "Размер верхней грани по местной Y",
      "st": "ok",
      "key": "YTOP",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5262,7 +7720,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5272,7 +7735,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5282,10 +7750,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -5326,7 +7802,12 @@
      "ru": "На сколько градусов тянется или повёрнута фигура",
      "st": "ok",
      "key": "ANGLE",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5336,7 +7817,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5346,7 +7832,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5356,7 +7847,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5366,7 +7862,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5376,7 +7877,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5386,7 +7892,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5396,7 +7907,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5406,7 +7922,12 @@
      "ru": "Расстояние от центра тора до внутренней кромки",
      "st": "ok",
      "key": "RINS",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5416,7 +7937,12 @@
      "ru": "Расстояние от центра тора до внешней кромки",
      "st": "ok",
      "key": "ROUT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5426,7 +7952,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5436,7 +7967,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5446,10 +7982,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -5490,7 +8034,12 @@
      "ru": "Полная ширина круглого сечения",
      "st": "ok",
      "key": "DIAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5500,7 +8049,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5510,7 +8064,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5520,7 +8079,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5530,7 +8094,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5540,7 +8109,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5550,7 +8124,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5560,7 +8139,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5570,7 +8154,12 @@
      "ru": "Наклон нижнего торца относительно местной X",
      "st": "ok",
      "key": "XBSH",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5580,7 +8169,12 @@
      "ru": "Наклон верхнего торца относительно местной X",
      "st": "ok",
      "key": "XTSH",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5590,7 +8184,12 @@
      "ru": "Наклон нижнего торца относительно местной Y",
      "st": "ok",
      "key": "YBSH",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5600,7 +8199,12 @@
      "ru": "Наклон верхнего торца относительно местной Y",
      "st": "ok",
      "key": "YTSH",
-     "acc": "angle",
+     "accv": [
+      [
+       "angle",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5610,7 +8214,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5620,7 +8229,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5630,11 +8244,17 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       "2.1"
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
    ],
+   "builds": [],
    "extra": [],
    "real": false
   },
@@ -5674,7 +8294,12 @@
      "ru": "Диаметр у основания",
      "st": "ok",
      "key": "DBOT",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5684,7 +8309,12 @@
      "ru": "Диаметр у верхнего торца",
      "st": "ok",
      "key": "DTOP",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5694,7 +8324,12 @@
      "ru": "Длина вдоль местной оси Z",
      "st": "ok",
      "key": "HEIG",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5704,7 +8339,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5714,7 +8354,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5724,7 +8369,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5734,7 +8384,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5744,7 +8399,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5754,7 +8414,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5764,7 +8429,12 @@
      "ru": "Сдвиг верха относительно основания по местной X",
      "st": "ok",
      "key": "XOFF",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5774,7 +8444,12 @@
      "ru": "Сдвиг верха относительно основания по местной Y",
      "st": "ok",
      "key": "YOFF",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5784,7 +8459,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5794,7 +8474,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5804,10 +8489,18 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -5837,7 +8530,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5847,7 +8545,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5857,7 +8560,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5867,7 +8575,12 @@
      "ru": "Ссылка на трубогибочный станок",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5877,7 +8590,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5887,7 +8605,12 @@
      "ru": "Признак «построено»",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5897,7 +8620,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5907,7 +8635,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5917,7 +8650,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5927,7 +8665,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5937,7 +8680,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5947,7 +8695,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5957,7 +8710,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5967,7 +8725,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5977,7 +8740,12 @@
      "ru": "Код проектирования",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5987,7 +8755,12 @@
      "ru": "Свободный текст: что идёт через соединение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -5997,7 +8770,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6007,7 +8785,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6017,7 +8800,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6027,7 +8815,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6037,7 +8830,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6047,7 +8845,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6057,7 +8860,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6067,7 +8875,12 @@
      "ru": "В справочнике не расшифрован",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6077,7 +8890,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6087,7 +8905,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6097,7 +8920,12 @@
      "ru": "Окраска внутри (ссылка)",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6107,7 +8935,12 @@
      "ru": "График обследования",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6117,7 +8950,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6127,7 +8965,12 @@
      "ru": "Спецификация изоляции",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6137,7 +8980,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6147,7 +8995,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6157,7 +9010,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6167,7 +9025,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6177,7 +9040,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6187,7 +9055,12 @@
      "ru": "Ссылки на модели и элементы",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6197,7 +9070,12 @@
      "ru": "Окраска снаружи (ссылка)",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6207,7 +9085,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6217,7 +9100,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6227,7 +9115,12 @@
      "ru": "Расчётное давление соединения",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6237,7 +9130,12 @@
      "ru": "Ссылка на спецификацию трубопроводов",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6247,7 +9145,12 @@
      "ru": "Спецификация окраски",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6257,7 +9160,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6267,7 +9175,12 @@
      "ru": "Правила, сохранённые ROUTER",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6277,7 +9190,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6287,7 +9205,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6297,7 +9220,12 @@
      "ru": "Ключ символа",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6307,7 +9235,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6317,7 +9250,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6327,7 +9265,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6337,7 +9280,12 @@
      "ru": "Расчётная температура соединения",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6347,7 +9295,12 @@
      "ru": "Давление испытания соединения",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6357,7 +9310,12 @@
      "ru": "Ссылка на спецификацию обогрева",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6367,7 +9325,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6377,7 +9340,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6387,7 +9355,12 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6397,10 +9370,39 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
+    },
+    {
+     "n": "NoHuMark",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -6464,7 +9466,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6474,7 +9481,12 @@
      "ru": "Параметры проектирования",
      "st": "ok",
      "key": "DESPARAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6484,7 +9496,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6494,7 +9511,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6504,7 +9526,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6514,7 +9541,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6524,7 +9556,12 @@
      "ru": "Зона/участок",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6534,7 +9571,12 @@
      "ru": "Признак «построено»",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6544,7 +9586,12 @@
      "ru": "Флаг объединения деталей элемента в DRAFT",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6554,7 +9601,12 @@
      "ru": "В справочнике не расшифрован",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6564,7 +9616,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6574,7 +9631,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6584,7 +9646,12 @@
      "ru": "Окраска внутри (ссылка)",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6594,7 +9661,12 @@
      "ru": "Номер",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6604,7 +9676,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6614,7 +9691,12 @@
      "ru": "Окраска снаружи (ссылка)",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6624,7 +9706,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6634,7 +9721,12 @@
      "ru": "Набор свойств",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6644,7 +9736,12 @@
      "ru": "Ключ символа",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6654,7 +9751,12 @@
      "ru": "Центр тяжести, вручную",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6664,7 +9766,12 @@
      "ru": "Центр тяжести с заполнением",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6674,7 +9781,12 @@
      "ru": "Вес, задан вручную",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6684,7 +9796,12 @@
      "ru": "Вес с заполнением, вручную",
      "st": "seen",
      "key": "",
-     "acc": "expr",
+     "accv": [
+      [
+       "expr",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6694,7 +9811,12 @@
      "ru": "Текст менеджера весов",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6704,7 +9826,12 @@
      "ru": "Массив позиций инвентаря",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6714,7 +9841,12 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6724,7 +9856,12 @@
      "ru": "Указатель выбора шаблона",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6734,10 +9871,144 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
+    },
+    {
+     "n": "Impdchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Imprchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Imprpchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Impstchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "number",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Impvcount",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "number",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "NoHuMark",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -6789,7 +10060,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6799,7 +10075,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6809,7 +10090,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6819,7 +10105,12 @@
      "ru": "Признак «построено»",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6829,7 +10120,12 @@
      "ru": "Флаг объединения деталей элемента в DRAFT",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6839,7 +10135,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6849,7 +10150,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6859,7 +10165,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6869,7 +10180,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6879,7 +10195,12 @@
      "ru": "Окраска внутри (ссылка)",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6889,7 +10210,12 @@
      "ru": "График обследования",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6899,7 +10225,12 @@
      "ru": "Спецификация изоляции",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6909,7 +10240,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6919,7 +10255,12 @@
      "ru": "Номер",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6929,7 +10270,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6939,7 +10285,12 @@
      "ru": "Окраска снаружи (ссылка)",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6949,7 +10300,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6959,7 +10315,12 @@
      "ru": "Спецификация окраски",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6969,7 +10330,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6979,7 +10345,12 @@
      "ru": "Ключ символа",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6989,7 +10360,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -6999,7 +10375,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7009,7 +10390,12 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7019,7 +10405,12 @@
      "ru": "Указатель выбора шаблона",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7029,10 +10420,123 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
+    },
+    {
+     "n": "Impdchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Imprchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Imprpchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Impstchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "number",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Impvcount",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "number",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -7078,7 +10582,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7088,7 +10597,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7098,7 +10612,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7108,7 +10627,12 @@
      "ru": "Признак «построено»",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7118,7 +10642,12 @@
      "ru": "Флаг объединения деталей элемента в DRAFT",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7128,7 +10657,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7138,7 +10672,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7148,7 +10687,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7158,7 +10702,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7168,7 +10717,12 @@
      "ru": "График обследования",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7178,7 +10732,12 @@
      "ru": "Спецификация изоляции",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7188,7 +10747,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7198,7 +10762,12 @@
      "ru": "Номер",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7208,7 +10777,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7218,7 +10792,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7228,7 +10807,12 @@
      "ru": "Спецификация окраски",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7238,7 +10822,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7248,7 +10837,12 @@
      "ru": "Ключ символа",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7258,7 +10852,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7268,7 +10867,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7278,7 +10882,12 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7288,7 +10897,12 @@
      "ru": "Указатель выбора шаблона",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7298,10 +10912,123 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
+    },
+    {
+     "n": "Impdchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Imprchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Imprpchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "logical",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Impstchange",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "number",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
+    },
+    {
+     "n": "Impvcount",
+     "en": "",
+     "ru": "",
+     "st": "qatt",
+     "key": "",
+     "accv": [
+      [
+       "number",
+       "3.1.12"
+      ]
+     ],
+     "note_en": "",
+     "note_ru": "",
+     "stb": [
+      [
+       "qatt",
+       "3.1.12"
+      ]
+     ]
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -7338,7 +11065,12 @@
      "ru": "Угол бета",
      "st": "ok",
      "key": "BANGLE",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7348,7 +11080,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7358,7 +11095,12 @@
      "ru": "Параметры проектирования",
      "st": "ok",
      "key": "DESPARAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7368,7 +11110,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7378,7 +11125,12 @@
      "ru": "",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7388,7 +11140,12 @@
      "ru": "",
      "st": "ok",
      "key": "POS",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7398,7 +11155,12 @@
      "ru": "",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7408,7 +11170,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7418,7 +11185,12 @@
      "ru": "Ссылка на спецификацию компонента",
      "st": "ok",
      "key": "SPREF",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7428,7 +11200,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7438,7 +11215,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7448,7 +11230,12 @@
      "ru": "Признак «построено»",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7458,7 +11245,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7468,7 +11260,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7478,7 +11275,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7488,7 +11290,12 @@
      "ru": "Нормаль плоскости реза в конце сечения",
      "st": "seen",
      "key": "",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7498,7 +11305,12 @@
      "ru": "Нормаль плоскости реза в начале сечения",
      "st": "seen",
      "key": "",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7508,7 +11320,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "none",
+     "accv": [
+      [
+       "none",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7518,7 +11335,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7528,7 +11350,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7538,7 +11365,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7548,7 +11380,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7558,7 +11395,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7568,7 +11410,12 @@
      "ru": "Спецификация изоляции",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7578,7 +11425,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7588,7 +11440,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7598,7 +11455,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7608,7 +11470,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7618,7 +11485,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7628,7 +11500,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7638,7 +11515,12 @@
      "ru": "Номер",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7648,7 +11530,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7658,7 +11545,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7668,7 +11560,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7678,7 +11575,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7688,7 +11590,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "none",
+     "accv": [
+      [
+       "none",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7698,7 +11605,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7708,7 +11620,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7718,7 +11635,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "none",
+     "accv": [
+      [
+       "none",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7728,7 +11650,12 @@
      "ru": "Массив позиций инвентаря",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7738,7 +11665,12 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7748,10 +11680,18 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -7812,7 +11752,12 @@
      "ru": "Угол бета",
      "st": "ok",
      "key": "BANGLE",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7822,7 +11767,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7832,7 +11782,12 @@
      "ru": "Параметры проектирования",
      "st": "ok",
      "key": "DESPARAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7842,7 +11797,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7852,7 +11812,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7862,7 +11827,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7872,7 +11842,12 @@
      "ru": "",
      "st": "ok",
      "key": "POS",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7882,7 +11857,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7892,7 +11872,12 @@
      "ru": "Ссылка на спецификацию компонента",
      "st": "ok",
      "key": "SPREF",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7902,7 +11887,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7912,7 +11902,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7922,7 +11917,12 @@
      "ru": "Признак «построено»",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7932,7 +11932,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7942,7 +11947,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7952,7 +11962,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7962,7 +11977,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "none",
+     "accv": [
+      [
+       "none",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7972,7 +11992,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7982,7 +12007,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -7992,7 +12022,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8002,7 +12037,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8012,7 +12052,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8022,7 +12067,12 @@
      "ru": "Спецификация изоляции",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8032,7 +12082,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8042,7 +12097,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8052,7 +12112,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8062,7 +12127,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8072,7 +12142,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8082,7 +12157,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8092,7 +12172,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8102,7 +12187,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8112,7 +12202,12 @@
      "ru": "Номер",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8122,7 +12217,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8132,7 +12232,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8142,7 +12247,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8152,7 +12262,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8162,7 +12277,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "none",
+     "accv": [
+      [
+       "none",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8172,7 +12292,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8182,7 +12307,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8192,7 +12322,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "none",
+     "accv": [
+      [
+       "none",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8202,7 +12337,12 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8212,10 +12352,18 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -8290,7 +12438,12 @@
      "ru": "Описание",
      "st": "ok",
      "key": "DESC",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8300,7 +12453,12 @@
      "ru": "Параметры проектирования",
      "st": "ok",
      "key": "DESPARAM",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8310,7 +12468,12 @@
      "ru": "Уровень отображения",
      "st": "ok",
      "key": "LEVEL",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8320,7 +12483,12 @@
      "ru": "Имя элемента",
      "st": "ok",
      "key": "NAME",
-     "acc": "name",
+     "accv": [
+      [
+       "name",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8330,7 +12498,12 @@
      "ru": "Уровень препятствия",
      "st": "ok",
      "key": "OBST",
-     "acc": "obst",
+     "accv": [
+      [
+       "obst",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8340,7 +12513,12 @@
      "ru": "Ориентация",
      "st": "ok",
      "key": "ORI",
-     "acc": "dir",
+     "accv": [
+      [
+       "dir",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8350,7 +12528,12 @@
      "ru": "Положение",
      "st": "ok",
      "key": "POS",
-     "acc": "pos",
+     "accv": [
+      [
+       "pos",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8360,7 +12543,12 @@
      "ru": "",
      "st": "ok",
      "key": "POS",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8370,7 +12558,12 @@
      "ru": "Код назначения",
      "st": "ok",
      "key": "PURPOSE",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8380,7 +12573,12 @@
      "ru": "Ссылка на спецификацию компонента",
      "st": "ok",
      "key": "SPREF",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8390,7 +12588,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8400,7 +12603,12 @@
      "ru": "Признак «построено»",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8410,7 +12618,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8420,7 +12633,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8430,7 +12648,12 @@
      "ru": "Назначение",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8440,7 +12663,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8450,7 +12678,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "word",
+     "accv": [
+      [
+       "word",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8460,7 +12693,12 @@
      "ru": "Спецификация изоляции",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8470,7 +12708,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8480,7 +12723,12 @@
      "ru": "Номер",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8490,7 +12738,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8500,7 +12753,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8510,7 +12768,12 @@
      "ru": "Счётчик, когда правило шаблона повторяет элемент",
      "st": "seen",
      "key": "",
-     "acc": "number",
+     "accv": [
+      [
+       "number",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8520,7 +12783,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "logical",
+     "accv": [
+      [
+       "logical",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8530,7 +12798,12 @@
      "ru": "",
      "st": "seen",
      "key": "",
-     "acc": "text",
+     "accv": [
+      [
+       "text",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8540,7 +12813,12 @@
      "ru": "Ссылка на элемент шаблона, который повторяет этот",
      "st": "seen",
      "key": "",
-     "acc": "ref",
+     "accv": [
+      [
+       "ref",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8550,7 +12828,12 @@
      "ru": "Массив позиций инвентаря",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8560,7 +12843,12 @@
      "ru": "Ссылка начала координат (шаблоны)",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     },
@@ -8570,10 +12858,18 @@
      "ru": "Уникальный идентификатор",
      "st": "man",
      "key": "",
-     "acc": "",
+     "accv": [
+      [
+       "absent",
+       null
+      ]
+     ],
      "note_en": "",
      "note_ru": ""
     }
+   ],
+   "builds": [
+    "3.1.12"
    ],
    "extra": [],
    "real": false
@@ -8592,6 +12888,10 @@
    "man": [
     "Manual only",
     "In the Data Model Reference Manual 2.1; not in our model dumps."
+   ],
+   "qatt": [
+    "Printed by Q ATT",
+    "Q ATT printed it on an element we created in the build named on the row; the manual 2.1 does not list it — not described yet."
    ]
   },
   "ru": {
@@ -8606,13 +12906,18 @@
    "man": [
     "По мануалу",
     "Есть в Data Model Reference Manual 2.1; в наших выгрузках не встречался."
+   ],
+   "qatt": [
+    "Напечатан Q ATT",
+    "Q ATT напечатал его у элемента, который мы создали в названной в строке сборке; в мануале 2.1 его нет — описания пока нет."
    ]
   }
  },
  "order": [
   "ok",
   "seen",
-  "man"
+  "man",
+  "qatt"
  ],
  "accepts": {
   "en": {
@@ -8627,7 +12932,8 @@
    "dir": "a direction; ORI as Y IS N AND Z IS U",
    "obst": "a number, or HARD / SOFT / NONE",
    "expr": "a value or an expression",
-   "none": "not set by its name"
+   "none": "not set by its name",
+   "absent": "not on the elements we created"
   },
   "ru": {
    "name": "имя: /ИМЯ",
@@ -8641,8 +12947,21 @@
    "dir": "направление; ORI — Y IS N AND Z IS U",
    "obst": "число или HARD / SOFT / NONE",
    "expr": "значение или выражение",
-   "none": "по имени не задаётся"
+   "none": "по имени не задаётся",
+   "absent": "нет у создаваемых нами элементов"
   }
+ },
+ "builds": [
+  "2.1",
+  "3.1.12"
+ ],
+ "vers": {
+  "en": "E3D 2.1 and E3D 3.1.12",
+  "ru": "E3D 2.1 и E3D 3.1.12"
+ },
+ "accTitle": {
+  "en": "What <ATTRIBUTE> $Q printed in E3D 2.1 and E3D 3.1.12; where the builds differ or only one was asked, the build is named. «not on the elements we created» — the attribute is in the manual, but the elements we created in that build do not have it.",
+  "ru": "Что напечатал <АТРИБУТ> $Q в E3D 2.1 и E3D 3.1.12; где сборки расходятся или спрашивали только в одной, сборка названа. «нет у создаваемых нами элементов» — атрибут есть в мануале, но у созданных нами элементов в этой сборке его нет."
  },
  "about": "bracketPML attributes — generated, CC BY 4.0; list, owners and members after the AVEVA Data Model Reference Manual 2.1"
 }
