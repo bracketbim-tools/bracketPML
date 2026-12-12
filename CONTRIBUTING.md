@@ -1,6 +1,6 @@
 # Send a test report
 
-The register grows from tests in E3D. If you ran a command or a probe in your E3D, your result is valuable — **especially** when it differs from ours, and especially on a version other than 2.1.
+The register grows from tests in E3D. If you ran a command or a probe in your E3D, your result is valuable — **especially** when it differs from ours, and especially on a version other than 2.1 and 3.1.12.
 
 ## What makes a good test report
 
@@ -20,7 +20,7 @@ Please remove project names, references and paths you do not want to share — t
 
 ## What happens next
 
-The report is repeated on our side where possible and goes into the register with its version and date. A status changes only after a test in E3D 2.1 — a report is the test itself, not an opinion about it. Reports that contradict the register are the most useful of all: they become [myths](README.md#myths) when we were wrong, or version notes when both answers are right.
+The report is repeated on our side where possible and goes into the register with its version and date. A status changes only after a test in a real E3D — a report is the test itself, not an opinion about it. Reports that contradict the register are the most useful of all: they become [myths](README.md#myths) when we were wrong, or version notes when both answers are right.
 
 ## Pull requests
 

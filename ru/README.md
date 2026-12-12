@@ -3,7 +3,7 @@
 <h1 align="center">bracketPML</h1>
 
 <p align="center"><b>Справочник PML для AVEVA E3D 3.1.12</b><br>
-Из 220 команд 181 запускались в E3D 2.1. Версия испытаний указана в материалах.</p>
+Из 220 команд 181 запускались в настоящем E3D — в 2.1, часть и в 3.1.12. Версия испытаний указана в материалах.</p>
 
 <p align="center">
 <a href="https://github.com/bracketbim-tools/bracketPML/actions/workflows/verify.yml"><img src="https://github.com/bracketbim-tools/bracketPML/actions/workflows/verify.yml/badge.svg" alt="verify"></a>
