@@ -47,7 +47,7 @@
    "id": 3,
    "title": "Create — equipment",
    "desc": "Equipment and its geometry: EQUI, SUBE, primitives and negative primitives.",
-   "n": 42
+   "n": 43
   },
   {
    "id": 4,
@@ -748,6 +748,15 @@
      "result": "An NCYLINDER was created inside a BOX. Diameter 250 mm and height 200 mm were read back."
     }
    ]
+  },
+  {
+   "id": "new-nxtrusion",
+   "g": 3,
+   "cmd": "NEW NXTRUSION",
+   "what": "Cut an extruded profile from a solid",
+   "note": "LOOP defines the profile and HEIG sets its depth. The mast generator creates this cut inside the platform deck EXTRUSION. See AVEVA 2.1 DMRM.",
+   "st": "doc",
+   "key": "NEW NXTRUSION"
   },
   {
    "id": "new-nbox",

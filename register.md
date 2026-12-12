@@ -7,7 +7,7 @@ Every PML command we know about, with its status. **Generated** from the source 
 | **Verified** | Tested in E3D 2.1, the result was checked. | 155 |
 | **Fails** | Tested in E3D 2.1 and gave an error — do not use; the row says what to use instead. | 11 |
 | **Macro only** | Works in a macro file or with Paste as Macro, not line by line. | 15 |
-| **Documented** | In the AVEVA documentation or the $Q grammar; not tested in E3D yet. | 30 |
+| **Documented** | In the AVEVA documentation or the $Q grammar; not tested in E3D yet. | 31 |
 | **Seen in code** | Appears in real PML code; not tested in E3D yet. | 8 |
 
 Updated 12 Dec 2026 · searchable at [bracketbim.com/pml](https://bracketbim.com/pml/)
@@ -96,6 +96,7 @@ Equipment and its geometry: EQUI, SUBE, primitives and negative primitives.
 | <a id="heig-1000"></a>`HEIG 1000` | Height | Verified |  |
 | <a id="ori-y-is-n-and-z-is-e"></a>`ORI Y IS N AND Z IS E` | Rotate: cylinder axis to the east | Verified | The cylinder lay perpendicular to face E (Z IS W — to the west). ORI on an EQUI rotates it with all its parts. |
 | <a id="new-ncylinder"></a>`NEW NCYLINDER` | Round hole (negative primitive) | Verified | The hole is visible in 3D. A negative lives INSIDE the primitive, not in the EQUI. 7 Dec 2026 · E3D 3.1.12 · Created inside a new BOX in E3D 3.1.12 with its sizes and read back with Q ATT. 6 Dec 2026 · E3D 3.1.12 · An NCYLINDER was created inside a BOX. Diameter 250 mm and height 200 mm were read back. |
+| <a id="new-nxtrusion"></a>`NEW NXTRUSION` | Cut an extruded profile from a solid | Documented | LOOP defines the profile and HEIG sets its depth. The mast generator creates this cut inside the platform deck EXTRUSION. See AVEVA 2.1 DMRM. |
 | <a id="new-nbox"></a>`NEW NBOX` | Rectangular cut-out | Verified | Created inside a BOX; XLEN / YLEN / ZLEN were written. 7 Dec 2026 · E3D 3.1.12 · Created inside a new BOX in E3D 3.1.12 with its sizes and read back with Q ATT. |
 | <a id="delete-equi"></a>`DELETE EQUI` | Delete the current equipment | Verified | Deleted it with all children; UNDODB brought it back. Check Q NAME first — be sure where you stand. |
 | <a id="new-nozzle"></a>`NEW NOZZLE` | Equipment nozzle | Verified | Created in an EQUI even without a specification — Catref Nulref, Temperature −100000degC. Its look in 3D and connecting to it were not checked. 7 Dec 2026 · E3D 3.1.12 · In E3D 3.1.12 (training project) NEW NOZZLE inside a ZONE was refused: Cannot create a NOZZ at this level. Inside an EQUI it was not tried. |
