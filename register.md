@@ -4,7 +4,7 @@ Every PML command we know about, with its status. **Generated** from the source 
 
 | Status | Meaning | Rows |
 |---|---|---|
-| **Verified** | Tested in E3D 2.1, the result was checked. | 151 |
+| **Verified** | Tested in E3D 2.1, the result was checked. | 155 |
 | **Fails** | Tested in E3D 2.1 and gave an error — do not use; the row says what to use instead. | 11 |
 | **Macro only** | Works in a macro file or with Paste as Macro, not line by line. | 15 |
 | **Documented** | In the AVEVA documentation or the $Q grammar; not tested in E3D yet. | 30 |
@@ -308,3 +308,14 @@ E3D 2.1 runs PML2 with full backward compatibility with PML1: one interpreter, b
 | <a id="return"></a>`return` | Leave the PML file | Verified | Lines after return did not run. |
 | <a id="view-v-volume-width-60-height-20"></a>`view .v VOLUME width 60 height 20` | A 3D window in a form from a macro | Verified | Shows everything the main 3D view shows. |
 | <a id="edgpacket"></a>`EDGPACKET` | Pick a point on an edge with a click (definePosition) | Verified | q var prints the point WRT the owner; the packet lives until Esc. |
+
+## Project administration (Admin)
+
+Run these commands in the Admin module. They were tested in AVEVA Administration 2.1.0.0 on the Plant sample project.
+
+| Command | What it does | Status | Note |
+|---|---|---|---|
+| <a id="list-dbs"></a>`LIST DBS` | List the project databases | Verified | Includes database types and DBNO numbers. |
+| <a id="list-mdbs"></a>`LIST MDBS` | List the project MDBs | Verified | Shows current and deferred databases for each MDB. |
+| <a id="list-teams"></a>`LIST TEAMS` | List the project teams | Verified | Also shows team membership. |
+| <a id="q-mdb-all"></a>`Q MDB /ALL` | Check the databases in MDB /ALL | Verified | Lists the databases in MDB /ALL in their configured order. |

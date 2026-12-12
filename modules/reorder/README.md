@@ -86,4 +86,5 @@ Stand on the **first** member of any owner with at least two members, then paste
 | `VAR !!x OWNER` | An element's owner into a variable — then $!!x goes to it | Verified |
 | `VAR !x COLLECT ALL CWBRAN WITH (UNSET(DESC)) FOR /PMLC` | Collect with a condition on an attribute | Verified |
 | `VAR !s COLLECT ALL SITE FOR WORLD` | Collect across the whole database | Verified |
+| `Q MDB /ALL` | Check the databases in MDB /ALL | Verified |
 

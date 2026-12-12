@@ -96,6 +96,12 @@
    "title": "The PML language — works in a macro file, not in the Command Line",
    "desc": "E3D 2.1 runs PML2 with full backward compatibility with PML1: one interpreter, both syntaxes work and mix in real macros. Anything longer than one line will not run from a plain paste — each line goes as a separate command (if and endif each fail on their own). The way out is in the docs: right-click → Paste as Macro writes the paste to a temporary file and runs it as a macro, and there blocks work. So logic can run straight from the Commands window — just from a different menu item.",
    "n": 26
+  },
+  {
+   "id": 12,
+   "title": "Project administration (Admin)",
+   "desc": "Run these commands in the Admin module. They were tested in AVEVA Administration 2.1.0.0 on the Plant sample project.",
+   "n": 4
   }
  ],
  "rows": [
@@ -106,7 +112,7 @@
    "what": "Plain paste",
    "note": "Word for word: «executes each line of the copied text as a separate command as if they had been typed». Each line runs as a separate command, so if/do/handle fail (Invalid syntax). The first error stops the rest of the paste — put probes that expect an error in a macro.",
    "st": "ok",
-   "key": "ПРАВЫЙ"
+   "key": "ПКМ"
   },
   {
    "id": "right-click-paste-as-macro",
@@ -115,7 +121,7 @@
    "what": "Paste as a macro",
    "note": "Word for word: «first creates a temporary file containing the copied macro commands and executes this as a macro». The pasted text runs as a temporary macro: if, do and handle work.",
    "st": "ok",
-   "key": "ПРАВЫЙ"
+   "key": "ПКМ"
   },
   {
    "id": "drag-a-mac-file-from-explorer",
@@ -181,7 +187,7 @@
    "what": "Bring a command back into the input field",
    "note": "Up and Down arrows walk the history.",
    "st": "doc",
-   "key": "ДВОЙНОЙ"
+   "key": "ДВАЖДЫ"
   },
   {
    "id": "right-click-clear",
@@ -190,7 +196,7 @@
    "what": "Clear the window",
    "note": "The window keeps roughly the last 1000 lines of output.",
    "st": "doc",
-   "key": "ПРАВЫЙ"
+   "key": "ПКМ"
   },
   {
    "id": "q-evar-pmllib",
@@ -2377,6 +2383,42 @@
    "note": "q var prints the point WRT the owner; the packet lives until Esc.",
    "st": "ok",
    "key": "EDGPACKET"
+  },
+  {
+   "id": "list-dbs",
+   "g": 12,
+   "cmd": "LIST DBS",
+   "what": "List the project databases",
+   "note": "Includes database types and DBNO numbers.",
+   "st": "ok",
+   "key": "LIST"
+  },
+  {
+   "id": "list-mdbs",
+   "g": 12,
+   "cmd": "LIST MDBS",
+   "what": "List the project MDBs",
+   "note": "Shows current and deferred databases for each MDB.",
+   "st": "ok",
+   "key": "LIST"
+  },
+  {
+   "id": "list-teams",
+   "g": 12,
+   "cmd": "LIST TEAMS",
+   "what": "List the project teams",
+   "note": "Also shows team membership.",
+   "st": "ok",
+   "key": "LIST"
+  },
+  {
+   "id": "q-mdb-all",
+   "g": 12,
+   "cmd": "Q MDB /ALL",
+   "what": "Check the databases in MDB /ALL",
+   "note": "Lists the databases in MDB /ALL in their configured order.",
+   "st": "ok",
+   "key": "Q"
   }
  ]
 }

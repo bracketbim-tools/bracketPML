@@ -86,4 +86,5 @@ REORDER /PMLC-CWBRAN-T1/03 BEFORE /PMLC-CWBRAN-T1/04
 | `VAR !!x OWNER` | Владелец элемента в переменную — потом $!!x переходит к нему | Проверено |
 | `VAR !x COLLECT ALL CWBRAN WITH (UNSET(DESC)) FOR /PMLC` | Собрать с условием на атрибут | Проверено |
 | `VAR !s COLLECT ALL SITE FOR WORLD` | Собрать по всей базе | Проверено |
+| `Q MDB /ALL` | Проверить состав MDB /ALL | Проверено |
 
