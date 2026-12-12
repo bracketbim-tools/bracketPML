@@ -10,7 +10,7 @@ Every PML command we know about, with its status. **Generated** from the source 
 | **Documented** | In the AVEVA documentation or the $Q grammar; not tested in E3D yet. | 30 |
 | **Seen in code** | Appears in real PML code; not tested in E3D yet. | 8 |
 
-Updated 7 Dec 2026 · searchable at [bracketbim.com/pml](https://bracketbim.com/pml/)
+Updated 12 Dec 2026 · searchable at [bracketbim.com/pml](https://bracketbim.com/pml/)
 
 ## The Commands window — how it runs what you paste
 
@@ -147,7 +147,7 @@ Read-only. These commands change nothing — use them freely.
 | <a id="q-name-type-owner"></a>`Q NAME TYPE OWNER` | Several attributes in one line | Verified |  |
 | <a id="q-var-x"></a>`Q VAR !!x` | Show a variable | Verified |  |
 | <a id="q-mem-att"></a>`Q MEM ATT` | Members and attributes | Verified | Prints Q MEM and Q ATT of the CURRENT element — not attributes of its members. |
-| <a id="q-q"></a>`Q $Q` | What the Q command accepts at all | Verified | $Q after any command prints its syntax for your build. Changes nothing. |
+| <a id="q-q"></a>`Q $Q` | What the Q command accepts at all | Verified | $Q after any command prints its syntax for your build. Changes nothing. 12 Dec 2026 · E3D 3.1.12 · Checked in E3D 3.1.12 with 16 questions: a word that is not in the grammar gives CP: Syntax error; an answer equal to $Q alone means the command is complete. |
 | <a id="q-wvol"></a>`Q WVOL` | Element's world box — 6 numbers | Verified | «Wvolume x1 y1 z1 x2 y2 z2», in mm, without E/N/U, world coordinates. Works on GENSEC, EQUI, TEE. |
 | <a id="q-purp"></a>`Q PURP` | Purpose mark (PURPOSE) | Verified | Prints Purpose PMLC. |
 | <a id="q-ori"></a>`Q ORI` | Orientation | Verified | Prints Orientation Y is N and Z is U. |
@@ -177,12 +177,12 @@ These write to the database. There is no UNDO command, but rollback exists and i
 | <a id="unclaim-all"></a>`UNCLAIM ALL` | Release claims | Seen in code |  |
 | <a id="lock-all"></a>`LOCK ALL` | Lock against changes | Verified | Q LOCK afterwards — Lock true. |
 | <a id="undo"></a>`UNDO` | There is no command with this name | Fails | CP: Syntax error. Rollback is called differently — see the next rows. |
-| <a id="markdb-before-bulk-edit"></a>`MARKDB \|before bulk edit\|` | Set a rollback mark BEFORE the operation | Verified | Both forms ran: MARKDB \|probe\| and MARKDB 'probe'. WITHOUT quotes — CP: Syntax error, as with DESC and CABLAY. PML Console puts a mark as the first line of every code it writes. 7 Dec 2026 · E3D 3.1.12 · Set four times in E3D 3.1.12 before creating temporary elements. |
-| <a id="undodb"></a>`UNDODB` | Roll the database back to the last mark | Verified | Restored a broken DESC, undid a rename and the creation of an element; UNDODB n goes back n MARKS (not n edits). After SAVEWORK there is no mark any more — No mark to UNDO to. 7 Dec 2026 · E3D 3.1.12 · Four marks in E3D 3.1.12: each UNDODB removed the temporary zone with all its elements and freed the zone name. |
+| <a id="markdb-before-bulk-edit"></a>`MARKDB \|before bulk edit\|` | Set a rollback mark BEFORE the operation | Verified | Both forms ran: MARKDB \|probe\| and MARKDB 'probe'. WITHOUT quotes — CP: Syntax error, as with DESC and CABLAY. PML Console puts a mark as the first line of every code it writes. 12 Dec 2026 · E3D 3.1.12 · $Q shows in E3D 3.1.12: a text or CLEAR. The CLEAR form was not run. 7 Dec 2026 · E3D 3.1.12 · Set four times in E3D 3.1.12 before creating temporary elements. |
+| <a id="undodb"></a>`UNDODB` | Roll the database back to the last mark | Verified | Restored a broken DESC, undid a rename and the creation of an element; UNDODB n goes back n MARKS (not n edits). After SAVEWORK there is no mark any more — No mark to UNDO to. 12 Dec 2026 · E3D 3.1.12 · $Q shows in E3D 3.1.12: ALL, a number or a text. These forms were not run. 7 Dec 2026 · E3D 3.1.12 · Four marks in E3D 3.1.12: each UNDODB removed the temporary zone with all its elements and freed the zone name. |
 | <a id="incl-12345678-6393"></a>`INCL =12345678/6393` | Same as INCLUDE | Verified | Abbreviation. |
 | <a id="redodb"></a>`REDODB` | Redo what UNDODB undid | Verified | UNDODB removed a new tray, REDODB brought it back, UNDODB removed it again. |
-| <a id="clearmark"></a>`CLEARMARK` | Clear rollback marks | Documented | In the $Q grammar; not run. |
-| <a id="endmarkdb"></a>`ENDMARKDB` | Close a mark's scope | Documented | In the $Q grammar; not run. |
+| <a id="clearmark"></a>`CLEARMARK` | Clear rollback marks | Documented | In the $Q grammar; not run. 12 Dec 2026 · E3D 3.1.12 · $Q takes CLEARMARK in E3D 3.1.12 and shows ALL. The command itself was not run. |
+| <a id="endmarkdb"></a>`ENDMARKDB` | Close a mark's scope | Documented | In the $Q grammar; not run. 12 Dec 2026 · E3D 3.1.12 · $Q takes ENDMARKDB in E3D 3.1.12 and shows nothing after it: the command is complete. The command itself was not run. |
 | <a id="unlock-all"></a>`UNLOCK ALL` | Unlock | Verified | Q LOCK afterwards — Lock false. |
 | <a id="move"></a>`MOVE …` | Move the current element | Documented | Grammar of the installed build ($Q): a direction E/W/N/S/U/D or X/Y/Z, ALONG, TOWARDS, FROM, points PH/PT/PA/PL. Not run yet. |
 | <a id="copy"></a>`COPY …` | Copy an element | Documented | Grammar of the installed build ($Q): LIKE, MEMBERS, ATTRIBUTES, ADJACENT, PREVIOUS / NEXT, FIRST / LAST. Not run yet. |
@@ -205,7 +205,7 @@ Working with the view. The model does not change.
 | <a id="add-all-within-vol-ce-1000-all"></a>`ADD ALL WITHIN VOL CE 1000 ALL` | Add everything within a distance of the element | Verified | The distance works: 0 shows the nearest neighbours, 1000 more, 5000 more still. Without the last ALL — the same by eye. |
 | <a id="rem-all"></a>`REM ALL` | Clear the view | Verified | The view became empty. |
 | <a id="mark-ce-mem"></a>`MARK CE MEM` | Label the members of the current element | Verified | This is how route points get labels. |
-| <a id="unmark-all"></a>`UNMARK ALL` | Remove labels | Verified | Tested in E3D 2.1. |
+| <a id="unmark-all"></a>`UNMARK ALL` | Remove labels | Verified | Tested in E3D 2.1. 12 Dec 2026 · E3D 3.1.12 · $Q shows in E3D 3.1.12 that UNMARK takes an expression; ALL is among its options. Not run in E3D 3.1.12. |
 | <a id="col-ce-green"></a>`COL CE GREEN` | Change colour | Verified | No error; the colour on screen was not checked. |
 | <a id="axes-at-ce"></a>`AXES AT CE` | Show axes at the element | Verified | The axes stay in the view even after the rollback — remove them with AXES OFF (not checked). |
 | <a id="alp-req-clear"></a>`ALP REQ CLEAR` | Clear the command window | Verified | Tested in E3D 2.1. |

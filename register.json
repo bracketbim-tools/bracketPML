@@ -1,7 +1,7 @@
 {
  "about": "bracketPML register — generated, CC BY 4.0",
  "e3d": "2.1",
- "updated": "2026-12-07",
+ "updated": "2026-12-12",
  "status": {
   "ok": {
    "name": "Verified",
@@ -1274,7 +1274,14 @@
    "what": "What the Q command accepts at all",
    "note": "$Q after any command prints its syntax for your build. Changes nothing.",
    "st": "ok",
-   "key": "Q"
+   "key": "Q",
+   "evidence": [
+    {
+     "date": "2026-12-12",
+     "e3d": "3.1.12",
+     "result": "Checked in E3D 3.1.12 with 16 questions: a word that is not in the grammar gives CP: Syntax error; an answer equal to $Q alone means the command is complete."
+    }
+   ]
   },
   {
    "id": "q-wvol",
@@ -1498,6 +1505,11 @@
    "key": "MARKDB",
    "evidence": [
     {
+     "date": "2026-12-12",
+     "e3d": "3.1.12",
+     "result": "$Q shows in E3D 3.1.12: a text or CLEAR. The CLEAR form was not run."
+    },
+    {
      "date": "2026-12-07",
      "e3d": "3.1.12",
      "result": "Set four times in E3D 3.1.12 before creating temporary elements."
@@ -1513,6 +1525,11 @@
    "st": "ok",
    "key": "UNDODB",
    "evidence": [
+    {
+     "date": "2026-12-12",
+     "e3d": "3.1.12",
+     "result": "$Q shows in E3D 3.1.12: ALL, a number or a text. These forms were not run."
+    },
     {
      "date": "2026-12-07",
      "e3d": "3.1.12",
@@ -1545,7 +1562,14 @@
    "what": "Clear rollback marks",
    "note": "In the $Q grammar; not run.",
    "st": "doc",
-   "key": "CLEARMARK"
+   "key": "CLEARMARK",
+   "evidence": [
+    {
+     "date": "2026-12-12",
+     "e3d": "3.1.12",
+     "result": "$Q takes CLEARMARK in E3D 3.1.12 and shows ALL. The command itself was not run."
+    }
+   ]
   },
   {
    "id": "endmarkdb",
@@ -1554,7 +1578,14 @@
    "what": "Close a mark's scope",
    "note": "In the $Q grammar; not run.",
    "st": "doc",
-   "key": "ENDMARKDB"
+   "key": "ENDMARKDB",
+   "evidence": [
+    {
+     "date": "2026-12-12",
+     "e3d": "3.1.12",
+     "result": "$Q takes ENDMARKDB in E3D 3.1.12 and shows nothing after it: the command is complete. The command itself was not run."
+    }
+   ]
   },
   {
    "id": "unlock-all",
@@ -1698,7 +1729,14 @@
    "what": "Remove labels",
    "note": "Tested in E3D 2.1.",
    "st": "ok",
-   "key": "UNMARK"
+   "key": "UNMARK",
+   "evidence": [
+    {
+     "date": "2026-12-12",
+     "e3d": "3.1.12",
+     "result": "$Q shows in E3D 3.1.12 that UNMARK takes an expression; ALL is among its options. Not run in E3D 3.1.12."
+    }
+   ]
   },
   {
    "id": "col-ce-green",

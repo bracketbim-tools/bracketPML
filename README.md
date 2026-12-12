@@ -25,7 +25,7 @@
 
 bracketPML covers command syntax, test results, PML examples and project administration.
 
-**219 commands** in the register: **155 verified**, 11 documented failures, 15 macro-only, 30 from documentation and 8 from real code still waiting to be tested in E3D 2.1. Updated 7 Dec 2026.
+**219 commands** in the register: **155 verified**, 11 documented failures, 15 macro-only, 30 from documentation and 8 from real code still waiting to be tested in E3D 2.1. Updated 12 Dec 2026.
 
 ## How to read a status
 
@@ -66,6 +66,7 @@ Short notes named after the exact message E3D prints — search for the error, f
 - [A file read from PML turns into mojibake](gotchas/10-readfile-encoding.md) — `(no error — «РЎРўРђР РћР•» instead of the text)`
 - [POS put the element in the wrong place](gotchas/11-pos-is-from-owner.md) — `(no error — the element is just somewhere else)`
 - [E3D accepts a box of length -100](gotchas/12-e3d-does-not-check-sizes.md) — `(no error — XLEN -100 is accepted)`
+- [$Q answers with a list of every command](gotchas/13-dollar-q-answers-with-every-command.md) — `(no error — $Q prints the whole command list)`
 
 ## Myths
 
