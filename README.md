@@ -3,7 +3,7 @@
 <h1 align="center">bracketPML</h1>
 
 <p align="center"><b>PML reference for AVEVA E3D 3.1.12</b><br>
-181 of 220 commands were run in a real E3D — in 2.1, and some in 3.1.12 as well. Test records identify the version used.</p>
+182 of 221 commands were run in a real E3D — in 2.1, and some in 3.1.12 as well. Test records identify the version used.</p>
 
 <p align="center">
 <a href="https://github.com/bracketbim-tools/bracketPML/actions/workflows/verify.yml"><img src="https://github.com/bracketbim-tools/bracketPML/actions/workflows/verify.yml/badge.svg" alt="verify"></a>
@@ -25,7 +25,7 @@
 
 bracketPML covers command syntax, test results, PML examples and project administration.
 
-**220 commands** in the register: **155 verified**, 11 documented failures, 15 macro-only, 31 from documentation and 8 from real code still waiting to be tested in E3D 2.1. Updated 12 Dec 2026.
+**221 commands** in the register: **156 verified**, 11 documented failures, 15 macro-only, 31 from documentation and 8 from real code still waiting to be tested in E3D 2.1. Updated 12 Dec 2026.
 
 ## How to read a status
 

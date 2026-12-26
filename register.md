@@ -4,7 +4,7 @@ Every PML command we know about, with its status. **Generated** from the source 
 
 | Status | Meaning | Rows |
 |---|---|---|
-| **Verified** | Tested in E3D 2.1, the result was checked. | 155 |
+| **Verified** | Tested in E3D 2.1, the result was checked. | 156 |
 | **Fails** | Tested in E3D 2.1 and gave an error — do not use; the row says what to use instead. | 11 |
 | **Macro only** | Works in a macro file or with Paste as Macro, not line by line. | 15 |
 | **Documented** | In the AVEVA documentation or the $Q grammar; not tested in E3D yet. | 31 |
@@ -120,7 +120,8 @@ Equipment and its geometry: EQUI, SUBE, primitives and negative primitives.
 | <a id="ybot-75"></a>`YBOT 75` | Pyramid: bottom size along Y | Verified | Written and read back on a PYRAMID. |
 | <a id="xtop-75"></a>`XTOP 75` | Pyramid: top size along X | Verified | Written and read back on a PYRAMID. |
 | <a id="ytop-31"></a>`YTOP 31` | Pyramid: top size along Y | Verified | Written and read back on a PYRAMID. |
-| <a id="new-ctorus-ld1-1"></a>`NEW CTORUS /…/LD1-1` | A round-section arc — mast ladder fall protection: RINS, ROUT, ANGLE | Verified | Created in a SUBE. 7 Dec 2026 · E3D 3.1.12 · Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT. |
+| <a id="new-ctorus-ld1-1"></a>`NEW CTORUS /…/LD1-1` | Circular-section bend with radii RINS, ROUT and angle ANGLE | Verified | Created in a SUBE. 7 Dec 2026 · E3D 3.1.12 · Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT. |
+| <a id="new-rtorus-ld1-1"></a>`NEW RTORUS /…/LD1-1` | Flat steel hoop for the mast ladder cage. ROUT minus RINS gives the thickness, HEIG sets the width and ANGLE sets the sweep. | Verified | Created in a SUBE with RINS, ROUT, HEIG and ANGLE. |
 | <a id="rins-335"></a>`RINS 335` | Torus: inside radius | Verified | RINS 300 on a CTORUS, Q RINS → Rinside 300mm. |
 | <a id="rout-365"></a>`ROUT 365` | Torus: outside radius | Verified | ROUT 500 on a CTORUS, Q ROUT → Routside 500mm. |
 | <a id="new-extrusion-pl1-n"></a>`NEW EXTRUSION /…/PL1-N` | An extrusion along an outline: HEIG is the height, the body goes up from its POS | Verified | An EXTRUSION in a SUBE, HEIG 500, a LOOP and four VERTEX inside — Q WVOL matched. 7 Dec 2026 · E3D 3.1.12 · Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT. |

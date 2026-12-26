@@ -47,7 +47,7 @@
    "id": 3,
    "title": "Create — equipment",
    "desc": "Equipment and its geometry: EQUI, SUBE, primitives and negative primitives.",
-   "n": 43
+   "n": 44
   },
   {
    "id": 4,
@@ -1042,7 +1042,7 @@
    "id": "new-ctorus-ld1-1",
    "g": 3,
    "cmd": "NEW CTORUS /…/LD1-1",
-   "what": "A round-section arc — mast ladder fall protection: RINS, ROUT, ANGLE",
+   "what": "Circular-section bend with radii RINS, ROUT and angle ANGLE",
    "note": "Created in a SUBE.",
    "st": "ok",
    "key": "NEW CTORUS",
@@ -1053,6 +1053,15 @@
      "result": "Created inside a new SUBE in E3D 3.1.12 with its sizes and read back with Q ATT."
     }
    ]
+  },
+  {
+   "id": "new-rtorus-ld1-1",
+   "g": 3,
+   "cmd": "NEW RTORUS /…/LD1-1",
+   "what": "Flat steel hoop for the mast ladder cage. ROUT minus RINS gives the thickness, HEIG sets the width and ANGLE sets the sweep.",
+   "note": "Created in a SUBE with RINS, ROUT, HEIG and ANGLE.",
+   "st": "ok",
+   "key": "NEW RTORUS"
   },
   {
    "id": "rins-335",
